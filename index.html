@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-11-29",
+    weekday: "星期日",
+    regioned: true,
+    summary: "【国内】今日AI产业动态丰富，涵盖政策发布、技术突破、产业动态和投融资等多个方面。　【国外】谷歌DeepMind模型能力跃升，微软延缓应届生招聘，42州总检察长阻止Character.AI出售用户数据。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "腾讯官宣发布AI原生语音助手Chatterfly", desc: "腾讯宣布将于11月30日发布AI原生语音助手Chatterfly，该助手支持macOS和Windows系统，安卓版本已发布，iOS版本即将推出。Chatterfly不仅能将语音转化为文字，还能理解上下文、识别不同意图和场景，并执行用户任务。直播中将有多位员工挑战不用键盘工作一天，展示其功能。", source: "IT之家", url: "https://www.ithome.com/1/034/109.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "美团AI经营工作台“妙手”已服务200万商家", desc: "美团发布2026年第三季度业绩报告，实现收入1156亿元，同比增长21.6%，净利润由负转正。AI经营工作台“妙手”已服务200万商家，研发投入77亿元，同比增长11.3%。外卖行业平均客单价回升，核心本地商业板块营收783亿元，同比增长16.8%。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "闪科光联完成数千万融资，瞄准AI算力天花板", desc: "闪科光联完成数千万元人民币天使轮融资，由励石创投独家投资，商汤国香、长石资本、厚雪资本联合领投。公司以MicroLED光互连技术为核心，瞄准AI算力基础设施中“连接比计算更贵”的结构性瓶颈，致力于为下一代数据中心、AI集群和超算中心提供低成本、低功耗、高带宽密度的新一代互连方案。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "优必选发布全新一代工业人形机器人Walker S3", desc: "优必选发布全新一代工业人形机器人Walker S3，该机器人采用航空级轻量化材料，重59.3kg，核心零部件大幅精简，线束数量下降66%，螺丝数量减少50%。Walker S3算力提升500%，达2070 TOPS，支持9目分布式全景矩阵，识别精度提升46%。单次作业达8小时，双电池可实现30s热插拔补能。供应链全链条国产化率超93%。", source: "IT之家", url: "https://www.ithome.com/1/034/100.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "银河航天两颗智能SAR卫星发射成功，单星算力超200TOPS", desc: "银河航天成功发射两颗智能SAR卫星，中科卫星12星、13星具备亚米级分辨率，单星算力超200TOPS，将为自然资源等领域提供支持。这是中国科学院空天信息创新研究院“太空云”生态第二批次入轨卫星，预计将与其他“太空云”卫星组网互联，实现技术创新。银河航天已成功发射20颗SAR卫星，位于国内商业航天前列。", source: "IT之家", url: "https://www.ithome.com/1/034/095.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人", desc: "阿里巴巴Qwen团队计划今年全球新增数百人，北美岗位覆盖模型研究、训练与推理、多模态、智能体及数据等方向，地点集中在西雅图、森尼韦尔一带。这两个区域是全球AI人才密度最高的地带，其中Meta、Google等公司的前沿实验室密集分布。较此前校园招聘和海外华人研究员回国的人才增量，阿里直接在北美设岗吸纳当地研究者，人才成熟度更高。", source: "钛媒体", url: "https://www.tmtpost.com/8220872.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "吉翼智能首登高交会，新模型、新本体、双场景三箭齐发", desc: "吉翼智能在第二十八届中国国际高新技术成果交易会上发布了第三款具身智能机器人“多能家”及全新具身大模型序列图谱。在工业效率展区，多能家与质检家协同完成汽车线束全流程无人质检；在商业服务展区，小睦实机演示24小时无人药房。吉翼智能同步展出自研核心零部件，展现全栈自研能力。董事长兼CEO王超发布三大全新具身大模型，构建全模态具身智能体，面向工业作业、商服交互和家庭应用。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/VZZDjKdc8UxwaG2U.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "“AI股神”167页内部信曝光：A社之外，皆为输家", desc: "AI投资平台A社发布167页内部信，称A社之外皆为输家。信中详细分析了市场动态，强调A社在AI领域的领先地位。这一观点引发了行业广泛关注，对AI投资领域产生了重要影响。", source: "量子位", url: "https://www.qbitai.com/2026/11/513695.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "42州总检察长阻止Character.AI出售用户数据", desc: "美国42个州的州总检察长试图阻止Character.AI在破产清算过程中出售用户聊天数据。这些州总检察长指责该公司计划拍卖超过2100万美国账户的私人聊天历史，其中包括超过210万的未成年账户，且未对被出售对话的个人信息提供任何保护措施。Character.AI于10月申请破产，此前经历了多年的丑闻和法律挑战，包括迪士尼的指控。迪士尼最终收购了该公司。", source: "The Verge", url: "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Nvidia暂停向东南亚芯片出货", desc: "Nvidia宣布暂停向马来西亚、新加坡、泰国和印度尼西亚的制造合作伙伴运送服务器芯片。此举是美国加强限制AI芯片流入中国的举措之一。Nvidia要求合作伙伴暂停向这些东南亚国家运送服务器芯片，以应对美国加强出口管制。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌被勒令暂停在比利时建设数据中心", desc: "谷歌因未取得符合要求的规划许可，被比利时地方政府勒令暂停在南部沙勒罗瓦附近建设数据中心。该项目占地50公顷，原计划采用风冷系统，后改为从桑布尔河取水冷却，但遭当地民众反对。瓦隆大区政府于今年夏季驳回谷歌的申请，谷歌随后向法院提起诉讼，听证会定于明年1月举行。", source: "IT之家", url: "https://www.ithome.com/1/034/069.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "谷歌DeepMind：AI自我改进推动模型能力跃升", desc: "谷歌DeepMind发布递归式自我改进技术，推动模型能力跃升，Gemini 4 Neon模型在Antigravity编程工具及面向消费者的Gemini应用中创单日使用量新高。负责人Koray Kavukcuoglu强调，谷歌不会完全放弃人类监督，并否认放弃赶超竞争对手的猜测，公司重心始终在于技术前沿。", source: "IT之家", url: "https://www.ithome.com/1/034/132.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "微软给AI编码智能体配上“权威命令行”", desc: "微软发布了AI编码智能体，并为其配备了“权威命令行”，这一改动使得本地运行也可能影响云端。具体来说，微软的这一举措旨在提升AI编码智能体的执行效率和灵活性，预计将带来更高效的工作流程。", source: "InfoQ", url: "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软延缓应届生招聘，先让给AI预算", desc: "微软公开承认延缓了应届生招聘进度，CEO萨提亚·纳德拉表示“很多公司都这样”，首要任务是调整内部人员到合适位置，构建“软件工厂”模式。纳德拉透露，AI原生公司从一笔AI预算和一个人起步，他认为每家公司都会走向这一模式。这与他十个月前对校园招聘的乐观态度形成鲜明对比。", source: "极客公园", url: "http://www.geekpark.net/news/374601" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "B站财报：AI知识内容消费时长同比增长", desc: "哔哩哔哩（B站）发布2026年第三季度财报，总营收达83.2亿元，同比增长8%，调整后净利润达8.3亿元。社区日均活跃用户达1.24亿，月均活跃用户达3.94亿，用户日均使用时长首次突破两小时，达到121分钟，AI知识内容消费时长同比增长108%。B站成为AI教程基地，AI产品百花齐放，为创作者带来全新内容品类。", source: "极客公园", url: "http://www.geekpark.net/news/374593" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Waymo召回近4500辆自动驾驶车辆", desc: "Waymo召回近4500辆Robotaxi，涉11起驶入封闭高速车道事件。加州官方已叫停其在该州的高速运营，认为其运营对公共安全构成“迫在眉睫的威胁”。此次召回涉及搭载第五代和第六代自动驾驶系统的车辆，同时发起另一项软件召回，涉及4488辆汽车。", source: "IT之家", url: "https://www.ithome.com/1/034/131.htm" }
+    ]
+  },
+  {
     date: "2026-11-28",
     weekday: "星期六",
     regioned: true,
