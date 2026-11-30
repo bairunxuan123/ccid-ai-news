@@ -2785,6 +2785,28 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-11-30",
+    weekday: "星期一",
+    regioned: true,
+    summary: "【国内】今日AI产业动态丰富，涵盖政策发布、技术突破、产业动态和投融资等多个方面。　【国外】AI内容治理、技术突破、产业动态与投融资齐头并进，全球AI产业持续升温。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "百川智能携手国家超算济南中心助力山东医疗健康数智化升级", desc: "百川智能携手国家超算济南中心共同推出省级医疗人工智能公共服务平台，该平台覆盖山东全省各级医疗卫生机构，并正式迎来核心循证底座模型，标志着山东医疗健康数智化升级迈出重要一步。", source: "量子位", url: "https://www.qbitai.com/2026/11/513915.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国电信天翼云与无问芯穹合资公司揭牌，夯实国产AI算力底座", desc: "中国电信天翼云与无问芯穹合资公司正式揭牌，共同加速布局国产化推理服务新赛道。该合资公司致力于以国产推理引擎夯实国产AI算力底座，通过合作将推动国产AI算力的进一步发展。", source: "量子位", url: "https://www.qbitai.com/2026/11/513872.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "字节腾讯阿里AI人才大迁徙，超百起核心岗流动，顶薪2000万", desc: "字节、腾讯、阿里等大厂AI人才流动加速，近一年内核心岗位流动超百起，顶薪达2000万。字节近70名Seed骨干离职，腾讯、阿里也出现批量人员变动。2022年“百模大战”后，AI人才流向持续加码基座自研的字节、腾讯，2026年AI应用层爆发，人才流动路径进一步多元化。大厂角色从人才追逐终点转变为行业中转站。", source: "钛媒体", url: "https://www.tmtpost.com/8222565.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "估值泡沫退去，小马智行和文远知行较量的开始", desc: "小马智行和文远知行发布2026年第三季度财报，收入分别同比增长75.2%和88.0%，但亏损尚未消失。小马智行实现收入约2.99亿元，文远知行实现收入3.22亿元，毛利率和海外收入方面文远知行略占优势，而小马智行则在现金储备和业务半径上更占优。估值泡沫退去，两家公司需继续提升盈利能力，以支撑市值预期。", source: "钛媒体", url: "https://www.tmtpost.com/8222863.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "腾讯发布混元Hy4 flash限免延期至12月31日", desc: "腾讯WorkBuddy发布Hy4 flash限免延期公告，将限免活动延期至12月31日。自上线两周，Hy4 flash累计完成超4.8亿个用户任务，单日Token调用量增长约5成，峰值处理超16亿Token。为保障用户体验，官方对每日免费额度做了合理分配，订阅用户享更高额度。", source: "IT之家", url: "https://www.ithome.com/1/034/565.htm" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "闪科光联完成数千万元人民币天使轮融资，瞄准AI算力天花板", desc: "闪科光联完成数千万元人民币天使轮融资，由励石创投独家投资，商汤国香、长石资本、厚雪资本联合领投。公司成立于2026年9月，核心技术团队拥有20年以上经验，以MicroLED光互连技术为核心，致力于为下一代数据中心、AI集群和超算中心提供低成本、低功耗、高带宽密度的新一代互连方案。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "阶跃星辰推出匿名模型HungerG，透露Step 5即将正式发布", desc: "阶跃星辰官方发布预热视频，正式认领匿名模型HungerG，并透露其是Step 5的早期测试版本，与Step 5 Preview使用相同架构，但更高效。HungerG在OpenCode、Qoder两大编程平台发布后，迅速冲进周总调用量前三，引发全球开发者参与测试。阶跃新一代旗舰基座模型Step 5即将正式发布，其在智能与效率方面的技术进展即将全面公开。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "阿里发布Qwen-Audio-3.1-Live模型，支持边听边说边办事", desc: "阿里巴巴发布Qwen-Audio-3.1-Live模型，支持实时通话与任务协作，用户可边听边说边办事。该模型支持前后台协作，后台可由用户配置或接入已有业务执行系统，实时协作Harness协调前后台。此次升级从底层架构延伸到交互、表达与任务协作，实现双流交错，同时判断生成内容与时机。Qwen-Audio-3.1-Live现已上线千问。", source: "IT之家", url: "https://www.ithome.com/1/034/426.htm" },
+      { region: "intl", cat: "policy", catLabel: "政策发布", title: "韩国政府延长互联网日志保存期限至1年", desc: "韩国科学技术情报通信部正在研究修订《通信秘密保护法实施令》，意图将互联网日志记录的保存期限由3个月延长至1年，以打击AI作弊行为。此次修法旨在防范利用AI进行高考作弊，调查机构可取得法院令状要求通信运营商提供相关通信事实确认资料。目前，通话记录和发信基站位置追踪资料等信息的保存期限至少为12个月，而互联网日志记录和互联网接入位置追踪资料的保存期限则被限制在3个月。", source: "IT之家", url: "https://www.ithome.com/1/034/432.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "三星存储部门对4nm晶圆月需求翻倍，HBM需求占一半", desc: "TrendForce发布报告，预测2027年三星存储部门对4nm晶圆的月需求将翻倍至约3万片，目前需求为一万五千片上下。三星4nm产能估算为3万片出头，HBM裸片已占一半。SK海力士与14家核心客户签订五年长约，锁住2027-2028年过半产能，2030年目标锁住60%-70%产能。美光签订的合约规模最大。", source: "钛媒体", url: "https://www.tmtpost.com/8222469.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "三星成立直属CTO的健康AI研究小组，推动可穿戴设备创新", desc: "三星电子成立直属CTO的健康AI研究小组，推动可穿戴设备创新。该小组旨在开发健康AI技术，如精确测量睡眠与活动水平的技术，以及结合多项指标解释用户状态变化的技术。此举被视为三星从先行研究阶段掌握分析技术的举措。三星研究院撤销原有实验室体系，转为以group为中心的结构，并精简了事业部内类似组织以及部分部门级、实验室级单元，以强化业务与技术专业性、确保未来增长动力、提升业务执行力。", source: "IT之家", url: "https://www.ithome.com/1/034/564.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "韩国“亚洲最大”GW级数据中心动工，Anthropic有意租赁", desc: "韩国GS Group在江原道东海市举行了“东海GS AI数据中心”开工仪式，这是韩国“三大超级项目”计划下首个动工的GW级数据中心，预计投资达120万亿韩元。该项目分两阶段建设，首座100MW设施预计2028年第二季度投运，完整竣工时间为2029年。Anthropic正与GS Group就租赁数据中心算力进行深入谈判。", source: "IT之家", url: "https://www.ithome.com/1/034/465.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit", desc: "物原科技发布物理世界模拟器TensorOrbit，可在10秒内生成AI自主进化训练场，无需传统仿真器或真机，练好后直接部署。这一创新技术将加速物理智能的发展进程。", source: "量子位", url: "https://www.qbitai.com/2026/11/513865.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "树根科技亮相bauma CHINA 2026，展示全栈式服务能力", desc: "树根科技亮相bauma CHINA 2026，展示五大智能体、ROOTPILOT 3D智能施工辅助系统及平衡重无人叉车等智能化产品，涵盖研发、生产等全业务环节，吸引众多行业观众咨询。其中，五大智能体包括设备维修、配件识别等，平衡重无人叉车订单签约仪式举行。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html" }
+    ]
+  },
+  {
     date: "2026-11-29",
     weekday: "星期日",
     regioned: true,
