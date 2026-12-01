@@ -2785,6 +2785,158 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-01",
+    weekday: "星期二",
+    regioned: true,
+    summary: "【国内】国内AI产业政策发布、技术突破、产业动态和投融资活动持续活跃。　【国外】AI领域政策、技术、产业动态及投融资事件汇总，关注AI模型、芯片、算力、应用等方面进展。",
+    items: [
+      {
+        region: "cn",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "科技部发布《智能机器人研发伦理指引》",
+        desc: "科技部发布《智能机器人研发伦理指引》，明确智能机器人研发的5项基本原则，包括以人为本、安全可控、隐私保护等，并围绕合法合规、伦理审查等方面提出要求。同时，中国对部分腿式机器人相关物项实施出口管制。大摩最新发声，新一轮上涨行情开启，建议提高周期股及高风险股票配置比例。",
+        source: "钛媒体",
+        url: "https://www.tmtpost.com/8223572.html"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "阶跃星辰发布旗舰模型Step 5，综合智能与任务执行效率提升",
+        desc: "阶跃星辰发布新一代旗舰基座模型Step 5，面向AI编程、软件工程等应用场景，实现综合智能与任务执行效率的双重提升。Step 5在综合智能指数上达到40分，较Step 5 Preview的29分显著提升，输出Token总量减少约38%，单任务加权平均输出Token用量减少53%，API成本降低36%。Step 5正式开放使用，用户可前往阶跃星辰开放平台、阿里云百炼使用。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/034/836.htm"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "中国电信天翼云与无问芯穹合资，夯实国产AI算力底座",
+        desc: "中国电信天翼云与无问芯穹合资公司正式揭牌，旨在加速布局国产化推理服务新赛道。该合资公司以国产推理引擎为核心，致力于夯实国产AI算力底座。此次合作将推动国产AI算力的发展，为我国AI产业提供强有力的技术支持。",
+        source: "量子位",
+        url: "https://www.qbitai.com/2026/11/513872.html"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "阿里Accio启动品牌AI共建，120余家品牌加入",
+        desc: "阿里巴巴全球B2B总裁张阔在分众2026年品牌高峰论坛上宣布，旗下全球电商AI工作台Accio启动品牌AI共建计划，首批拟邀100家品牌企业，由FDE团队上门共建，一对一共建可落地的AI方案。结果计划一经发布，现场就有120余家头部品牌企业举手加入、登记合作意向。与市面上的通用AI相比，Accio依托阿里国际站20余年积累的跨境贸易数据和经验，具备三大优势。",
+        source: "雷峰网",
+        url: "https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "GLM-5.4实测：Loop给大模型带来计算深度提升",
+        desc: "智谱发布新一代旗舰大模型GLM-5.4，首次在750B级旗舰基座上落地Loop Transformer架构，提升模型表现。实测显示，GLM-5.4在长任务拆解方面表现深度，但短交互适配仍需打磨。",
+        source: "极客公园",
+        url: "http://www.geekpark.net/news/374703"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "上海鼓励脑机接口与人形机器人融合产品解决方案",
+        desc: "上海市科学技术委员会副主任屈炜在《新型工业化》期刊发表文章，提出聚焦脑机接口长期生物相容性问题，支持企业联合高校科研院所开展科学研究，并推进国家级脑机数据平台建设，构建多类型、多模态、多维度高质量数据集。同时，鼓励脑机接口与人形机器人、智能硬件融合的产品解决方案，构建脑机接口+具身智能创新研发生态体系，以全链条生态体系推动标志性产品研发落地，加速培育新质生产力。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/034/819.htm"
+      },
+      {
+        region: "cn",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "奕境X9上市6周累计交付7607台，平均售价超34万元",
+        desc: "奕境汽车宣布，旗下旗舰SUV奕境X9上市6周累计交付7607台，平均售价超34万元。该车型搭载全域千伏平台、华为乾崑ADS5四激光智驾，售价27.98万-35.98万元，配备华为乾崑全栈智能系统。较此前预测交付量近乎翻倍。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/034/820.htm"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "美团发布三季报，预计四季度餐饮外卖单位经济效益将提升",
+        desc: "美团发布三季报，预计四季度餐饮外卖单位经济效益将明显提升，核心本地商业经营利润率逐季下降，但四季度盈利走势将打破常规。与此同时，字节调整抖音生活服务负责人，豆包业务面临新挑战。美团、阿里、京东三家平台同步控制投入，行业理性发展。",
+        source: "钛媒体",
+        url: "https://www.tmtpost.com/8222323.html"
+      },
+      {
+        region: "intl",
+        cat: "policy",
+        catLabel: "政策发布",
+        title: "加拿大政府发布网络安全补丁，应对AI工具攻击",
+        desc: "加拿大政府首席信息官办公室披露，近几周加拿大政府数字网络遭到黑客未经授权的访问，有关行为可能借助了AI工具。近几周，AI驱动的网络攻击激增，全球数据泄露和网络安全事件数量大幅增加。AI模型正成为黑客寻找软件漏洞和发动网络攻击的工具，例如上个月黑客从加密货币交易所币安窃取了60亿美元。加拿大网络安全中心警告，攻击者使用自动化和AI工具，加快对已知漏洞的利用。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/034/839.htm"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "OpenAI最新模型破解历史谜题，引发未来警示",
+        desc: "OpenAI最新模型破解了1808年匿名素描本背后的法国贵族之谜。这一发现对未来的研究具有警示意义。该模型通过深入分析，揭示了这位法国贵族的身份，为历史研究提供了新的视角。这一突破性的成果展示了人工智能在解读历史文献方面的潜力，为未来的研究提供了新的工具和方法。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "OpenAI呼吁限制超级智能，但未提政府角色",
+        desc: "OpenAI的Sam Altman和Greg Brockman在Anthropic的Dario Amodei提出限制超级智能的提议后数小时，也呼吁对超级智能进行限制，但未提及政府角色或执法措施。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "AI帮助破解数学难题，引发未来思考",
+        desc: "MIT Tech Review报道，人工智能成功破解了数学难题——黎曼猜想，这一长期被视为数学界第一未解之谜。有消息称，顶尖AI实验室可能掌握能破解加密技术的数学成果，这可能一夜之间颠覆从在线银行到私人通信的互联网安全。尽管AI企业高管承诺在十年内治愈癌症和阿尔茨海默病，但专家警告医学并非数学。",
+        source: "MIT Tech Review",
+        url: "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "亚马逊推出AI原生文档、表格和幻灯片应用",
+        desc: "亚马逊发布AI原生工具Docs、Sheets和Slides，挑战微软和谷歌。其内置AI代理Quick可活跃参与工具操作。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "Shopify推出远程开发工具，协调AI驱动移动应用开发",
+        desc: "Shopify 推出 Remote Dev，一款协调 AI 驱动的移动应用开发工具。该工具旨在提升开发效率，通过人工智能技术简化移动应用开发流程。这一举措有助于推动移动应用开发的创新与发展。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "AI在化学领域取得突破，指向“外星科学”",
+        desc: "Google和Molecule.one利用AI发现了一种具有商业价值的化学反应，展示了自动化实验室在药物发现和材料科学等领域的颠覆性潜力。这一发现表明，自动化实验室有望在药物发现和材料科学等领域带来革命性的变化。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "AI模型破解RSA加密，引发安全担忧",
+        desc: "马斯克围观“Claude攻破RSA”，结果A社又耍了把猴。500万围观者见证了Claude成功破解RSA-2048，这一技术突破引发了广泛关注。然而，后续发现A社的行为存在误导，使得事件反转。这一事件不仅展示了人工智能技术的强大，也引发了人们对技术伦理和透明度的思考。",
+        source: "量子位",
+        url: "https://www.qbitai.com/2026/11/513838.html"
+      }
+    ]
+  },
+  {
     date: "2026-11-30",
     weekday: "星期一",
     regioned: true,
