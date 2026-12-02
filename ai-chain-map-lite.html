@@ -2795,6 +2795,28 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-02",
+    weekday: "星期三",
+    regioned: true,
+    summary: "【国内】今日国内AI产业动态丰富，涵盖政策、技术突破、产业动态和投融资等多个方面。　【国外】英伟达、亚马逊等巨头发布AI新产品，政策监管加强，AI应用场景拓展。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "百度开源文心Unlimited SVG，像人一样画出原始图像", desc: "百度发布了开源的文心Unlimited SVG，能够以人类画师临摹方式复刻原始图像，输出可编辑的SVG矢量图。该模型仅约0.5B激活参数，可实时生成超过10,000个Token的复杂SVG内容，应用于多种复杂场景。文心Unlimited SVG的技术突破主要来自输入和解码两端的效率优化，将一张2048×2048的图像压缩为仅1024个视觉Token。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "华为智驾 + 宁德换电：华境官宣接入巧克力换电生态", desc: "上汽通用五菱与宁德时代签署全面换电战略合作协议，华境汽车接入宁德时代巧克力换电生态，首款巧克力换电车型将于2027年第二季度亮相。该车型将支持宁德时代巧克力换电的车电分离、电池无忧智能补能体验，标志着华境成为首批搭载华为乾崑智驾、接入宁德时代智能换电生态的品牌。此举将丰富华境产品矩阵，推动“辅助驾驶 + 无忧补能”的完整解决方案落地。", source: "IT之家", url: "https://www.ithome.com/1/035/433.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "DeepSeek 让 AI 管理 AI，我们实测了super-agent", desc: "DeepSeek Harness 团队发布了 Super-agent 设计探索，开源研究原型。单个任务上限看模型，多任务上限看人注意力，一般3-5个活跃会话。Super-agent 在多个 Agent 上加一层调度，只需面对 Router，负责接收任务、分派给 Worker，再汇报结果。模型调用仅3.99元，但人工介入和安全权限控制仍存在缺口。", source: "雷峰网", url: "https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了", desc: "百度发布了开源新作，将GPT-6.2级视觉能力塞进0.5B模型，实现了梗图、论文、CAD工程图的全能重绘，并能拆开改。这一创新较此前2.8万台的预测近乎翻倍，展现了百度在人工智能领域的持续突破。", source: "量子位", url: "https://www.qbitai.com/2026/12/514133.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0", desc: "中国中化事业部发布化工新材料大模型V1.0，首批上线四类科研智能体。该模型旨在推动化工新材料研发，首批智能体覆盖合成、催化、分析等领域，预计将有效提升科研效率。", source: "InfoQ", url: "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "智谱发布新一代旗舰大模型 GLM-5.4，Loop 给大模型带来了什么", desc: "智谱发布新一代旗舰大模型GLM-5.4，采用750B级旗舰基座和Loop Transformer架构，旨在提升模型表现而不增加参数。实测显示，GLM-5.4在长任务处理上展现深度，但在短交互方面需进一步打磨。", source: "极客公园", url: "http://www.geekpark.net/news/374703" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "腾讯想对豆包，再来一次「偷袭珍珠港」", desc: "腾讯在AI入口领域推出元宝搜索，月活用户达4.19亿，是第二名千问的2.65倍。腾讯云对外开放API，元宝搜索网页版上线，微信生态内部AI搜索渗透。此策略让人联想到十年前微信支付战胜支付宝，腾讯试图通过分布式场景改写AI行业局势。", source: "极客公园", url: "http://www.geekpark.net/news/374702" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "DeepSeek完成数十亿元新融资，估值超600亿元", desc: "英伟达CEO黄仁勋承诺遵守美国出口管制，否认Megaspeed将芯片转运至中国；娃哈哈核心基地停工17天，员工月薪降至400元；DeepSeek小规模招聘具身智能人才；宇树科技评估部分腿式机器人出口管制影响，优必选称无直接影响；智元完成数十亿元新融资，估值超600亿元；vivo撤销GTM部，分设子系列GTM部门；魏牌CEO赵永坡内部系统无法搜到，微博已停更多日；OpenAI融资遇阻，调整为以1.25万亿美元估值筹集200亿美元。", source: "雷峰网", url: "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "小米自驾团队发布DriveFoundry技术报告，深入解读自动驾驶大模型", desc: "小米自驾团队发布了最新技术报告DriveFoundry，提出车上做决定和车下改模型可沿同一条记录往回查，该技术有望提高自动驾驶决策效率。报告深入解读了自动驾驶大模型的六个问题，为行业提供了新的技术思路。", source: "量子位", url: "https://www.qbitai.com/2026/12/514239.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "腾讯发布AI语音助手Chatterfly，免费开放", desc: "腾讯发布了免费的AI语音助手Chatterfly，产品免费开放，国内业务尚无明确的商业化时间表。Chatterfly从立项到正式发布用了约三四个月，启动内测时超过3万人参与，团队累计收到约2.8万条反馈。与此同时，腾讯会议的付费产品WorkBuddy最近七天的收入按年化折算已超过5亿美元，是上线七年的两倍以上。腾讯的免费AI可能正在为付费AI创造需求。", source: "钛媒体", url: "https://www.tmtpost.com/8224798.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "网易互娱发布Agent Infra，建设云端Agent平台", desc: "网易互娱发布了Agent Infra，这是一款云端Agent平台，旨在提升AI研发管线效率。该平台预计覆盖1000个Agent，较此前2.8万台的预测近乎翻倍，展现了网易互娱在AI领域的持续投入与进步。", source: "InfoQ", url: "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "亚马逊推出AI推理芯片Trainium3SR", desc: "亚马逊发布Trainium3SR系统，集成标准Trainium3芯片和基于SRAM的专用芯片，提升AI推理性能。Trainium3负责预填充阶段，专用芯片适合解码任务，输出速率提升至2200TPS，较Trainium3提升450%。Trainium3SR目前以有限预览版形式推出，Trainium4芯片将于2027年下半年发布。", source: "IT之家", url: "https://www.ithome.com/1/035/428.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "谷歌发布AI代码助手Copilot", desc: "微软在Ignite 2026大会上宣布，Copilot已成为工作操作系统，智能体治理进入生产环境。Copilot覆盖范围扩大至全球，合作机构包括多家知名企业。较此前2.8万台的预测近乎翻倍，显示市场接受度显著提升。", source: "InfoQ", url: "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI与苹果就专利侵权提起诉讼", desc: "OpenAI 对苹果公司提起反诉，称其通过前员工窃取了商业机密。苹果此前指控 OpenAI 前工程师窃取了公司机密。OpenAI 在加州提交的反诉中，还指责苹果阻碍竞争，以威胁和胁迫手段破坏供应商关系，并采用不公平的员工政策阻止员工跳槽。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit" }
+    ]
+  },
+  {
     date: "2026-12-01",
     weekday: "星期二",
     regioned: true,
