@@ -2785,6 +2785,29 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-03",
+    weekday: "星期四",
+    regioned: true,
+    summary: "【国内】中国AI产业政策密集发布，技术突破与产业动态并行，资本助力物理AI发展。　【国外】今日AI产业动态丰富，涵盖政策、技术突破、产业动态和投融资等多个方面。",
+    items: [
+      { region: "cn", cat: "policy", catLabel: "政策发布", title: "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知", desc: "工业和信息化部办公厅发布了关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知，旨在深入贯彻党中央、国务院关于推动中小企业数字化转型发展的决策部署，活动覆盖全国各省、自治区、直辖市及计划单列市、新疆生产建设兵团，预计将助力数万家中小企业实现智能化升级。", source: "中国政府网", url: "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见", desc: "住房城乡建设部等9部门联合发布《关于实施“人工智能+城市治理”行动的意见》（建办〔2026〕71号），旨在推动人工智能在城市治理中的应用。该意见明确了各省、自治区、直辖市住房城乡建设厅（委、管委）、发展改革委、网信部门、教育厅（委）、工业和信息化主管部门、财政厅等相关部门的职责和任务，为城市治理现代化提供技术支持。", source: "中国政府网", url: "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验", desc: "PICO正式发布全新分体式MR设备PICO Space Pro。该设备采用264克轻量化设计，搭载双芯分体式架构，实现旗舰级算力释放和全链路AI能力落地，覆盖全场景体验。这是PICO十年技术积累的集中呈现，标志着MR设备从“尝鲜设备”向“日常智能终端”的重要进化。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "我国首艘全自主巡航 AI 探鱼无人艇发布：捕捞将实现精准定位、靶向作业", desc: "上海海洋大学与中国农业发展集团所属中水集团远洋股份有限公司联合攻关，发布我国首艘适配极地、远洋复杂海域的高精自主导航人工智能探鱼无人艇，该艇长5.7米，续航48小时，最大航速25节，可在4级海况下安全航行，集成高精定位、多传感器融合导航、AI声呐探鱼等技术，可实现全自主巡航、远距离精准鱼群侦测，推动远洋渔业低碳高效发展，减少盲目捕捞，为科学管控捕捞强度提供数据支撑。", source: "IT之家", url: "https://www.ithome.com/1/036/103.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "GLM-5.4 实测：Loop 给大模型带来了什么", desc: "智谱近日发布新一代旗舰大模型GLM-5.4，首次在750B级旗舰基座上落地Loop Transformer架构，通过重复利用网络层提升计算深度，提升模型表现。实测显示，GLM-5.4在长任务拆解方面表现优异，但短交互适配仍需打磨。", source: "极客公园", url: "http://www.geekpark.net/news/374703" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂", desc: "阿里多模态“一门三杰”——可灵AI公司盖坤、字节Seedance周畅、阿里HappyHorse张迪，均在2026年AI视频赛道上崭露头角。盖坤曾担任阿里妈妈P10级别算法专家，周畅是字节Seed多模态方向核心负责人，张迪则是阿里HappyHorse视频生成项目负责人。他们均出自阿里，如今分赴三家大厂，展开同门对决，竞速多模态未来。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌", desc: "量子位在12月的成都发布了一份全面展示中国人工智能现状的报告。该报告详细解析了中国人工智能的全貌，涵盖了众多关键技术和应用领域。相较于此前的预测，报告中的数据表明，中国人工智能市场的发展速度和规模都呈现出了显著增长，为行业提供了重要的参考和指导。", source: "量子位", url: "https://www.qbitai.com/2026/12/514512.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型", desc: "OmAI联汇完成新一轮融资，继8月数亿元融资后再度获得资本市场认可，推动物理AI基础模型发展。本轮融资获得多家产业资本及专业投资机构支持，加速领跑物理AI基础模型。公司自2020年起深耕多模态人工智能领域，发布VLX-Seek 1.6模型，实现性能超越多款国际领军多模态大模型，降低token消耗体量。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国NHTSA推进自动驾驶法规", desc: "美国国家公路交通安全管理局（NHTSA）发布了针对无方向盘和踏板自动驾驶车辆的联邦法规，预计不久后正式落地。该法规将允许车企如特斯拉在Cybercab等无人驾驶车辆上选配青色指示灯，并自动控制转向灯和危险警示灯。此外，NHTSA还在制定首项考核自动驾驶系统实际行驶能力的安全标准，该标准将基于各类交通场景进行考核。", source: "IT之家", url: "https://www.ithome.com/1/036/072.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌计划投资170亿美元建设数据中心", desc: "谷歌宣布计划投资170亿美元在佐治亚州哥伦比亚县新建数据中心园区，以应对持续上涨的算力需求。该项目预计将创造数千个建筑岗位和450个长期运维岗位。AI热潮推动市场对高能耗数据中心需求增加，谷歌同时将提升能源帮扶资金至1亿元人民币，并资助IBEW/NECA学徒培训中心100万美元，目标培养超过2700名新学徒。", source: "IT之家", url: "https://www.ithome.com/1/036/062.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Instagram禁止未标记的AI生成内容", desc: "Meta公司发布新规，禁止未标注的AI生成内容出现在Instagram推荐中。新规要求创作者披露使用AI生成的 photorealistic 图像，并扩大AI标注要求至包括 photorealistic 图像。此举旨在帮助用户避免在信息流中看到未明确标注的AI伪造内容。", source: "The Verge", url: "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Google Gemini 4语音模型发布", desc: "Google发布了新一代语音AI模型Gemini 4 Live，声称其响应速度比上一代快三倍。该模型具备“主动视频”功能，可分析实时摄像头或屏幕内容，并提醒用户变化。Aira服务已开始测试该功能，用于描述用户周围环境和识别物体。", source: "The Verge", url: "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "特斯拉Robotaxi行驶里程突破1000万英里", desc: "特斯拉宣布其Robotaxi车队在奥斯汀的服务区域扩大了56%，新增覆盖面积247平方英里，总里程突破1000万英里。奥斯汀的自动驾驶出租车覆盖面积达到689平方英里，较此前272平方英里的覆盖面积显著增加。此次扩容使特斯拉在奥斯汀的服务范围覆盖朗德罗克、利安德和乔治敦等地区。", source: "IT之家", url: "https://www.ithome.com/1/036/064.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "Anthropic完成新一轮融资", desc: "OmAI联汇成功完成新一轮融资，以端侧原生多模态基础模型推动人工智能在真实物理世界的规模化落地，加速领跑物理AI基础模型领域。此次融资将助力公司进一步拓展业务，推动技术发展。", source: "量子位", url: "https://www.qbitai.com/2026/12/514400.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "Sequoia等投资Ora，推动AI代理发展", desc: "Sequoia、Index和Bessemer共同投资Ora的7500万美元，助力其打造适用于AI代理的互联网。Ora自成立以来仅六个月估值已达4.35亿美元，正与Google、Anthropic和OpenAI合作进行AI代理研究。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" }
+    ]
+  },
+  {
     date: "2026-12-02",
     weekday: "星期三",
     regioned: true,
