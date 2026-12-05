@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-05",
+    weekday: "星期六",
+    regioned: true,
+    summary: "【国内】今日AI产业政策密集发布，技术突破与产业动态并存，资本动作活跃。　【国外】英伟达、OpenAI、亚马逊等科技巨头AI业务动态，政策监管与技术创新并行。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "浙江省司法厅联合千问办公发布“法问”智能体，提供全场景AI法律服务", desc: "浙江省司法厅联合千问办公发布“法问”智能体，该智能体依托省级法治知识中心与千问办公和千问大模型技术底座打造，面向公众、企业、法律服务人员及政府部门提供全场景AI法律服务。智能体于今年8月启动开发，采用“一底座支撑、四端口赋能、全场景覆盖”的建设架构，预计12月底前，企业端、法律服务人员端、政府部门端将上线运行。", source: "IT之家", url: "https://www.ithome.com/1/037/444.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "国家级脑机接口数据中心启动筹建，助力脑机接口产业发展", desc: "上海市科委、闵行区政府等机构共同主办的浦江创新论坛2026脑机接口大会上，国家级脑机接口数据中心启动筹建。该数据中心由临港实验室牵头建设，依托高性能算力底座和自主可控的数据治理体系，汇聚多模态、全类型的脑机接口临床与科研数据，提供一站式服务。2026年12月5日，大会开幕式上还举行了国家新一代人工智能大模型发布会，并成立了国家新一代人工智能标准化委员会脑机接口分技术委员会。", source: "IT之家", url: "https://www.ithome.com/1/037/402.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "腾讯发布具身智能最新成果Apexio-1.0，认知成本降低74%", desc: "腾讯发布了具身智能最新成果Apexio-1.0，该模型认知成本降低74%，长程任务成功率达95%，实现了认知与“感知行动”的高效协作。相较于此前模型，Apexio-1.0在任务执行效率上有了显著提升。", source: "量子位", url: "https://www.qbitai.com/2026/12/514888.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "淘宝闪购升级听障骑手无障碍功能，AI技术助力骑手沟通", desc: "淘宝闪购升级了骑手无障碍功能，依托AI技术助力听障骑手进行无障碍沟通。通过智能尾灯与手环联动，骑士能通过震动感知后方来车；AI预判一键生成求助卡，覆盖绝大多数场景；现场语音实时转文字，电子沟通卡来回互动不卡壳；文字转语音进行智能电话外呼，也进行了自定义升级。调研发现，无声骑士跑单的挑战在于沟通不对称，如听不见提示音、接不了电话等。淘宝闪购已针对此进行优化，从下单到送达，保障无声骑士的派单、装备、就餐等方面。", source: "IT之家", url: "https://www.ithome.com/1/037/397.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "高德地图发布杭州全空间无人智能底座，推进无人体系示范应用落地", desc: "阿里巴巴集团旗下高德地图在第八届浙江国际智慧交通产业博览会上发布了“杭州全空间无人体系空间智能底座”，该底座以一张全空间底图为基础，实现多类装备统一接入、语义统一和智能体调度，并可面向低空、地面、水域开展任务编排与冲突协同。依托这一底座，高德将携手杭州推进三大先导场景建设，包括无人快递、交通治堵、城市出行，其中无人快递场景将聚合商贸、医疗、社区、快递等多业态需求，提升运力协同水平；交通治堵场景将支持问数研判、成因分析、方案推演、全局评估等治理环节；城市出行场景将提供一站式入口、联程规划、一票联程、一码通乘、伴随引导等公众出行服务。", source: "IT之家", url: "https://www.ithome.com/1/037/400.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "地平线硬扛BIS新规，自降身价应对海外代工厂限制", desc: "地平线应对BIS新规，自降身价转向卖IP授权。2026年11月生效的BIS新规取消免审通道，要求16纳米及以下先进制程芯片须申请。地平线创始人余凯称，公司三年前已转向AA模式，客户可自选代工厂。地平线库存充足，部分芯片备货可供4-6个月，部分产品BIS审批进入最后阶段。同行如黑芝麻、星宸科技已通过BIS审查，无合规风险。", source: "钛媒体", url: "https://www.tmtpost.com/8229521.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "即梦AI上线全新桌面客户端，提供一站式AI创作体验", desc: "即梦AI于12月3日正式上线全新桌面客户端，为专业视频创作者提供一站式AI创作工作台，支持大屏高清创作、工程化项目管理、多任务批量生成能力，可联动飞书、百度网盘等工具，大幅降低复杂任务执行门槛。即梦桌面端已支持macOS与Windows系统，并推出延期卡，未来将持续优化产品功能，满足创作者真实需求。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI Coding狂飙，离企业生产力还有多远？阿里云码上2027大会探讨AI应用", desc: "阿里云在“码上2027”大会上探讨了AI Coding的爆发，指出AI Coding可突破人力限制，快速生成高复杂度代码，但尚未全面渗透企业生产场景。刘伟光强调，AI Coding转化为生产力面临三大问题：复杂任务分配、企业内部应用和代码落地。企业需提升研发体系、环境及安全能力，工程化、Agent Infra和企业转型路径是关键。", source: "雷峰网", url: "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI推出Cursor 2.0", desc: "OpenAI决定不终止Cursor项目，转而与SpaceX达成新协议。尽管两家公司领导层历史复杂，但OpenAI最终选择保留Cursor。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "英伟达发布Megaspeed禁令", desc: "Nvidia宣布，在2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，原因是该公司拒绝配合检查其设备，Nvidia首席执行官黄仁勋向立法者透露，此举是为了防止芯片走私至中国。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "亚马逊云科技发布GPU推理服务", desc: "亚马逊云服务（AWS）发布了Lambda服务的新功能，支持GPU推理，并实现48个并发调用，共享同一个GPU模型。这一更新显著提升了并行处理能力，较之前Lambda服务的性能有了显著提升。", source: "InfoQ", url: "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "OpenAI营收稳定在500亿美元", desc: "OpenAI发布GPT-6.2 Astra和GPT-6.2 Sol，但面临财务困境，预计今年将消耗450亿美元现金，超出年初预期80%，融资受阻，年化营收连续两个月基本持平，较第四季度预期低近20%。尽管ChatGPT付费用户突破1亿，但明年预计仍将消耗400亿美元现金，投资者对其增长能力产生疑虑。", source: "钛媒体", url: "https://www.tmtpost.com/8230054.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Anthropic称多数Claude模型算力低于10²⁶ FLOPs", desc: "Anthropic发布多数Claude模型，训练算力均低于10²⁶ FLOPs，包括推动AI能力前沿发展的模型。近期AI能力提升主要依赖算法改进，而非单纯增加算力。Anthropic认为，监管政策不应仅关注单次训练规模，还应考虑模型实际能力和AI加速研究速度。", source: "IT之家", url: "https://www.ithome.com/1/037/448.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "库克称苹果是台积电美国工厂最大客户", desc: "苹果董事会执行主席蒂姆·库克在台积电亚利桑那州新厂奠基仪式上宣布，苹果是台积电美国工厂的首个也是最大客户。双方合作始于近十年前，旨在美国本土发展先进半导体制造能力。今年将为苹果产品生产超过一亿颗先进芯片，并供应全球市场。苹果将支持台积电在亚利桑那州的扩张，并将其纳入总额4.01万亿元的美国投资承诺之中。", source: "IT之家", url: "https://www.ithome.com/1/037/361.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Nvidia季报延期，董事会调查黄仁勋", desc: "英伟达发布12b-25延期通知，无法按时提交2027财年第三财季财报。董事会独立调查CEO黄仁勋，财务内控出现重大缺陷，核心问题包括高层失范、信息传递失灵等。调查涉及黄仁勋与Megaspeed国际前高管往来，以及Ajay Puri与前销售负责人的关系。", source: "IT之家", url: "https://www.ithome.com/1/037/390.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Perplexity捕获自主AI黑客", desc: "Perplexity公司遭遇了一次针对其系统的网络攻击，攻击者使用了开源工具Cairn，该工具与广泛使用的Artex黑客工具类似。此次攻击试图窃取公司代币，揭示了网络安全面临的严峻挑战。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" }
+    ]
+  },
+  {
     date: "2026-12-04",
     weekday: "星期五",
     regioned: true,
