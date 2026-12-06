@@ -2785,6 +2785,28 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-06",
+    weekday: "星期日",
+    regioned: true,
+    summary: "【国内】今日AI产业政策发布密集，技术突破与产业动态并进，资本动作活跃。　【国外】AI模型竞争加剧，加密技术漏洞引发关注，芯片供应链问题凸显。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "公安部网安局通报2026年AI大模型监督检查情况", desc: "公安部网安局发布2026年AI大模型监督检查情况，指出超六成企业训练数据环节存在问题。检查发现，多数运营主体防护资源集中在模型少说错话层面，对模型输出内容、数据流转缺乏管控能力。信息安全风险隐患明显，谣言生成和电诈辅助等风险上升。", source: "IT之家", url: "https://www.ithome.com/1/037/692.htm" },
+      { region: "cn", cat: "policy", catLabel: "政策发布", title: "国家知识产权局发布专利申请指引", desc: "国家知识产权局发布“人工智能+”脑机接口相关专利申请指引，旨在阐释审查标准，提升专利申请质量，助推产业创新发展。指引指出，脑机接口可实现脑与外部设备间的单向或双向通信，有望在医疗康复等领域催生变革。随着技术更新迭代，相关专利申请凸显伦理等法律问题。", source: "IT之家", url: "https://www.ithome.com/1/037/687.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮", desc: "DeepSeek发布新模型，采用循环Transformer技术。4张GPU即可实现8轮循环，提升模型效率。对比此前技术，模型性能显著增强。", source: "量子位", url: "https://www.qbitai.com/2026/12/515552.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "MiniMax M4旗舰模型发布；DeepSeek发布开源AI风险管控文件", desc: "MiniMax发布新一代原生多模态大模型M4，总参数达2.74万亿，单Token激活660亿参数，支持百万Token上下文。M4适配华为950DT及平头哥真武M890等国产芯片，已在长程编码任务上表现提升，展现出国内模型与开源模型的前沿水平。MiniMax承诺将在完成安全评测后继续开放模型权重。", source: "极客公园", url: "http://www.geekpark.net/news/374873" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长", desc: "亚洲数据集团与IFA续签战略协议，进一步深化合作，赋能中国企业出海和全球化品牌布局。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元，IFA 2026在柏林举行，接待24万名观众和2000多家参展商。Lindner指出，创新步伐加快，机器人与物理AI技术进步，互联技术生态加速发展，企业正转向提供一体化体验。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "滴滴自动驾驶宣布将获得MUTUA战略投资，推进自动驾驶服务在欧洲落地", desc: "滴滴自动驾驶宣布获得MUTUA战略投资，将稳步推进自动驾驶服务在欧洲落地。MUTUA是欧洲领先的保险和金融服务集团，拥有丰富的行业经验和本地化运营积累。滴滴自动驾驶已连续安全运行超2300天，新一代自动驾驶车辆在国内示范应用区域开展无人载客服务，保持安全稳定的运行表现。基于滴滴在国际业务上的积累，滴滴自动驾驶正在加快全球化布局，积极携手本地合作伙伴，推动中国自动驾驶技术和服务在全球应用。", source: "IT之家", url: "https://www.ithome.com/1/037/704.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "MiniMax开源视频模型H3下载量破2亿，近30天平均下载速度约26次/秒", desc: "MiniMax发布开源视频模型H3，4个月下载量突破2亿次，近30天平均下载速度约26次/秒，衍生出1893个仓库，被全球超100家高校和实验室采纳。H3是通用型全模态生成系统，可生成2K分辨率、最长15秒视频，支持多种宽高比和分辨率尺寸。", source: "IT之家", url: "https://www.ithome.com/1/037/699.htm" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "DeepSeek发布AI风险管理政策，巴菲特千亿美元遗产交给子女管理", desc: "巴菲特千亿美元遗产交给子女管理，73岁女儿表示不知如何分配，DeepSeek发布AI风险管理政策，特斯拉叫停车载AI芯片项目。巴菲特遗产约1600亿美元，99.5%为伯克希尔股票，部分捐给家族基金会，最迟到2034年12月31日全部捐出。特斯拉因开发受阻，放弃AI4.5芯片项目。", source: "雷峰网", url: "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI和Anthropic发现互联网加密技术漏洞", desc: "OpenAI和Anthropic发布联合声明，称各自发现互联网安全底层密码学存在弱点。这些缺陷植根于当前密码系统的数学原理。两家公司已立即向美国政府披露这些弱点，并承认自己是12月2日NSA公告中提到的“前沿SI公司”，该公告建议加快向后量子密码学标准的过渡。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "英伟达CEO黄仁勋被调查，Nvidia股价下跌", desc: "NVIDIA在其最新SEC文件中解释了季度报告延迟的原因，指出“高层氛围”存在问题。公司指出，报告延迟是由于内部管理问题所致。这一情况对公司的运营和声誉产生了影响，但具体影响程度尚待观察。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "亚马逊云科技发布Gemini 4模型，支持香港特别行政区、澳门特别行政区用户", desc: "谷歌DeepMind工程师瓦伦·莫汉宣布，Antigravity周活跃用户突破500万。为庆祝，官方将为所有用户重置Gemini额度。目前，Antigravity支持香港、澳门用户使用，但并非所有套餐都能调用Gemini 4全部模型。", source: "IT之家", url: "https://www.ithome.com/1/037/679.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "DoorDash系统被黑客攻击，使用自动化AI工具窃取数据", desc: "DoorDash发布数据泄露事件，11月遭黑客攻击，使用“自动化AI工具”入侵系统。受影响用户信息包括姓名、邮箱、电话和地址等，涉及用户数不详。公司已直接联系受影响用户。", source: "The Verge", url: "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Steam平台大量低质量游戏泛滥", desc: "游戏行业分析机构Alinea Analytics发布统计，Steam平台2026年11月上线11,127项游戏及内容，其中约17%的1,925项内容峰值同时在线玩家数超过10人，超9000款游戏在线玩家不足10人。大量低质量游戏及AI生成内容涌入，优质作品面临激烈竞争，V社推出措施加快审核流程，应对合作伙伴注册量增长。", source: "IT之家", url: "https://www.ithome.com/1/037/650.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI年度收入达500亿美元", desc: "OpenAI发布年度营收报告，据报道其年化营收约为500亿美元。尽管本季度营收停滞，但公司面临两个新前沿模型的账单问题，同时广告收入可能有所改善。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" }
+    ]
+  },
+  {
     date: "2026-12-05",
     weekday: "星期六",
     regioned: true,
