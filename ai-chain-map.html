@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-07",
+    weekday: "星期一",
+    regioned: true,
+    summary: "【国内】今日AI产业政策密集发布，技术突破与产业动态活跃，投融资动作频繁。　【国外】美国政府对密码学监管加强，英伟达CEO黄仁勋未犯罪，苹果计划打造AI智能体商店，OpenAI营收超500亿美元。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国电信285B大模型正式发布", desc: "中国电信正式发布285B大模型，并针对7个场景进行测试。这一创新举措标志着中国电信在人工智能领域的进一步拓展。相较于以往的技术，此次发布的模型在性能和覆盖范围上均有显著提升。", source: "量子位", url: "https://www.qbitai.com/2026/12/515753.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "从1.8亿台设备验证的开源底座，看新一代AI硬件创意如何落地", desc: "北京市经济和信息化局等机构共同主办的2026通明湖论坛上，发布了首届openvela AI硬件全球开发者大赛创新成果。历时五个月，700余支队伍报名参赛，覆盖可穿戴设备、智能家居等领域，最终75支队伍晋级决赛。赛事期间，发放300余套开发板，联合Xiaomi MIMO开放算力资源，助力AI硬件创新落地。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/3vPXydP6NDtirHaR.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化", desc: "无问芯穹亮相2026腾冲科学家论坛，发布了基于RSI的算力基础设施发展新方案。该方案标志着算力基础设施迎来基于RSI的第三次跃迁，预示着算力基础设施的下一站是自进化。", source: "量子位", url: "https://www.qbitai.com/2026/12/515803.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "合成数据：具身智能的'预制菜'，不是'满汉全席'", desc: "光轮智能在WAIC 2026上提出，通过仿真合成数据，将机器人训练成本降低10倍以上。其仿真合成数据在规模化供给与场景多样性上比真机跨数量级，例如，将机器人训练中物理参数测量误差从0.01毫米降低至0.01以下，从而提高机器人实际操作精度。这一技术突破，有望推动具身智能行业的发展。", source: "钛媒体", url: "https://www.tmtpost.com/8231374.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长", desc: "亚洲数据集团与柏林国际电子消费品展览会（IFA）续签战略协议，将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元，IFA 2026在柏林举行，共接待来自155个国家的24万名观众，以及来自51个国家的2000多家参展商。IFA管理公司首席执行官Leif Lindner指出，创新步伐持续加快，机器人与物理AI技术不断进步，互联技术生态加速发展，越来越多的企业正从单一产品转向提供一体化体验。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阶跃星辰困在期权诉讼里，中国大模型创业潮面临挑战", desc: "阶跃星辰因期权纠纷陷入诉讼，至少10名前员工在北京、上海发起诉讼，争议焦点集中在期权回购价格、权益承接方式及公司拆除红筹架构后原有境外期权处理等问题。公司已准备1亿元回购资金。", source: "钛媒体", url: "https://www.tmtpost.com/8231159.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划", desc: "阶跃星辰发布“阶跃科研助力计划”，面向高校、科研院所及企业研究机构科研人员开放申请，提供专属模型API额度、开放生态合作资源等支持。计划已在官网正式上线，旨在让前沿模型进入真实实验场景，助力科研工作。该计划覆盖数据整理、仿真搭建、文献梳理等环节，入选者将获得包括模型API额度、开放生态合作资源、前沿能力优先内测等资源支持。", source: "雷峰网", url: "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦", desc: "搜狐创始人张朝阳在2026搜狐视频关注流国风盛典上谈及AI短剧，指出AI降低了制作门槛，从十几万人中选出有创意的剧，但称其为“电子榨菜”，看多了会烦。张朝阳还提到AI大模型在科研中提升效率，但算力投入高，商业回报需时间证明。他强调平台对表达形式保持开放，用户可用文字、图片、实拍或AI生成视频创作，但前提是账号背后的“真人”。", source: "IT之家", url: "https://www.ithome.com/1/037/996.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国政府加强密码学监管，要求AI研究人员取得安全许可", desc: "OpenAI 首席执行官萨姆 · 奥尔特曼表示，密码学是“重大的国家安全议题”，美国政府应制定规则。奥尔特曼认为，政府应对密码学研究地点和方式有意见，开发新型加密算法需政府与企业紧密合作。美国国家安全局考虑实施多项限制措施，包括要求AI研究人员取得安全许可，限制商业化AI模型发现加密算法漏洞的能力。奥尔特曼强调，AI模型在数学能力提升，未来将发现加密系统重大漏洞，但需转向更安全的加密系统。", source: "IT之家", url: "https://www.ithome.com/1/038/106.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国加州通过新规，要求AI客服必须能转人工", desc: "美国加州通过AB 1609法案，要求年收入超5亿美元的企业在AI客服中明确告知客户与AI交互，并提供人工客服联系渠道，该法案将于2027年1月1日生效。同时，AB 1979法案要求医疗机构使用AI聊天机器人时需告知患者并说明如何联系人工医疗服务提供者。此法规旨在建立透明度，确保消费者始终能找到真人客服。", source: "IT之家", url: "https://www.ithome.com/1/038/094.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国司法部：无证据证明黄仁勋犯罪", desc: "美国司法部表示无证据证明英伟达及CEO黄仁勋犯罪，英伟达股价涨超7.37%；苹果探讨为AI智能体建立新型应用商店，用户下载应用时可能自动安装AI智能体；韩国为大学生提供免费AI。", source: "极客公园", url: "http://www.geekpark.net/news/374949" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI和Anthropic发现互联网加密存在弱点", desc: "OpenAI和Anthropic发布联合声明，指出互联网安全基础的密码学存在弱点。这些缺陷深植于我们当前密码系统的数学中。两家公司已立即向美国政府披露这些弱点，并承认自己是12月2日NSA公告中提到的“前沿SI公司”，该公告建议加快向后量子密码学标准的过渡。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI和Anthropic称新发现的加密漏洞“不是立即威胁”", desc: "OpenAI和Anthropic共同发布声明，讨论近期研究发现的新密码学漏洞，称其“并非立即威胁”。该研究引发联邦安全机构警觉。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "DoorDash系统被黑客利用自动化AI工具入侵", desc: "DoorDash发布数据泄露公告，11月遭受网络攻击，黑客利用“自动化AI工具”入侵系统，暴露用户地址和联系方式。受影响用户已直接通知，受影响数据包括姓名、电子邮件地址、电话号码和送货地址等，涉及少量Dasher的配送次数。", source: "The Verge", url: "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "Vibe-coding公司关闭AI应用构建器，估值达1亿美元后关停", desc: "Anything公司宣布关闭其AI应用构建器，一年前该公司估值达到1亿美元。该公司建议其应用构建客户迁移至竞争对手Replit。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "AI视频重塑现实，难以区分真假", desc: "The Verge报道，AI视频技术已能在2026年将现实重新构图，使得区分真假变得前所未有的困难。这些最新视频工具能够利用真实世界拍摄的素材作为视频的基点，创造出既不完全真实也不完全由AI伪造的内容。", source: "The Verge", url: "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat" }
+    ]
+  },
+  {
     date: "2026-12-06",
     weekday: "星期日",
     regioned: true,
