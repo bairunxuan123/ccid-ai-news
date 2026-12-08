@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-08",
+    weekday: "星期二",
+    regioned: true,
+    summary: "【国内】今日AI产业政策发布密集，技术突破与产业动态并行，投融资活跃。　【国外】AI芯片、算力、政策监管等方面均有重大进展，AI产业持续升温。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "商汤携手昆明呈贡区，打造万P国产智算集群", desc: "商汤科技携手昆明市呈贡区，共建国产智算中心并探索Token工厂运营模式。项目分阶段推进，预计今年年内完成一期4100P国产算力建设，后续将分期扩容至10,000P算力规模，打造西南地区高性能智算集群标杆。此举将为云南及南亚、东南亚地区提供高效、普惠的算力服务，助力云南将绿色能源优势转化为数字经济发展新动能。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "MiniMax M4刷新开源模型新纪录，2.7T参数", desc: "极客公园报道，MiniMax公司发布了内部代号M78的模型MiniMax M4，该模型具有2.74万亿总参数，刷新了开源模型新纪录。M4在复杂创意工程落地方面表现出色，通过三套难度递增的全栈项目测试，展现了强大的实力。", source: "极客公园", url: "http://www.geekpark.net/news/375030" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "蚂蚁数科开源高安全零知识证明虚拟机，应对AI冲击", desc: "蚂蚁数科发布了开源高安全零知识证明虚拟机，旨在应对传统密码算法受AI冲击的挑战。该虚拟机采用零知识证明技术，提供高安全性，支持多种应用场景。此举有助于推动密码学领域的创新发展，为数字安全提供新的解决方案。", source: "InfoQ", url: "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "豆包工作AI同事发布，Agent进企业", desc: "豆包工作在飞书上正式开放「AI 同事」功能，该功能名为「豆包工作伙伴」，已吸引千余家企业试用，包括元气森林、韵达、名创优品、博世中国等。这是国内首个拥有独立身份的团队智能体，与个人助理类 Agent 不同，AI 同事有工牌、部门和直属上级，入职需企业管理员审批。该功能旨在提升团队整体产出，解决跨群沟通、交接等问题。", source: "极客公园", url: "http://www.geekpark.net/news/374935" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "华为Atlas 150加速MiniMax-H3，实现端到端实时率<1", desc: "华为计算发布Atlas 150加速卡，实现端到端实时率小于1。使用8张Atlas 150加速卡，5秒视频生成仅需4.379秒，15秒视频生成仅需13.859秒。基于MiniMax-H3文生音视频任务，在1344×768、24 FPS测试规格下，较视频播放时长缩短。", source: "IT之家", url: "https://www.ithome.com/1/038/297.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里巴巴推出AI视频生成模型HappyWan", desc: "阿里巴巴推出AI视频生成模型HappyWan，支持单次直出最长45秒视频，最多接收70个参考素材，API价格最低每秒0.3元，按45秒计算仅需13.5元起。HappyWan已在多个平台上线，包括官网、千问AI平台等，全面升级生成时长、全能参考、画面质感、多语言适配及精准编辑等维度。", source: "IT之家", url: "https://www.ithome.com/1/038/316.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国电信香港AI智算中心揭幕，规划总容量超100MW", desc: "中国电信·香港 AI 智算中心今日揭幕，规划总容量超 100MW，连接三大海缆登陆站，为 AI 大模型训练、高性能算力托管、企业出海业务提供支持。中国电信计划“十五五”期间在港投入规模超百亿，打造智能算力、国际海缆、数智服务三大枢纽，赋能香港繁荣发展。此外，还将推进量子、天翼云息壤等前沿技术业务落地。", source: "IT之家", url: "https://www.ithome.com/1/038/246.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "三大门户的AI避险记，搜狐未做大模型庆幸入场", desc: "搜狐、网易、新浪三大门户在AI时代选择不重仓通用大模型，过去三年内，国内头部科技公司投入百亿级资金在算力、基座模型和应用买量上，而这三家老牌互联网公司早在移动互联网时期就找到了脱离门户的新活法，AI时代只是顺着各自的惯性延续。", source: "钛媒体", url: "https://www.tmtpost.com/8231640.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "美国司法部：无证据证明黄仁勋犯罪", desc: "美国司法部长Todd Blanche在多个周日新闻节目中为Nvidia辩护，表示其并未犯下任何罪行。在此次事件中，Nvidia并未涉及具体的发布、融资或推出产品等行为，但该公司的行为引发了广泛关注。目前，Nvidia的后续计划尚不明确。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "SK海力士研究在HBM基底芯片中集成计算功能", desc: "SK 海力士正在研究在下一代高带宽内存（HBM）基底芯片中集成计算功能，旨在分担 GPU 运算压力。据业内人士透露，SK 海力士正研究一种新的计算分工模式，简单运算交给内存，复杂运算仍由 GPU 完成。这种设计不仅能提升处理速度和能效，还有望缓解散热难题。过去，HBM 主要负责存储数据，并将数据快速传输给 GPU，而 SK 海力士的新思路是让基底芯片也具备计算能力，从而分担 GPU 的运算任务。", source: "IT之家", url: "https://www.ithome.com/1/038/327.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "AI芯片越做越大，先进封装怎么跟？", desc: "英特尔代工先进封装与后道制造执行副总裁李锡熙在英特尔代工先进封装圆桌会上提到，随着AI芯片算力提升，内存墙问题凸显，先进封装技术需跟上AI芯片需求。在单芯片2D封装中，芯片封装直接影响内存带宽，而带宽等于位宽乘以每条通道的数据速", source: "雷峰网", url: "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Nvidia、Microsoft和OpenAI合作连接AI代理", desc: "Nvidia、Microsoft、OpenAI和Notion共同支持一项旨在连接跨平台AI代理的新计划。该计划承诺采用新的和现有的“可互操作上下文”标准，允许不同AI代理之间共享技能、插件和指令。未来，这些公司承诺扩大对支持可互操作上下文标准的支持。在标准已存在的情况下，将采纳并扩展它们；在标准不存在的情况下，将开发新的标准。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI申请驳回校园枪击案诉讼", desc: "OpenAI申请驳回由坦布勒里奇校园枪击案引发的诉讼，称没有义务向警方预警。法庭文件显示，OpenAI主张法律没有要求其就枪手与ChatGPT的对话或犯罪行为向执法部门通报。案件涉及ChatGPT用户后续伤害他人，核心问题是聊天机器人厂商是否对用户及可能被伤害的人负有注意义务。OpenAI否认需承担心理治疗师般的“特殊预警义务”。", source: "IT之家", url: "https://www.ithome.com/1/038/326.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药", desc: "OpenAI和Anthropic在AI领域遭遇困境，OpenAI11月年化收入约500亿美元，亏损109亿美元，AnthropicIPO募资810亿美元，估值1.5万亿美元，上市第四个交易日跌破发行价。与此同时，AI制药领域却迎来热潮，Isomorphic Labs完成50亿美元C轮融资，全年AI制药企业累计融资232亿美元，创历史新高。", source: "钛媒体", url: "https://www.tmtpost.com/8231521.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI寻求驳回学校枪击案诉讼", desc: "OpenAI试图驳回Tumbler Ridge学校枪击案的诉讼，否认法律责任，在联邦法官拒绝其封存ChatGPT对话摘录后不久。该案件涉及的法律责任问题引发了广泛关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国司法部：审查苹果Apple Watch新AI功能", desc: "美国新罕布什尔州总检察长正在审查苹果公司Apple Watch的全新AI功能，该功能可连续监听周围声音并生成文字记录或AI摘要。404 Media测试发现，Apple Watch录下了无关对话和电话内容，引发合法性问题。新罕布什尔州司法部数据隐私部门已与苹果联系，评估技术在本州法律下的影响。", source: "IT之家", url: "https://www.ithome.com/1/038/314.htm" }
+    ]
+  },
+  {
     date: "2026-12-07",
     weekday: "星期一",
     regioned: true,
