@@ -2785,6 +2785,149 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-09",
+    weekday: "星期三",
+    regioned: true,
+    summary: "【国内】中国AI产业政策密集发布，技术突破与产业动态活跃，投融资事件频发。　【国外】AI监管加强，技术突破与产业动态并行，资本运作活跃。",
+    items: [
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "中科曙光将发布搭载国产全新GPU的超节点产品",
+        desc: "中科曙光即将发布搭载国产全新GPU的系列超节点产品，其中旗舰产品在峰值算力、HBM带宽等核心维度上可部分对标英伟达GB300 NVL72。该产品峰值算力可达1440 PFLOPS（稀疏），GPU内存达20TB、总带宽最高约576TB/s。与英伟达GB200 NVL72相比，国产厂商向384卡、4096卡迈进。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/038/984.htm"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "剪映官方插件上线豆包工作，一周使用次数超1000万",
+        desc: "剪映官方插件独家上线豆包工作一周，使用次数已超1000万，支持一句话调用剪映完成视频剪辑与多轨编辑。豆包工作自8月25日发布以来，持续拓展专业办公与内容创作能力，已接入Kimi、GLM、DeepSeek等第三方模型，日活跃用户数突破800万，企业客户年度经常性收入突破20亿元。",
+        source: "雷峰网",
+        url: "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "字节跳动宣布组织架构调整，CEO兼任大模型负责人",
+        desc: "字节跳动宣布组织架构调整，CEO梁汝波兼任大模型负责人，推动产品与技术职能化以适应AI快速发展。调整涉及信息平台和AI两大业务领域，信息平台业务方面，抖音、TikTok等产品团队整合，AI业务方面，梁汝波负责大模型部门。新成立的“产品战略”部门由支颖统筹各产品的业务规划。",
+        source: "极客公园",
+        url: "http://www.geekpark.net/news/375087"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "卡巴斯基：2026年恶意文件发现量增长4.4%，AI仿冒攻击增长3倍",
+        desc: "卡巴斯基发布《2026年安全公告》，显示2026年平均每天发现52.2万个新恶意文件，较2025年同比增长4.4%，AI仿冒攻击增长3倍，涉及ChatGPT、Claude等AI工具。亚太地区漏洞利用程序检测数量增长35%。卡巴斯基强调，其安全解决方案已拦截所有攻击。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/038/940.htm"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "天翼电信终端公司联合优必选发布人形机器人营业员“小优”",
+        desc: "天翼电信终端公司与优必选联合发布超仿生人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展。该机器人基于优必选超仿生人形机器人U1 Pro打造，拥有独创双支点仿生颈椎，覆盖人类90%的基础动作，搭载全球首个面向长期陪伴场景的情感大模型，可识别20余种细粒度情绪，准确率超90%。优必选将联合天翼电信终端持续优化服务场景，重点提升迎宾接待、业务咨询等能力。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/038/935.htm"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "MiniMax M4刷新开源模型新纪录，参数达2.74万亿",
+        desc: "MiniMax发布了2.74万亿参数的旗舰模型Minimax M4。这款模型在复杂创意工程落地测试中表现出色，将开源模型带至新高度。M4刷新了开源模型新纪录，其性能与GPT 6.2 Astra、Claude fable5.2等模型相当。",
+        source: "钛媒体",
+        url: "http://www.geekpark.net/news/375030"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "700万行引擎用AI重写5遍，性能暴涨900倍",
+        desc: "InfoQ报道，智能体AI在几周内重写了700万行引擎代码，经过5次改进，性能提升了900倍。尽管AI只改进了1%，但游戏的灵魂依然依赖手写代码。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "中美数据中心走不同路，中国“东数西算”写入“十五五”规划",
+        desc: "摩根大通在2026年9月分析中估算，美国五家最大超大规模云厂商资本开支将达6970亿美元，比年初预期上调1730亿美元。然而，电力荒制约美国数据中心发展，变压器交货周期从2023年的平均140周延长至2026年的150周。与此同时，中国将“东数西算”纳入“十五五”规划，推动数据中心行业走向不同道路。",
+        source: "钛媒体",
+        url: "https://www.tmtpost.com/8228788.html"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "微软总裁史密斯呼吁强制AI模型安全测试",
+        desc: "微软总裁布拉德·史密斯呼吁美国政府通过立法，对最先进的AI模型实施强制安全测试。他强调，仅依靠企业自愿披露信息不足，并指出自我监管难以维系公众信任。史密斯建议国会赋予行政部门下属机构强制推行安全标准的法定权力，并以美国食品药品管理局为例。此主张延续了他此前对AI监管的立场，包括成立新的政府机构制定监管规则。此外，微软与其他科技公司共同呼吁全球采用更先进的加密技术，应对AI对敏感信息保护系统的威胁。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/038/975.htm"
+      },
+      {
+        region: "intl",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "美国五州财政官员要求暂缓将Anthropic纳入指数",
+        desc: "美国五州财政部长和审计长敦促主要股票指数编制机构暂缓将Anthropic纳入指数。Anthropic于11月19日完成史上规模最大的IPO，募资813亿美元，估值达1.5万亿美元。官员们担心，SpaceX今年IPO后快速纳入指数的做法可能带来股价剧烈波动风险，呼吁在市场充分了解公司情况前谨慎纳入。富时罗素计划12月11日收盘后将Anthropic纳入罗素美国指数，纳斯达克则计划12月21日将其纳入纳斯达克100指数。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/038/978.htm"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "谷歌Gemini 4 Neon缓存搬上SSD",
+        desc: "谷歌发布了Gemini 4 Neon缓存，采用SSD存储，提供免费存储12小时，命中直接打0.5折。该缓存支持免费存储12小时，命中率0.5折优惠，较此前技术规格提升显著。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "Anthropic禁止使用Claude研究加密漏洞",
+        desc: "Anthropic发布安全措施，禁止用户利用Claude研究破解广泛使用的加密算法。该措施旨在防止用户通过Claude研究破解广泛使用的加密算法，以增强网络安全。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      },
+      {
+        region: "intl",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "三星收购散热巨头Modexus",
+        desc: "三星电子宣布收购全球领先的热管理技术企业Modexus Solutions，交易股权价值约145亿美元。此次收购将扩大三星在数据中心制冷领域的业务布局，预计于2027年年中完成交割。通过整合Modexus的丰富产品组合和客户资源，三星将为全球AI数据中心制冷解决方案市场奠定基础。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/038/964.htm"
+      },
+      {
+        region: "intl",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "Concept筹集1800万美元",
+        desc: "Concept公司成功融资1800万美元，致力于教导AI代理如何成为优秀的同事。公司创始人Kong表示，当前AI代理在理解公司使命、个人目标和角色方面存在巨大差距。此次融资将助力公司开发相关技术，提升AI代理的协作能力。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+      },
+      {
+        region: "intl",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "Inco AI筹集4500万美元",
+        desc: "Inco，一家成立仅六个月的新创公司，成功融资4500万美元，利用AI代理技术加速其他AI的运行速度和降低成本。因其所需芯片昂贵且研究对任何人免费开放，Inco相信其宝贵的工程知识将使其保持领先地位。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      }
+    ]
+  },
+  {
     date: "2026-12-08",
     weekday: "星期二",
     regioned: true,
