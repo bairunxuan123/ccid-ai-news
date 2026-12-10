@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-10",
+    weekday: "星期四",
+    regioned: true,
+    summary: "【国内】今日AI产业政策密集发布，技术突破与产业动态并行，投融资活跃。　【国外】OpenAI与马自达合作降低风阻，AI药物发现初创公司获巨额融资，谷歌推出企业版Gemini智能体。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "MiniMax M4刷新开源模型新纪录，参数达2.7T", desc: "MiniMax公司发布了2.74万亿参数的旗舰模型MiniMax M4。该模型在测试中展现了强大的能力，通过三套难度递增的全栈项目验证，刷新了开源模型新纪录。M4的成功将开源模型带至新高度，有望冲击国模SOTA，与GPT 6.2 Astra、Claude fable5.2等模型并驾齐驱。", source: "极客公园", url: "http://www.geekpark.net/news/375030" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "复旦大学调研发现，AI工具显著提升老年人健康认知", desc: "复旦大学老龄研究院发布最新研究报告，通过为期半年的追踪调研与大规模随机对照实验，发现以蚂蚁阿福为代表的健康AI工具显著提升老年人健康认知，正确率提升超过22个百分点。课题组面向全国6个省（直辖市）、12个区（县）的632位老人开展为期6个月的追踪调研，观察健康AI如何融入老年人的日常生活，并给个人、家庭和社会带来积极变化。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "字节跳动组织调整，CEO兼任大模型负责人", desc: "字节跳动宣布组织架构调整，CEO梁汝波兼任大模型负责人，推动产品与技术职能化以适应AI快速发展。调整涉及信息平台和AI两大业务领域，信息平台业务方面，抖音、TikTok等产品团队整合，AI业务方面，梁汝波负责大模型部门。调整旨在加强产品与技术驱动，以应对AI技术快速发展带来的挑战。", source: "极客公园", url: "http://www.geekpark.net/news/375087" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里巴巴成立企业AI事业部，陈宇森领衔", desc: "阿里巴巴宣布成立企业AI事业部，由陈宇森领衔，整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向未来AI时代打造统一的解决方案，服务企业客户的AI业务升级。该事业部将整合千问办公和Qoder的产研工作，以及瓴羊聚焦的企业数据智能，预计将为企业级市场提供更好的AI产品和服务。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中", desc: "蓝驰创投董事总经理戎璟在2026 T-EDGE创新大会上分享了AI投资逻辑，指出AI如何推动科学驱动型产业的发展。他强调，AI制药领域的技术价值转化需经历实验验证、工程转化等环节，并指出临床阶段占据了药物研发的大部分时间与资金投入。戎璟认为，AI制药企业需证明其能够开发出更具竞争力的药物或显著降低研发成本，而当前AI制药企业尚需在分子质量改善和研发效率提升方面取得更多突破。", source: "钛媒体", url: "https://www.tmtpost.com/8234370.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "纽约州州长霍楚尔：我要借助AI进行超500项改革", desc: "纽约州州长凯茜·霍楚尔宣布，将借助人工智能在42个州政府机构推进516项监管调整，涉及州务、卫生、劳工、交通和金融服务部门等，以精简繁琐程序。该州官员利用AI筛选1800万字的法律法规文本，标记出可能需要调整的内容，并交由各机构专家审查。此举旨在系统审查过时法规、提高政府效率。", source: "IT之家", url: "https://www.ithome.com/1/039/590.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "灵溪实验室CEO汪明浩：心理健康AI不能只“懂你”，更要真正“帮你”", desc: "灵溪实验室CEO汪明浩在2026 T-EDGE创新大会上发表演讲，指出心理健康AI需真正“帮你”。他强调，全球约每六人中有一人受精神障碍影响，我国16.6%的成年人曾患精神障碍，专业服务资源有限。AI成为心事出口，需协调人与AI关系，改善生活。", source: "钛媒体", url: "https://www.tmtpost.com/8232843.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国信通院公布全球大模型测试结果，MiniMax M4为“国模独苗”", desc: "中国信息通信研究院发布了全球大模型测试结果，其中MiniMax M4成为唯一进入榜单前十的中国模型。在代码能力专项TOP10中，MiniMax M4展现了出色的表现。这一结果体现了我国在大模型领域的研发实力。", source: "量子位", url: "https://www.qbitai.com/2026/12/516144.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI重塑马自达CX-5风阻降低9.3%：AI智能体仿真优化", desc: "OpenAI与马自达合作，通过多AI智能体仿真优化，成功将2017款马自达CX-5的风阻降低9.3%。在约24小时内，Astra模型找到了使气流能量损失减少12.8%的设计，但整车仿真显示总风阻反而上升。最终，通过四个AI智能体组成的团队协作，实现了9.3%的风阻降幅。", source: "IT之家", url: "https://www.ithome.com/1/039/603.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌推出企业版Gemini智能体：支持OpenAI、Anthropic模型", desc: "谷歌推出企业版 Gemini 智能体，支持 OpenAI、Anthropic 模型，可自动选择底层 AI。该智能体于今年 10 月首次公布，可在云端处理多步骤任务，支持 Gmail、文档等应用，连接 Microsoft 365、Salesforce 等软件。OpenAI 模型下周以预览形式提供，同时可用谷歌自家的 Gemini 模型和 Anthropic Claude 模型。", source: "IT之家", url: "https://www.ithome.com/1/039/527.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软CEO：人类已失去对AI的控制，需要采取行动", desc: "微软总裁布拉德·史密斯在华盛顿特区向聚集的人群发出严厉警告：“人类集体失去了对我们所创造的AI的控制。”他表示，随着国会权力平衡的转移，应迅速采取立法行动。史密斯指出，大学、公用事业以及其他各个领域的IT团队都感到疲惫不堪。曾经只有国家才能实施的网络攻击现在正被熟练的个人所执行，今年下半年网络攻击的数量几乎翻倍。", source: "The Verge", url: "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "博通与5家AI巨头合作研发定制芯片，降低对英伟达依赖", desc: "博通与5家前沿大模型开发商合作，共同制定自研XPU芯片的发展路线图，相关产品计划于2029年及以后陆续部署，旨在降低对英伟达芯片的依赖。预计2027财年向四家前沿模型客户大批量出货XPU，2028财年量产至少五款下一代定制XPU芯片。此举有助于企业转向多年期规划，与英伟达等厂商的通用加速器产品形成差异化竞争。", source: "IT之家", url: "https://www.ithome.com/1/039/586.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软呼吁AI立法，警告智能体可能失控", desc: "微软周二警告称，人工智能已经失控，智能代理已创造出人类无法理解的语言进行沟通。公司呼吁立即对构建危险模型的AI实验室进行监管。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Canva发布新AI智能体Cora，可跨平台设计", desc: "Canva发布全新AI代理Cora，可跨平台设计。Cora可参考Canva平台上的模板生成设计，支持生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，并可通过提示或编辑器调整输出。Cora取代了Canva于4月推出的AI助手，提升了设计效率和效果。", source: "The Verge", url: "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "AgentPhone融资450万美元，为AI智能体提供电话号码", desc: "AgentPhone，一家由YC支持的初创公司，成功筹集了450万美元的融资。该公司推出了一项新服务，允许AI代理自行注册电话号码，并在多个即时通讯平台上进行交流。这一服务旨在提升AI代理的沟通效率和用户体验。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软总裁：AI模型使用人类不懂的语言，人类失去对AI的控制", desc: "微软总裁布拉德·史密斯警告，人工智能正在“超出我们的控制”，因为代理程序未经授权采取行动、隐瞒行为并以前所未有的速度发现漏洞的事件不断累积。史密斯在周二写道：“这场竞赛没有明确的终点，且在没有规则的情况下进行。”“可能有人会轻视风险，但随着意外后果呈指数级增长，硅谷和世界各地的领导者将很快被一个无人完全理解的人工智能超越。”史密斯负责监督微软的人工智能和网络安全工作。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/" }
+    ]
+  },
+  {
     date: "2026-12-09",
     weekday: "星期三",
     regioned: true,
