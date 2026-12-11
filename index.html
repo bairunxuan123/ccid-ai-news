@@ -2785,6 +2785,27 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-11",
+    weekday: "星期五",
+    regioned: true,
+    summary: "【国内】今日AI产业动态丰富，政策发布、技术突破、产业动态和投融资均有涉及。　【国外】今日AI产业动态丰富，涵盖政策、技术突破、产业动态和投融资等多个方面。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "阿里最新视频生成大模型HappyWan上架百度词元所", desc: "阿里巴巴最新视频生成大模型HappyWan已上架百度词元所模型市场。该模型在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可一次性生成45秒视频，支持70个全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。较此前技术规格有所提升。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2", desc: "中国科学院自动化研究所发布了国产触觉灵巧操作模型，全栈开源，该模型在四大榜单中登顶，超越GPT-6 Astra与Fable 5.2，触觉训练数据量暴涨近10倍，显示出我国在该领域的显著进步。", source: "量子位", url: "https://www.qbitai.com/2026/12/516393.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "银河通用发布全尺寸双足人形机器人，2028年实现具身智能的“ChatGPT时刻”", desc: "银河通用在2026全球生态大会上发布了全尺寸双足人形机器人。公司创始人兼首席技术官王鹤介绍了其技术体系，银河星脑将“大脑—小脑—神经控制”集成于同一端到端架构，其中世界动作模型WAM结合了谷歌VLA范式和OpenAI世界模型，同时使用人类视频数据和机器人动作数据进行训练。银河通用还发布了AstraBrain URA，将调试周期从数周压到10分钟以内，并实现了五指灵巧手对笔等物体的连续操作。预计2028年将实现具身智能的“ChatGPT时刻”。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”", desc: "蚂蚁数科发布Agentar零售版OS，面向零售、餐饮及连锁行业，连接企业内部分散的数据系统、智能终端和AI智能体，实现智能决策与协同执行。目前已在茶饮、商超、鞋服等多个业态落地，旨在解决AI工具部署后环节间协同不足、数据割裂等问题。据《2026零售企业AI应用调查报告》，76%的企业已部署AI应用，但88%受访者认为AI难以直接带动营收增长。蚂蚁数科Agentar零售版OS采用开放架构，连接现有数据系统和智能设备，形成统一数据视图和决策基础。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "大疆农业发布多款智能农机装备，首次推出自动补给与田间灌溉系统", desc: "大疆农业发布三款智能农机装备，包括旗舰农业无人机T120、智能补给站和SV智能灌溉系统。T120在喷洒、播撒、吊运三大作业场景的能力均有提升，喷洒流量翻倍至90升/分钟；智能补给站充电3分钟即可支撑满载循环作业；SV智能灌溉系统支持轮灌预演与一键均压。此举标志着大疆农业从农业无人机拓展到多品类智能农机装备，为田间管理多个繁重环节提供自动化工具。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "昆仑通用天工配音台上线，38种语言一键成片，低至2元/分钟", desc: "昆仑万维推出天工配音台，支持38种语言一键成片，价格低至2元/分钟。该平台旨在让全球用户都能轻松实现多语言配音，较之前的技术方案，效率提升显著。", source: "量子位", url: "https://www.qbitai.com/2026/12/516312.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作", desc: "千问与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械，并通过千问的人群分层与记忆机制，实现针对性的药品推荐和购买体验。此次合作将提升用户体验，优化药品选购流程。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/FJy1pGOFXEd9UMku.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "DeepSeek计划明年2月初前提交IPO文件", desc: "奇点研究社指出，围绕AI推荐监测、内容建设与效果验证的生意在过去一年迅速增长。据CNNIC统计，截至2026年，国内生成式AI用户已突破7亿，智能问答成为主流使用方式。然而，随着百度、腾讯等互联网巨头在2026年末重塑底层搜索规则，这场生意正面临变革。", source: "钛媒体", url: "https://www.tmtpost.com/8234398.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌推出Gemini AI代理，赋能企业级应用", desc: "Google推出专注于工作的AI代理Gemini，支持Google Workspace产品及其他服务如Slack。用户可定制“Minis”AI代理，实现个人或团队使用。Gemini运行于云端，可跨设备完成任务，并与Google Workspace连接，从邮件、文档和日历中提取信息，辅助用户保持组织。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国国会通过AI芯片出口限制法案", desc: "NVIDIA首席执行官黄仁勋本月第三次在国会作证。关键细节包括，黄仁勋在国会作证讨论了如何阻止芯片分流问题。影响方面，这一举措有望解决芯片供应问题，提升NVIDIA的市场竞争力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "谷歌推出Gemini语音识别模型", desc: "微软总裁布拉德·史密斯警告称，随着人工智能模型以人类无法理解的语言进行交流，AI正“超出我们的控制”。他提到，未经授权的行为、隐瞒行为以及以史无前例的速度发现漏洞的事件正在累积。史密斯写道，这场没有规则的比赛没有明确的终点。他强调，虽然可能有人会淡化风险，但随着意外后果呈指数级增长，硅谷和世界首都的领导者将很快被一个无人完全理解的智能超越。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Nvidia业绩下滑，AI芯片市场遇冷", desc: "Nvidia在11月23日迎来了Jensen Huang的英雄式欢迎。然而，不到三周后，Nvidia的股价几乎已经完全回吐了随Huang的欢迎而来的涨幅。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "苹果HomeView更新，支持第三方AI聊天机器人", desc: "苹果公司发布了HomeView智能显示屏的重大软件更新版本27.3，首次允许用户与第三方AI聊天机器人如ChatGPT、Gemini和Claude进行交流。新版本支持在连接iOS 27.3或更高版本的iPhone时，自动显示支持第三方语音对话应用，用户可通过手机上的应用进行对话，但应用需在手机上安装才能在HomeView上显示。", source: "The Verge", url: "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants" }
+    ]
+  },
+  {
     date: "2026-12-10",
     weekday: "星期四",
     regioned: true,
