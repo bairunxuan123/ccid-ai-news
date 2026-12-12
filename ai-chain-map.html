@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-12",
+    weekday: "星期六",
+    regioned: true,
+    summary: "【国内】国内AI产业政策密集发布，技术突破与投融资活跃，产业动态丰富。　【国外】OpenAI发布GPT-6.3 Astra，AI办公赛道持续升温，政策监管加强。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "华为昇腾芯片加速AI生态发展，迈向10T级规模", desc: "华为副总裁、计算产品线总裁张熙伟在2026昇腾开源软件大会上表示，明年国内大模型参数规模将从T级加速迈向10T级规模，昇腾超节点已成为国内大模型训练与推理部署的共同选择。华为将进一步提升软件生态易用性，支撑下一代模型预训练，构建完整的昇腾原生生态。过去一年，基于昇腾原生合作，已推出DeepSeek、MiniMax等有竞争力的模型和能力并开源反哺产业。", source: "IT之家", url: "https://www.ithome.com/1/041/040.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "MiniMax模型MIM向科研机构开放", desc: "MiniMax公司今日宣布，其内部模型MIM即日起向科研机构分级开放。该模型在部分前沿研究能力上超出预期，预计将助力科研机构在人工智能领域取得突破。此次开放将覆盖多个科研机构，旨在推动人工智能技术的进一步发展。", source: "量子位", url: "https://www.qbitai.com/2026/12/516558.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "鹿明机器人完成数亿元A+轮融资，拓展高价值产业场景", desc: "鹿明机器人近日完成数亿元A+轮融资，用于研发机器人技能生产系统、量产本体和开发新产品，同时拓展高价值产业场景。在具身智能投资浪潮下滑的大背景下，鹿明机器人逆势融资，成立不到两年半即获大额融资，堪称行业“逆行者”。2026年6月，国内具身智能行业投融资高峰后，融资金额一路下滑，而鹿明机器人却独善其身，其独特的定位——既做人形、四足机器人，又做机器人产业的数据工厂，为同行提供数据服务，成为其成功的关键。", source: "钛媒体", url: "https://www.tmtpost.com/8238148.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "网易有道CEO周枫：生产力AI的起点", desc: "网易有道CEO周枫发布《2026年终观察：生产力AI的起点》。在个人公众号中，他深入探讨了生产力AI的发展趋势。该观察文章对AI在生产力领域的应用进行了全面分析，并展望了未来发展方向。", source: "量子位", url: "https://www.qbitai.com/2026/12/516554.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "无问芯穹中标广东联通产互AI+PC项目", desc: "无问芯穹成功中标广东联通产互AI+PC项目，采用端云协同全栈技术，加速端侧智能落地。项目攻坚整机推理、端云协同与内生安全三道关卡，为智能终端提供强大支持。", source: "量子位", url: "https://www.qbitai.com/2026/12/516549.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "工具派失灵，三元课堂兴起：AI教育新分水岭", desc: "启鸣达人教育AI科技公司推出了三元课堂派，该模式将AI嵌入课堂，成为协作角色。据洛图科技统计，2026年第三季度学习平板全渠道销量同比下滑30.8%，孩子们更倾向于使用豆包爱学、小猿AI等对话追问的免费应用。三元课堂派通过捕捉学生演算停顿时长、答题轨迹等，将思考过程沉淀成实时“认知画像”，帮助老师解放重复性工作，更多关注学生思维引导和个性化沟通。", source: "雷峰网", url: "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "CANN开源一年多，中国AI基础软件跨拐点", desc: "中国AI基础软件CANN开源一年多后，实现了从“被动适配”到“原生共创”的转变。这一进展标志着中国AI基础软件在技术上的重要突破。相较于之前，CANN的更新和优化更加贴近用户需求，为后续发展奠定了坚实基础。", source: "InfoQ", url: "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "丘成桐：加大基础科学投入，AI与产业共发展", desc: "菲尔兹奖得主丘成桐在特别主旨演讲中强调加大基础科学投入，主张AI作为工具辅助揭开自然奥秘，指出AI虽具逻辑推理能力，但无法实现观念的跃迁。他呼吁产学研界支持基础科学、专用模型开发、年轻人培养，并允许自由探索的评价方式，以应对AI带来的挑战。丘成桐认为，中国数学与海外存在差距，现有机遇应把握，加大基础科学投入，让科学家与AI共同发展。", source: "IT之家", url: "https://www.ithome.com/1/040/973.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "华工博士团队创业，瞄准仿生机器人‘造脸’", desc: "华南理工大学未来技术学院博士团队创立广州类颜智能科技有限公司，专注于仿生人脸表情控制与情感交互技术。公司成立两个月，已推出两款仿生人形机器人“曜K01”“昭V01”，并与灵肌宇宙合作。目前，类颜科技正自研可穿戴式人脸表情采集设备，已积累超100人的面部运动数据。", source: "雷峰网", url: "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "具身机器人的人才战：大脑在升值，算法年薪高达300万元", desc: "宇树招股书显示，人形机器人均价两年内跌去七成以上，2026年G1均价从16.75万元降至15.59万元。与此同时，具身智能算法工程师月薪普遍在3万元左右，年薪上限可达200万元，部分专家年薪高达300万元。这一趋势揭示了资本对“大脑”定价的逻辑与硬件身体脱节，硬件降价而算法价值提升。", source: "钛媒体", url: "https://www.tmtpost.com/8236799.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "井贤栋：蚂蚁集团将在AI时代加大在港战略投入", desc: "蚂蚁集团董事长井贤栋在香港举行的 ATEC2026 科技精英赛总决赛上表示，蚂蚁集团将在 AI 时代加大在港战略投入，围绕 AI 科研、AI 应用等领域开展探索，参与香港人工智能产业生态建设。井贤栋强调，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，与大湾区深度联动，科研成果有机会在丰富的产业场景中接受检验，也有机会更好地迈向全球市场。近年来蚂蚁持续投入 AI 基础研究与应用探索，希望让 AI 走进真实世界、惠及每一个人，接下来将进一步发挥香港的区位优势，在 AI 科研、AI 应用等领域“既做好探索者，也做好共建者”，为香港人工智能产业生态建设贡献力量。", source: "IT之家", url: "https://www.ithome.com/1/041/034.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国人形机器人，会重演无人机的“大疆时刻”吗？", desc: "宇树科技等五家中国厂商推出人形机器人，全球出货量突破3.8万台，其中三季度单季占全球8成。然而，美国FCC新规叫停中国厂商在美商业销售，国内63号公告也要求出口许可。与无人机市场类似，人形机器人市场小而竞争激烈，但中国厂商仍占据主导地位。", source: "钛媒体", url: "https://www.tmtpost.com/8238044.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI发布GPT-6.3 Astra，解锁音视频理解", desc: "OpenAI发布了其新AI模型GPT-6.3 Astra，该模型能够原生理解视频和音频信息。GPT-6.3 Astra可直接处理音频和视频数据，无需先将其分解为静态图像和文字转写，从而在创意任务中实现性能提升，如检测说话者语调变化，更准确地理解声音与动作的关联。OpenAI展示的视频中，GPT-6.3 Astra甚至能够重构网球对战的场景。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "AI办公赛道持续升温，金山办公推出WPS Comate", desc: "金山办公发布面向组织级场景的AI办公智能体WPS Comate。金山办公凭借在办公领域积累的客户基础和WPS 365的优势，成为AI办公赛道的有力竞争者。在12月9日的峰会上，金山办公CEO章庆元指出，企业AI落地需关注降本增收和提升运营效率。金山办公副总裁黄志军观察到，企业正从局部场景开始尝试AI，采购方式、付费逻辑和服务模式也在变化。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "OpenAI计划2027年初IPO", desc: "OpenAI计划于2027年初进行IPO。据外媒报道，继Anthropic上个月公开上市之后，OpenAI表示乐观地认为可以在2027年上半年上市。公司目标是在年初尽快做好准备，以从比私募市场更大的资金池中筹集资金，购置足够的计算资源以扩展业务规模。当资本开支进入千亿美元级别，私募市场的体量和风险承受能力都会遇到边界，公开市场成为唯一在规模上匹配的池子。", source: "钛媒体", url: "https://www.tmtpost.com/8237829.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "DoorDash砍掉98%大模型搜索费用", desc: "DoorDash将大模型搜索费用削减了98%，但与原生搜索相比，在信息时效性方面，原生搜索仍然胜出。这一调整旨在提高搜索效率，降低成本，但原生搜索在时效性方面仍具优势。", source: "InfoQ", url: "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article" }
+    ]
+  },
+  {
     date: "2026-12-11",
     weekday: "星期五",
     regioned: true,
