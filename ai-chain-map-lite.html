@@ -2795,6 +2795,29 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-13",
+    weekday: "星期日",
+    regioned: true,
+    summary: "【国内】今日国内AI产业政策发布密集，技术突破与产业动态并行，投融资活动活跃。　【国外】AI安全法规发布、前沿技术突破、产业动态及投融资事件。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "华为发布2026年业绩预告，营收有望超万亿", desc: "华为轮值董事长徐直军在「2026全球核心供应伙伴大会」上表示，今年营收有望超过万亿元，昇腾发货量突破百万，发货大幅增长，超出年初预期，未来5年昇腾有望取得10倍增长。OpenAI将不会按计划于2026年发布硬件设备，将推迟至2027年亮相。特斯拉计划为员工提供年薪20万美元。", source: "极客公园", url: "http://www.geekpark.net/news/375295" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "快手Vision设计Agent的多智能体与人机协同实践", desc: "快手近日发布了Vision设计Agent，该Agent具备多智能体与人机协同实践能力。在AICon北京活动上，快手展示了该技术的具体应用，旨在提升设计效率和用户体验。据悉，这一技术覆盖了视觉设计领域，并与多个设计团队合作。与此前相比，快手Vision设计Agent的预测能力近乎翻倍，显著提升了设计预测的准确性。", source: "InfoQ", url: "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "小米眼镜想帮AI看清你，爆款沉淀一年半后再次升级", desc: "小米公司发布了AI眼镜Pro，该产品在一年半前初代小米AI眼镜上市后，迅速成为智能眼镜行业爆款，20多天即售罄。据IDC今年3月数据，小米在中国不带屏的音频和拍摄眼镜市场占据主要份额。然而，初代产品仅得60分评价，小米AI眼镜业务负责人李创奇认为市场需三年成熟。目前，中国智能眼镜市场出货量同比下滑8.0%，市场首次出现负增长。", source: "极客公园", url: "http://www.geekpark.net/news/375290" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "鹿明机器人数亿融资后，身份焦虑与规模化拓展", desc: "鹿明机器人近日完成数亿元A+轮融资，用于研发机器人技能生产系统、量产本体及新产品开发，并拓展高价值产业场景。在具身智能投资浪潮下滑的背景下，鹿明机器人逆势融资，其业务模式独特，不仅生产人形、四足机器人，还提供数据服务。2026年6月，具身智能行业投融资高峰后，融资金额持续下滑，10月事件仅33起，金额101.05亿元，11月更是降至67.2亿元。鹿明机器人融资表现突出，成为行业逆行者。", source: "钛媒体", url: "https://www.tmtpost.com/8238148.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "蚂蚁集团将在AI时代加大在港战略投入", desc: "蚂蚁集团董事长井贤栋在香港举行的 ATEC2026 科技精英赛总决赛上表示，蚂蚁集团将在 AI 时代加大在港战略投入，围绕 AI 科研、AI 应用等领域开展探索，参与香港人工智能产业生态建设。井贤栋强调，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，又与大湾区深度联动，科研成果有机会在丰富的产业场景中接受检验，也有机会更好地迈向全球市场。近年来蚂蚁持续投入 AI 基础研究与应用探索，希望让 AI 走进真实世界、惠及每一个人，接下来将进一步发挥香港的区位优势，在 AI 科研、AI 应用等领域“既做好探索者，也做好共建者”，为香港人工智能产业生态建设贡献力量。", source: "IT之家", url: "https://www.ithome.com/1/041/034.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "MiniMax内部模型MIM开放，部分前沿研究能力超出预期", desc: "MiniMax公司今日宣布，其内部模型MIM将向科研机构分级开放。该模型在部分前沿研究能力上超出预期，预计将助力科研领域取得突破。此次开放将覆盖多个科研机构，预计将推动相关研究的发展。", source: "量子位", url: "https://www.qbitai.com/2026/12/516558.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "无问芯穹中标广东联通产互AI+PC项目，加速端侧智能落地", desc: "无问芯穹成功中标广东联通产互AI+PC项目，采用端云协同全栈技术，助力端侧智能加速落地。项目攻坚整机推理、端云协同与内生安全三大技术难关，为行业带来创新解决方案。", source: "量子位", url: "https://www.qbitai.com/2026/12/516549.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "CANN开源一年多后，中国AI基础软件跨过拐点", desc: "中国AI基础软件CANN开源一年多后，实现了从“被动适配”到“原生共创”的转变。InfoQ报道，这一进展标志着中国AI基础软件领域的重要突破。相较于之前，CANN的技术创新和应用范围得到了显著扩展。", source: "InfoQ", url: "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Ex-OpenAI员工呼吁立法限制AI发展", desc: "前OpenAI和Anthropic的安全员工推动立法以减缓前沿AI发展，指出实验室内的竞争压力削弱了确保AI安全的努力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "DoorDash削减大模型搜索费用", desc: "DoorDash 将大模型搜索费用削减了98%，但与原生搜索在信息时效性上的比较中，原生搜索仍占优势。这一变化反映了DoorDash在优化搜索服务成本上的努力，尽管如此，原生搜索在时效性上仍具有明显优势。", source: "InfoQ", url: "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "AI专家反对Anthropic限制密码学研究", desc: "Anthropic发布新政策，限制AI平台密码学研究。200余名专家公开反对，称限制削弱测试加密系统的能力。Anthropic更新Claude用户政策，禁止回答密码学相关数学问题，与ChatGPT开发商OpenAI类似限制。此举引发恐慌，专家担忧新型密码学设计工具受限。", source: "IT之家", url: "https://www.ithome.com/1/041/077.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "AI服装平台CREABRA融资1亿", desc: "AI服装设计平台CREABRA已启动新一轮融资，拟募资1500万元人民币或等值美金，投后估值达1亿元。该公司成立于2026年，旨在将衣服开发周期缩短至3天，目前已布局多个功能服装方向，如导湿凉感服装和滑雪服饰等。创始人Serena拥有丰富的服装行业经验，熟悉从生产到销售的完整流程。", source: "雷峰网", url: "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "英国发布《AI模型安全开发技术指南》", desc: "英国人工智能安全研究所（AISI）发布了首批《前沿 AI 模型安全开发技术指南》，旨在为开发能力最强的 AI 系统制定更完善的安全规范。该指南目前处于征求意见阶段，主要涉及“高风险 AI 内部应用监控”、“自动化 AI 研究透明度”，以及“重大项目关键阶段前的风险记录”三大领域，并针对如何监控前沿 AI 系统的高风险内部使用场景、提高自动化 AI 研发过程的透明度，以及如何在项目进入关键阶段前记录和评估潜在风险提出建议。指南还要求企业提出明确且可验证的安全声明，并提供相应证据作为支撑，同时接受独立专家及政府部门的审查。此外，指南还要求开发者建立有效的监控机制，并在启动大型模型训练任务之前，明确指定一名承担相关责任的高管。Anthropic、谷歌 DeepMind 和 OpenAI 等企业参与了相应开发指南早期版本的反馈工作。", source: "IT之家", url: "https://www.ithome.com/1/041/085.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI内部模型解决多个数学难题", desc: "OpenAI 发布了针对十多个长期悬而未决的数学问题的解决方案，包括广义黎曼猜想和数论方程，其中包含一个尚未公开发布的内部模型。这些问题由一个尚未公开发布的内部模型解决，目前结果尚未得到数学家的验证，但已在 Lean 编程语言中得到了验证。OpenAI 表示，这些结果将推动数学领域的发展。", source: "IT之家", url: "https://www.ithome.com/1/041/063.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Google工程师因“AI发展过快”辞职", desc: "谷歌工程师Jeff Klingner在谷歌工作14年后，因公司放弃对AI武器建设的立场以及AI发展的“草率步伐”而公开辞职。此事件凸显了公司内部对AI发展速度和方向的分歧。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" }
+    ]
+  },
+  {
     date: "2026-12-12",
     weekday: "星期六",
     regioned: true,
