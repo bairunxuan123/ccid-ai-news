@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-14",
+    weekday: "星期一",
+    regioned: true,
+    summary: "【国内】今日AI产业政策发布密集，技术突破与产业动态活跃，投融资动作频繁。　【国外】OpenAI发布GPT-6.3 Astra，英伟达业绩飙升，政策监管加强。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "益思芯C3000芯片成功点亮，首颗全国产化DPU芯片", desc: "益思芯科技发布全国产化 DPU 智能网卡芯片 C3000，采用国产 28nm 成熟制程，支持双 100G 网络接口，预计 2027 年下半年起量。该芯片的研发汇集了芯来科技、妙芯微电子、景略半导体等企业，标志着国产 DPU 完成技术验证到产品交付的关键跨越。", source: "IT之家", url: "https://www.ithome.com/1/041/287.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "华为2026年营收望超万亿，昇腾发货破百万", desc: "华为发布2026年营收目标，预计超过万亿人民币，昇腾芯片发货量突破百万，未来五年有望实现10倍增长；OpenAI宣布其消费级硬件产品将推迟至2027年发布；特斯拉计划提供年薪20万美元的职位。", source: "极客公园", url: "http://www.geekpark.net/news/375295" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "20min做出网页版“王者荣耀”，GPT-6.3技术突破", desc: "猎豹移动董事长傅盛实测GPT-6.3 Astra模型，20分钟内制作出网页版“王者荣耀”，较之前使用Claude Fable 5.2需一整晚且多次修改效率大幅提升。游戏科学创始人冯骥评价其为“惨绝人寰”，并展示由GPT-6.3 Astra耗时53分钟生成的短片《差一点》。官方称其为最强旗舰，第一批用户已投入使用，三本账对完，方知其价值。", source: "钛媒体", url: "https://www.tmtpost.com/8238721.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "AI筛查发现500篇论文涉嫌造假，含诺奖得主相关研究", desc: "科研诚信初创公司Blacklight发布了一项大规模调查结果，发现有500篇科学论文的实验数据涉嫌使用随机数冒充。调查覆盖超过一百万篇论文，发现部分论文发表在顶级期刊上，如《自然》。通过分析常用编程工具生成的数字序列，Blacklight揭露了传统同行评审可能遗漏的错误与不一致之处，有助于恢复学术界对学术文献的信心。", source: "IT之家", url: "https://www.ithome.com/1/041/280.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "蚂蚁ATEC2026机器人上山“越野”，打造具身智能图灵测试", desc: "蚂蚁集团在ATEC2026科技精英赛上推出具身智能的“图灵测试”，比赛在香港麦理浩径起点附近的山地环线进行，要求机器人完成越野行进、垃圾拾取与分类投放、复杂地形越障等任务，限时60分钟。共有来自全球20支赛队、131位选手参赛，包括清华大学、北京大学等高校及具身企业。蚂蚁集团CEO韩歆毅等出席开幕式并致辞。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "昆仑万维方汉：中国短剧成为全球第四大视听形态", desc: "昆仑万维方汉在MEET2027活动中指出，中国短剧已成为全球第四大视听形态，AI时代的中国短剧市场正迅速崛起。据量子位报道，这一现象被称为“AI时代的奈飞正在冉冉升起”。", source: "量子位", url: "https://www.qbitai.com/2026/12/516815.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "爆款沉淀一年半后，小米眼镜想帮AI看清你", desc: "小米公司发布了AI眼镜Pro，该产品在一年半前初代小米AI眼镜上市时成为爆款，20多天就售罄。据IDC今年3月数据，小米在中国不带屏的音频和拍摄眼镜市场占据主要份额。然而，初代产品仅得60分评价，小米AI眼镜业务负责人预计市场需三年成熟。目前，中国智能眼镜市场出货量同比下滑8.0%，市场首次出现负增长。", source: "极客公园", url: "http://www.geekpark.net/news/375290" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "不动液冷系统，GPU再降10℃", desc: "Frore Systems中国区技术工程师陆涛杰提出，GPU局部热点的热流密度已达到火箭发动机内壁水平，其散热难度极高。针对高功率GPU散热问题，Frore Systems致力于研发更轻的冷板，以实现更高效的散热，从而降低GPU温度，提高AI数据中心生产Token的成本效益。", source: "雷峰网", url: "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI发布GPT-6.3 Astra，解锁音视频理解", desc: "OpenAI发布了GPT-6.3 Astra，这是其更高效的新旗舰AI模型，声称首次能够原生理解视频和音频。GPT-6.3 Astra可以直接处理音频和视频信息，无需先将运动和声音分解为静态图像和文字转写，从而在创意任务中实现性能提升，能够检测说话者语调的变化并更好地理解声音与动作的关联。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "英伟达净利润增长105%，市值突破万亿美元", desc: "OpenAI在11月未能实现大部分收入目标。据报道，这家公司未能达到其设定的收入预期，显示出明显的收入增长放缓。这一情况可能对公司的财务状况和未来发展产生重要影响。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI证明π与e代数独立，只用21页论文", desc: "OpenAI成功证明π与e代数独立，仅用21页论文。这一数学史上悬置百年的“世纪之问”得以解决，标志着人工智能在数学领域的重大突破。相较于以往的研究，OpenAI的方法更为简洁高效，对后续数学研究具有深远影响。", source: "量子位", url: "https://www.qbitai.com/2026/12/516837.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "苹果2027年AI新品曝光，包括智能眼镜和机器人", desc: "苹果公司发布了2027年AI新品阵容，包括首款智能眼镜、HomeView机器人版本等。新品阵容以HomeView中枢为核心，明年将推出智能眼镜、HomeView机器人版本、带摄像头传感器的AirPods以及家庭安防和传感器中继器。这些新品预计将在六月的全球开发者大会上亮相，苹果也在考虑是否在活动上预览桌面机器人。", source: "IT之家", url: "https://www.ithome.com/1/041/262.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Anthropic调查：用户担忧丧失独立思考能力", desc: "Anthropic发布调查报告，针对全球490,074名Claude用户，发现215,038名用户主动提出AI依赖问题，其中62%观察到过度依赖迹象，30%仅自身看到，22%仅他人身上看到，10%两者都有，38%担心情况发生。许多受访者担忧丧失独立思考能力，影响人际关系。", source: "IT之家", url: "https://www.ithome.com/1/041/275.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "CircleCI扩展智能测试能力，降低CICD成本", desc: "CircleCI 推出扩展智能测试能力，旨在降低 CICD 成本、加速 AI 驱动开发。该平台通过智能测试优化，提升开发效率，为开发者提供更高效的持续集成和持续部署解决方案。此举将有助于企业加快软件开发周期，提升产品质量。", source: "InfoQ", url: "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "研究人员发现视频游戏如俄罗斯方块可阻碍AI网络攻击", desc: "研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击。TechCrunch报道称，研究人员识别出一种不寻常的工具，有助于应对日益增长的AI网络攻击威胁。这一发现为网络安全领域提供了新的思路。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "陶哲轩谈AI冲击：人类不再是智力宇宙的中心", desc: "加州大学洛杉矶分校数学天才陶哲轩在接受采访时表示，AI 模型正在让人类智能“退位”，并质疑未来“意识”的重要性。他认为，我们正处于一场认知领域的哥白尼式革命的开端，AI 模型正在挑战人类认知能力的绝对黄金标准。陶哲轩呼吁自己的领域做出改变，将重心转向理解 AI 生成的解决方案，而非人力推导新方法。", source: "IT之家", url: "https://www.ithome.com/1/041/269.htm" }
+    ]
+  },
+  {
     date: "2026-12-13",
     weekday: "星期日",
     regioned: true,
