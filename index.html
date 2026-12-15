@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-15",
+    weekday: "星期二",
+    regioned: true,
+    summary: "华为：2026营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代、11月我国工业机器人产量同比增长17.2%，3D打印设备产量大增75.3%、物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "华为：2026营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代", desc: "华为发布2026年营收目标，预计超过万亿人民币，昇腾芯片发货量突破百万，未来5年有望实现10倍增长；OpenAI推迟消费级硬件产品发布至2027年；特斯拉计划提供20万美元年薪。", source: "极客公园", url: "http://www.geekpark.net/news/375295" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "11月我国工业机器人产量同比增长17.2%，3D打印设备产量大增75.3%", desc: "国家统计局发布数据显示，11月我国工业机器人产量同比增长17.2%，3D打印设备产量大增75.3%，锂离子电池产量同比增长27.7%。其中，工业机器人产量的增长显示出装备制造业和高技术制造业的支撑作用明显，而3D打印设备的大幅增长则预示着该技术在制造业中的应用正日益广泛。这些数据反映出我国国民经济运行总体平稳，动能向新、结构向优态势明显。", source: "IT之家", url: "https://www.ithome.com/1/041/916.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目", desc: "远景科技集团承办的2026沧州零碳产业大会在河北省沧州市举办，400余位嘉宾汇聚一堂，探讨“人工智能+能源”背景下的零碳产业高质量发展。大会现场举行了“链聚锂电动能，共创零碳新城”启动仪式，河北省政府常务副秘书长黄志民表示，沧州近年来积极推动零碳园区建设，打造动力电池、海上风电、绿色氢能等产业链条。国际能源署点赞远景“零碳产业园模式”。", source: "雷峰网", url: "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎", desc: "元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。元材新界致力于构建面向真实物理世界的材料智能引擎，通过融合跨尺度材料基础模型、科学计算与仿真、实验验证及产业数据，打通从材料设计、工艺开发到工业制造的研发链路。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "蚂蚁ATEC2026让机器人上山“越野”，打造具身智能的“图灵测试”", desc: "蚂蚁集团在ATEC2026科技精英赛中推出“具身智能的图灵测试”，机器人需完成上山越野、垃圾拾取分类等任务，限时60分钟。20支赛队、131位选手参与，包括清华大学、北京大学等高校及企业。蚂蚁集团CEO韩歆毅等出席开幕式并致辞。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力", desc: "B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜，其中00后占比过半，近九成参赛者是新面孔。此次公开赛吸引了众多年轻创造力涌现，展现了年轻一代在AI领域的创新潜力。", source: "量子位", url: "https://www.qbitai.com/2026/12/517224.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk", desc: "腾讯云数据库DBTalk发布了AI应用背后的数据库架构与工程实践，详细探讨了数据库在AI领域的应用，涉及技术规格、覆盖范围等关键细节。此次发布旨在推动数据库技术在AI领域的应用，为行业带来新的解决方案。", source: "InfoQ", url: "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产", desc: "极客公园和即梦联合推出的Al创作专场中，OST传媒AIGC负责人李振杰和《持械入宋》总制片、总编李朝华分享了AI影像的变革。AI短剧《持械入宋》上线8个月播放量突破180亿，由6个非科班创作者制作。李振杰表示，其团队自5月起全员转向AI生产，80%以上内容由AI完成。而《持械入宋》团队追求全链路创作，不统计废片率，每个主创都承担算力成本。两位创作者一致认为，模型将解决更多“术”层面问题，而人要守住的是判断、取舍和情感。", source: "极客公园", url: "http://www.geekpark.net/news/375370" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "英国CMA要求Meta开放WhatsApp给第三方AI智能体", desc: "英国竞争与市场管理局（CMA）要求Meta向第三方AI智能体开放WhatsApp，允许这些智能体以本月9日CMA启动调查前的条款在该平台上运营。CMA担忧Meta可能滥用其支配地位，限制AI助手选择权，阻碍竞争性AI助手市场发展。英国竞争与市场管理局首席执行官Sarah Cardell表示，CMA将迅速采取行动，防止竞争对手的AI智能体在调查期间被排除在WhatsApp之外。", source: "IT之家", url: "https://www.ithome.com/1/041/862.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI推出Skydive，语音控制电脑速度提升", desc: "OpenAI发布了Skydive，允许用户通过直接与OpenAI模型对话来控制电脑。Skydive技术使得用户能够通过语音指令直接控制电脑，提高了电脑使用的便捷性和效率。这一技术的推出，为用户提供了全新的交互方式，有望进一步推动人工智能技术在日常生活中的应用。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "亚马逊云科技推出Greenlight，用于AI智能体策略生成和验证", desc: "亚马逊云科技推出Greenlight，一款用于为AI智能体生成策略并完成形式化验证的工具。该工具旨在提升AI智能体的安全性和可靠性，通过形式化验证确保AI智能体在执行策略时的正确性。Greenlight的推出，为AI智能体的发展提供了新的技术支持，有助于推动AI领域的进一步发展。", source: "InfoQ", url: "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "Kara融资820万美元，用培育钻石冷却AI芯片", desc: "Kara公司成功融资820万美元，用于研发利用实验室培育的钻石冷却人工智能芯片。这一技术有望解决行业中最棘手的散热难题，提升芯片性能。较此前预测，研发进度显著加快。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI发布GPT-6.3 Astra，生成式AI再升级", desc: "OpenAI发布了旗舰模型GPT-6.3 Astra，该模型在3D生成方面表现出色，仅耗时10分13秒，花费1.75美元，生成一只解剖结构完整、表面肌理细腻的3D霸王龙，成本仅为Claude Fable 5.2的十分之一。GPT-6.3 Astra在开源三维软件Blender中，通过编程方式生成3D模型，其高效低价的特性正在动摇垂直模型和传统工业生产流程的价值根基。", source: "IT之家", url: "http://www.geekpark.net/news/375371" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "英伟达调整芯片销售策略，只租不卖Vera Rubin系统", desc: "英伟达宣布将针对海外区域云服务商Neocloud采用“只租不卖”模式，保留最新一代Vera Rubin计算系统的所有权。云服务商需接受英伟达的定期核查，接入专用追踪软件，并在对外开放算力前披露用户身份。此举标志着英伟达海外芯片业务从销售转向租赁，对AI算力产业链产生影响。", source: "钛媒体", url: "https://www.tmtpost.com/8240206.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "苹果watchOS 27.3更新，Siri支持一句话控制智能家居", desc: "苹果公司发布了watchOS 27.3正式版更新，距离上次发布正式版间隔35天。本次更新支持在单次请求中操控多个智能家居配件和场景，新增对信息、备忘录、日历等应用的深层操作支持，扩展语言支持至繁体中文、挪威语等四种语言。重新设计的“健康”应用为Apple Watch Series 12和Ultra 4带来“准备指数”，并新增“洞察”与“长寿”两个专属标签页。", source: "IT之家", url: "https://www.ithome.com/1/041/819.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "英特尔示警：AI逼近现有加密防线，RSA等主流算法首当其冲", desc: "英特尔公司首席技术官普什卡尔·拉纳德发布博文，指出AI可能比量子计算机更早削弱现有加密体系。过去十余年，业界为量子计算机破解RSA等主流加密算法做准备，开发出后量子密码学（PQC）算法。英特尔已启动平台迁移，至强6平台用PQC为关键固件签名并加密内存，酷睿Ultra系列逐步启用PQC，最新第三代强化信任锚点，保护内存和存储。", source: "IT之家", url: "https://www.ithome.com/1/041/815.htm" }
+    ]
+  },
+  {
     date: "2026-12-14",
     weekday: "星期一",
     regioned: true,
