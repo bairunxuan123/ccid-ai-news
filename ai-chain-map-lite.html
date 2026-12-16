@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-16",
+    weekday: "星期三",
+    regioned: true,
+    summary: "【国内】今日AI产业动态丰富，涵盖政策发布、技术突破、产业动态和投融资等多个方面。　【国外】微软发布小型AI模型，谷歌与纽约时报达成AI内容合作，OpenAI提议设立联邦AI监管机构。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用", desc: "美团近日发布旗下AI浏览器Tabbit 2.0版本，同步启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。在2.0版本中，页问团队打造了“本地任务模式”，选用基于Apache-2.0开源协议的Codex CLI作为底层执行引擎，在任务通过率、费用成本与执行速度等指标的综合评测中处于最优区间。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "新一代全国产超节点发布，提升中国算力供给能力", desc: "新一代全国产超节点发布，提升中国算力供给能力；苹果Apple智能首批功能在中国上线；沪市中期分红已派发超6380亿元。习近平在《求是》杂志发表重要文章，强调现代化产业体系是现代化国家的物质技术基础，需把发展经济的着力点放在实体经济上，实现产业体系整体跃升，夯实新发展格局的产业基础。", source: "钛媒体", url: "https://www.tmtpost.com/8241929.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1", desc: "模思智能发布全新迭代版本MOSS-Live 1.1，升级视觉交互、多人对话识别及场景化接话策略，新增待机模式。此前测试中，MOSS-Live六项全双工交互指标均优于GPT-Live。12月14日至20日，MOSS-Live 1.1 API限时免费开放，助力开发者生态建设。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "百川智能联手中再寿险发布个体保险风险预测大模型", desc: "百川智能与中再寿险联合发布“个体保险风险预测大模型”及“先见-智能体”应用，基于百川生命世界模型，实现从传统群体风险预测向精细化个体风险预测的跨越，该模型可一次性预判多达367种疾病的患病风险。双方同步推出“先见-智能体”，全面打通核保、风控与营销三大核心场景，引领行业从“拒保加费”迈向“前置干预、风险减量”。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA", desc: "可灵公司发布了AI视频年终战作品，其中一款名为Preview的AI动作戏作品实现了45秒一镜到底，高难度打斗戏全拿捏，达到了SOTA水平，标志着AI动作戏迈入专业影视级。", source: "量子位", url: "https://www.qbitai.com/2026/12/517263.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "宇树科技拟使用不超35亿元闲置募集资金进行现金管理", desc: "宇树科技发布公告，宣布将使用最高不超过35亿元的部分闲置募集资金进行阶段性现金管理。该资金将用于安全性高、流动性好的保本型产品，包括结构性存款、通知存款等，期限不超过12个月。公司预计将在12个月内循环滚动使用该额度，并随着募投项目投入相应减少现金管理金额。", source: "IT之家", url: "https://www.ithome.com/1/042/468.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "阿里云发布AI视频解决方案，支持完整作品生成及全球发布", desc: "阿里云发布AI视频解决方案，覆盖创意策划至全球发行六个环节。该方案通过Qwen和HappyWan模型、千问AI云平台等协同，支持完整作品生成及全球同步发布。在制作阶段，Qwen4-Max结合人物设定和剧情撰写对白，调用Blender生成三维场景，HappyWan生成镜头；成片阶段，Qwen-Omni全模态模型应用于角色、场景和道具设计。此举标志着AI视频创作重点从“能不能生成”转向“能不能做出好作品、让作品走向更广阔的市场”。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "华升股份放弃6.6亿元算力并购", desc: "华升股份决定终止发行股份及支付现金购买深圳易信科技97.40%股份，交易金额达6.62亿元，原计划2025年6月完成。此次并购涉及双方业务几乎无交集，华升股份主营麻类纺织，而易信科技专注于服务器托管、智算中心热管理及算力服务。终止并购意味着华升股份放弃了一次产业跃迁的机会。", source: "钛媒体", url: "https://www.tmtpost.com/8241541.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "微软推出多款小型AI模型，实现实时低清视频流本地超分辨率修复", desc: "微软推出多款小型AI模型，实现实时低清视频流本地超分辨率修复。这些模型速度极快，可在任何设备上本地运行，无需依赖云端。微软通过AI模型边接收低质量视频流边进行画质修复，已从最初的2个模型扩展到7个，覆盖四种应用场景。与单纯照片放大不同，微软的解决方案紧密绑定三个限制条件，确保用户体验。", source: "IT之家", url: "https://www.ithome.com/1/042/549.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌与纽约时报达成AI内容合作，可训练AI模型并包含摘要和摘录", desc: "纽约时报宣布与谷歌达成人工智能内容许可协议。根据多年代理协议，谷歌可利用时报文章训练其AI模型，并在其AI产品中包含文章摘要和摘录。这是时报第二次签署AI许可协议，去年已与亚马逊达成类似协议。时报同时还在与OpenAI、微软、Perplexity和SpaceX就版权问题进行诉讼，指控这些公司的AI模型生成时报作品的“逐字逐句”复制品。", source: "The Verge", url: "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI提议设立联邦AI监管机构，呼吁AI发展不能超过人类掌控能力", desc: "OpenAI提议设立联邦AI监管机构，CEO萨姆·奥尔特曼和总裁格雷格·布罗克曼将赴华盛顿阐述构想，旨在确保AI发展速度不超过人类掌控能力。新机构将重点关注最强大的AI系统，帮助确保人类保障AI安全和控制AI的能力能够“跟上技术进步的步伐”，并有权叫停未达到安全标准的开发者后续开发工作。", source: "IT之家", url: "https://www.ithome.com/1/042/531.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "Goodfire，OpenAI的安全审计员之一，融资2亿美元，估值21亿美元", desc: "Goodfire，OpenAI的安全审计员之一，于2024年成立，近日完成2亿美元融资，估值达21亿美元。该公司被OpenAI选中，协助其更好地理解和控制其创建的强大模型。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Nvidia据报道暂停向中国运送AI芯片", desc: "NVIDIA宣布暂停向中国运送多款AI芯片，尽管根据当前美国出口管制法律，该公司在技术上允许销售这些芯片。这一决定将影响中国市场的AI芯片供应，具体影响尚待观察。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Meta为AI智能体Muse推出Windows原生客户端", desc: "Meta为其备受瞩目的AI智能体Muse推出了Windows客户端，用户可在微软商店下载。该客户端支持x64和ARM64架构设备，非渐进式Web应用，且用户可选择授权操作PC权限。Muse自发布以来已有超1000万人创建，与OpenAI、Anthropic和谷歌等竞争对手相比，Meta在AI智能体领域表现突出。", source: "IT之家", url: "https://www.ithome.com/1/042/526.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌分析6000万次AI交互，年轻人引领全球AI普及", desc: "谷歌官方发布《AI 与经济图谱 2.0》研究报告，分析6000万次AI交互数据，覆盖151个国家及1500多个地区。报告显示，全球近100个国家进入AI普及阶段，18至34岁年轻人使用率是45至64岁人群的两倍。AI已渗透90%以上职业，相关从业人员占全球就业总人数的90%以上。", source: "IT之家", url: "https://www.ithome.com/1/042/513.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "英伟达为甲骨文AI基建提供157亿美元融资", desc: "甲骨文本周披露，由英伟达提供157亿美元融资，用于其AI基础设施建设。这笔抵押融资采用5.5%固定利率，还款期限五年。英伟达此举加深了对使用其芯片的AI基础设施建设的参与程度，并引发外界对“循环融资”现象的担忧。该交易在黄仁勋重新出任英伟达CEO后敲定。", source: "IT之家", url: "https://www.ithome.com/1/042/533.htm" }
+    ]
+  },
+  {
     date: "2026-12-15",
     weekday: "星期二",
     regioned: true,
