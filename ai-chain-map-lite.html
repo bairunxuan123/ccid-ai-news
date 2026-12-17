@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-17",
+    weekday: "星期四",
+    regioned: true,
+    summary: "【国内】国内AI产业政策密集发布，技术突破与应用落地并行推进，投融资活跃。　【国外】AI领域政策法规密集发布，技术突破与产业动态活跃，投融资动作频繁。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "市场监管总局批准发布《机器人产品标识码》国家标准", desc: "市场监管总局批准发布《机器人产品标识码》国家标准，于2027年2月1日起实施。该标准明确了机器人产品标识码的编制原则，规定标识码采用20位字符编码，包括制造商识别代码、产品说明代码、产品顺序号代码等，并要求标识码至少包括数字存储标识、供人识读标识、机器识读标识三种形式。标准实施后，将赋予机器人数字身份，实现个体精准识别，助力机器人产业健康有序发展。", source: "IT之家", url: "https://www.ithome.com/1/043/322.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "华为云发布多场景交互AI硬件解决方案", desc: "华为云与任意门、元汐共同发布多场景交互AI硬件解决方案，该方案旨在提升人机交互体验。该解决方案覆盖多种应用场景，包括智能家居、教育、医疗等，通过技术创新，实现了更自然、便捷的交互方式。此次发布标志着华为云在AI硬件领域的进一步拓展，为用户提供更加智能化的产品和服务。", source: "量子位", url: "https://www.qbitai.com/2026/12/517527.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！", desc: "商汤科技发布了SenseNova 6.9 Flash模型，该模型成功用代码重建了整个卢浮宫，令人惊叹的是，它竟然是一个Flash模型。这一创新技术的推出，为AI在文化遗产数字化领域开辟了新的可能性。", source: "量子位", url: "https://www.qbitai.com/2026/12/517454.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "海康机器人五年IPO折戟，胡扬忠的“合伙人故事”如何圆场？", desc: "海康威视董事会审议通过终止海康机器人分拆上市的议案，历时近五年的IPO长跑走向终点。海康机器人营收40.28亿元，同比增长28.34%，而母公司海康威视今年前三季度归母净利润大涨38.55%。当初60亿元募资计划中拟建设的桐庐智能制造基地已于2025年底完成建设。", source: "钛媒体", url: "https://www.tmtpost.com/8243744.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "从赛马到攥拳：大厂AI组织一年大换位", desc: "字节、阿里、腾讯等大厂在2026年围绕AI累计动过十次以上的组织和业务线调整。字节CEO梁汝波亲自兼任大模型部门Seed Model负责人，阿里成立企业AI事业部整合钉钉等，腾讯撤销AI Lab并入混元。调整涉及模型研发、产品定义与资源审批权限重新划分，向更少的责任主体集中。", source: "钛媒体", url: "https://www.tmtpost.com/8239706.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "字节为“国内超一半算力在造爽剧”正名", desc: "字节跳动CEO梁汝波在火山引擎FORCE大会上正名，称视频生成仅占其全部推理Token的1.4%，且所用芯片为五年前淘汰的旧芯片。此前，网上流传的说法称国内超一半算力用于造爽剧，但该说法缺乏原始数据来源和统计口径。", source: "钛媒体", url: "https://www.tmtpost.com/8244218.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "千问办公“应用”发布：谁在打造真AI原生的Agent生态？", desc: "千问办公发布“应用”，首批上架20余款第三方SaaS软件，覆盖电商、设计、法律、金融、销售等领域，并开放生态平台，提供技能、连接器、专家套件、应用及Agent SDK五类生态形态，企业、个人和软件开发者可接入。此次升级旨在提升AI办公平台生态，满足真实企业需求。", source: "钛媒体", url: "https://www.tmtpost.com/8244169.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "支付宝AI助力就业近1500万人次", desc: "支付宝推出就业服务，已覆盖1.8亿用户，AI智能体“晓叶”助力就业近1500万人次，蓝领岗位供给同比增长44%，企业招聘成本最高降低90%。平台开放AI投递、面试等六大能力，企业可根据需求搭建数字化招聘用工解决方案。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国FTC：要求学校可关闭搜索中的AI功能", desc: "Google宣布取消要求学校产品中强制使用AI摘要的政策，与联邦贸易委员会（FTC）达成和解。Google教育部门副总裁兼总经理Chris Phillips在博客中表示，学校管理员将可选择不包含AI概述、AI模式和Lens的搜索版本，但包括网页、图片、视频、新闻和书籍标签。家长也将为孩子的账户获得类似选择。", source: "TechCrunch", url: "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国州长：无需新法律即可遏制前沿AI发展", desc: "四州州检察长利用长期存在的疏忽、公共妨害等法律来阻止可能危险的前沿人工智能发展，而非等待立法者通过新的安全立法。他们通过现有法律手段，旨在迅速遏制潜在风险，而非等待新法规的制定。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国多州起诉AI巨头，要求停止开发“超危险”AI", desc: "新墨西哥州、罗德岛州、肯塔基州和纽罕布什尔州的州检察官联合起诉了包括OpenAI、Anthropic、谷歌、Meta和SpaceX在内的全球顶级AI公司，旨在阻止日益强大的AI模型开发，这些模型据称对公共安全构成威胁。此次诉讼由《纽约时报》首次报道，正值人们对AI公司竞相开发无法可靠控制的工具且监管进展缓慢以应对风险的担忧日益加剧之际。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI自研芯片推理性能超过英伟达，GPT参与研发", desc: "OpenAI自主研发的芯片在推理性能上超越了英伟达，GPT模型参与了研发过程。该芯片每瓦吞吐量达到前所未有的水平，显示出强大的计算能力。这一突破性进展，使得OpenAI在人工智能领域的技术实力得到了显著提升，与英伟达的差距进一步缩小。", source: "量子位", url: "https://www.qbitai.com/2026/12/517511.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Google DeepMind开源生物学大模型，专家质疑其幻觉问题无法解决", desc: "Google DeepMind 发布开源生物学大模型，覆盖5.64亿个细胞状态，引发专家对其幻觉问题无法解决的质疑。", source: "InfoQ", url: "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "AI迈向持续在线，模思智能发布MOSS-Live 1.1", desc: "模思智能正式发布旗下全双工实时交互系统MOSS-Live的全新迭代版本MOSS-Live 1.1，该版本在技术规格和功能上进行了升级，较此前版本有显著提升。MOSS-Live 1.1的发布，标志着模思智能在AI持续在线领域迈出了重要一步，有望进一步推动实时交互技术的发展。", source: "量子位", url: "https://www.qbitai.com/2026/12/517531.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "Goodfire，OpenAI的安全审计员，融资2亿美元，估值21亿美元", desc: "Goodfire，OpenAI的安全审计员之一，于2024年成立，近日完成2亿美元估值下的2亿美元融资。该公司被OpenAI选中，协助其更好地理解和控制其创建的强大模型。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "27岁科幻迷掘金新赛道，不造机器人，靠卖数据估值14亿美元", desc: "海外机器人数据公司Mecka AI完成1.26亿美元C轮融资，估值达14亿美元，由光速创投领投，Intel Capital、红杉资本等参与。成立于2025年4月的Mecka AI专注于售卖操作数据，自主研发触觉手套及身体传感器，总部位于纽约。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html" }
+    ]
+  },
+  {
     date: "2026-12-16",
     weekday: "星期三",
     regioned: true,
