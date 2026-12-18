@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-18",
+    weekday: "星期五",
+    regioned: true,
+    summary: "地平线发布征程7P智驾芯片，迈向L4级自动驾驶的超级计算平台、腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流、DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "地平线发布征程7P智驾芯片，迈向L4级自动驾驶的超级计算平台", desc: "地平线公司发布征程7P智驾芯片，该芯片具备提升3倍面效比、16倍感知信息量、5倍典型模型性能等特性，将于2027年推向市场。芯片搭载原生BPU黎曼计算架构和原生CV ISP，支持2-32bit全精度覆盖，实现算法精准部署，提升开发效率5倍。地平线同时推出原生CV ISP，打造国内首个“光子进，控制出”的端到端机器视觉系统。", source: "IT之家", url: "https://www.ithome.com/1/043/934.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流", desc: "腾讯公司发布混元AI模型Hy Image3.5，该模型在内部盲测中较上一代Hy Image3.5 preview综合能力提升超过30%，支持精准可控的专业创作工作流。", source: "量子位", url: "https://www.qbitai.com/2026/12/517675.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片", desc: "DeepSeek开源昇腾推理代码后，国产大模型反过来优化国产芯片。这一举措标志着国产算力生态迎来新变量，预计将进一步提升芯片性能。", source: "量子位", url: "https://www.qbitai.com/2026/12/517805.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "迈向物理AI时代：威云创达探索空间智能与算力协同新路径", desc: "威云创达推出空间智能与异构算力底座，支撑物理AI落地。该底座旨在探索空间智能与算力协同新路径，以推动物理AI的发展。这一举措将有助于物理AI技术的进一步应用和普及。", source: "量子位", url: "https://www.qbitai.com/2026/12/517786.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "月薪13.5万！AI科学家微信被抢疯了", desc: "脉脉发布《2026年度新经济人才趋势报告》，显示2026年1至10月，AI岗位量同比增长173.1%，深圳、上海招聘增幅超250%，北京占比过半。DeepSeek、宇树科技等企业扩招，AI科学家月薪约13.5万元，年薪天花板逐年攀升，最高可达1.24亿元。", source: "钛媒体", url: "https://www.tmtpost.com/8244507.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "嘉轩智能：同期股权交易价差最高超四成，账面盈利难掩造血困境", desc: "江苏嘉轩智能工业科技股份有限公司提交招股说明书，拟港股IPO上市。2024年、2025年多笔交易中，股权转让与增资价格价差最高达42.2%，账面利润持续为正，但累计亏损达9015.4万元，净利润与经营现金流长期背离。", source: "钛媒体", url: "https://www.tmtpost.com/8242881.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南", desc: "工业和信息化部等九部门发布《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家。指南涵盖基础共性、类脑与智算、肢体与部组件等6个部分，旨在为人形机器人产业高质量发展提供坚实支撑。", source: "IT之家", url: "https://www.ithome.com/1/043/827.htm" },
+      { region: "cn", cat: "policy", catLabel: "政策发布", title: "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用AI大模型实施作弊", desc: "教育部针对2027年全国硕士研究生招生考试，全面部署考试安全工作，强调严防利用AI大模型作弊，并印发专项工作文件，动员部署考试安全。考试将于2026年12月19日至20日举行，要求考生遵守考规考纪，不得携带违禁物品，并严肃处理违规行为。", source: "IT之家", url: "https://www.ithome.com/1/043/835.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软讨论新职称，软件工程师或成历史", desc: "微软正在酝酿为“软件工程师”这一职位赋予新名称，这是由微软Copilot AI负责人查尔斯·拉曼纳在Morning Brew的《Brew Markets》节目中透露的。拉曼纳指出，AI技术已大幅改变软件工程师的工作方式，使得团队在产品功能开发和故障排查上的生产力提升了3至5倍。在微软内部，AI技术带来的效率提升并未主要用于堆叠更多功能，而是主要投入到打磨产品质量、安全和性能方面，团队的信条是“够用不等于够好”。", source: "IT之家", url: "https://www.ithome.com/1/043/990.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Grok AI 迎来“下饺子”式更新，马斯克剧透 Grok 4.8", desc: "Grok AI 发布了“下饺子”式更新，马斯克剧透三连发，下周将发布 Grok 4.8 版本，该模型参数规模达 1.7 万亿，处于强化学习阶段，较 Grok 4.7 有明显改进。同时，SpaceXSI 正在训练 1.8 万亿参数的“循环”版 Grok 模型，预计下周完成训练并发布 Grok 4.9 版本。此外，马斯克透露还将训练 3.6T 参数的循环结构模型，计划于平安夜开始训练。", source: "IT之家", url: "https://www.ithome.com/1/043/981.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "英伟达与云提供商探索新收入分成模式，股价大涨11.75%", desc: "英伟达与云提供商探索新收入分成模式，每小时的租金收入由英伟达先拿走约5美元，5美元至8美元之间的部分归云服务商，若每小时租金高于约8美元，超出部分再由双方分成。此消息带动英伟达股价周四大涨11.75%，并推动芯片板块整体走高，当前市值达3.31万亿美元。相关合作的具体条款和落地时间尚未公布，后续进展有待进一步披露。", source: "IT之家", url: "https://www.ithome.com/1/043/912.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Meta 推出 Muse，AI 眼镜可生成图像和视频", desc: "Meta的Muse代理工具用户现在可以生成图像和视频，并在社交媒体巨头各种应用中分享。Meta发布的新功能让用户能够生成并分享图像和视频，这一更新为即将到来的假日季节的人工智能内容创造带来了新的可能性。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Google发布两款语音大模型Gemini", desc: "IEEE Spectrum报道，超过二十多位研究人员提议控制训练尖端AI的芯片，以减缓AI发展速度。此前，数千人签署呼吁暂停训练最强大AI模型的公开信，但未获响应。如今，该提议旨在通过技术手段实现暂停，以应对AI技术快速发展的担忧。", source: "IEEE Spectrum", url: "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Meta推出Muse AI眼镜", desc: "Cloudflare 发布了新功能，允许网站为 AI 代理提供搜索端点。该功能旨在为网站提供更智能的搜索服务，预计将覆盖大量网站。相较于之前的预测，这一举措有望进一步推动 AI 在搜索领域的应用。", source: "InfoQ", url: "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Claude支持语音任务和邮件", desc: "Claude公司发布了语音触发任务和撰写邮件的新功能，同时支持实时翻译对话。该功能可让用户通过语音指令完成多项任务，并实现与他人的实时语言转换。这一更新将进一步提升用户体验，扩大应用场景。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI推出Claude Conjectures", desc: "Anthropic旗下分子生物学团队发布开放目录“Claude Conjectures”，利用数千个Claude AI智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条。同时，启动1亿美元科研资助计划，支持科学家验证AI提出的研究线索。目录覆盖细菌、古菌、病毒等多个生物领域，研究主题从DNA化学到人类疾病。", source: "IT之家", url: "https://www.ithome.com/1/043/850.htm" }
+    ]
+  },
+  {
     date: "2026-12-17",
     weekday: "星期四",
     regioned: true,
