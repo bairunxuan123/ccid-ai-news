@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-19",
+    weekday: "星期六",
+    regioned: true,
+    summary: "【国内】今日国内AI产业政策密集发布，技术突破与应用落地并行推进。　【国外】今日AI产业聚焦政策发布、技术突破、产业动态和投融资，涵盖自动驾驶、医疗健康、企业基础设施等领域。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "工信部印发《国家人形机器人产业标准体系建设指南（2026版）》", desc: "工业和信息化部等九部门联合发布《国家人形机器人产业标准体系建设指南（2026版）》，旨在推动人形机器人产业发展。该指南编号为工信部联科〔2026〕285号，旨在规范和引导产业标准化工作，为未来人形机器人产业提供标准依据。", source: "中国政府网", url: "https://www.gov.cn/zhengce/zhengceku/202612/content_7089315.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "教育部加强检测智能作弊设备，严防“AI作弊”", desc: "教育部加强检测智能作弊设备，严防“AI作弊”，2027年全国硕士研究生招生考试今日开考，报名人数达347万，考点2400多个，考场12万个，初试分两天进行，成绩预计明年1月底前公布。考试将加强对智能作弊设备检测，提醒考生遵守考规考纪，不携带违禁物品，对违规行为依法依规严肃处理。", source: "IT之家", url: "https://www.ithome.com/1/044/402.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "地平线公布最新技术进展，共议物理AI新征程", desc: "地平线在2026地平线技术生态大会上发布了一系列技术进展，包括星空6P和咖咖虾量产上车、征程7P超级计算平台、HSD下一代基座模型以及HoloWorld开源模型框架，旨在推动物理AI从技术突破走向产业应用的新征程。大会汇聚了生态伙伴和行业专家，共同探讨智能汽车与智能机器人的技术演进和量产落地，地平线将持续携手全球产业伙伴，共同铺展物理AI的规模化图景。", source: "雷峰网", url: "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "MiniMax发布金融AI“终极考卷”，40位专家联手共创", desc: "MiniMax发布金融AI「终极考卷」，40位专家联手共创。该考卷基于大Bench理论，旨在提升金融AI模型的性能。此次发布标志着MiniMax在金融AI领域的又一重要进展，较此前预测的模型性能有显著提升。", source: "量子位", url: "https://www.qbitai.com/2026/12/517972.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "众擎量产版人形机器人T800完成三周空翻特技", desc: "众擎机器人宣布量产版人形机器人T800成功完成全球首例三周空翻特技，T800身高1.73米，重75-80公斤，可原地空翻三圈，达到1080度，抗冲击性能、耐候性及长期运行耐用性均达到行业领先水平。T800定价18万元起，基于人体工程学原理与多场景作业需求，搭载全栈一体化高爆发关节模组，可实现450N・m峰值扭矩和14000W峰值功率。", source: "IT之家", url: "https://www.ithome.com/1/044/525.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "腾讯WorkBuddy接入阿里最新一代千问大模型Qwen4-Max", desc: "腾讯WorkBuddy宣布其内置模型正式接入阿里最新一代千问大模型Qwen4-Max，该模型拥有2.4万亿参数，支持百万token上下文窗口。目前仅对订阅用户开放，未来将逐步面向所有用户。Qwen4-Max在智能体和编程等关键能力项上持续进化，具备更强的专业工具运用、长程任务执行与成果交付能力。", source: "IT之家", url: "https://www.ithome.com/1/044/423.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "移动端AI的成本与延迟预算：哪些在本地运行，哪些需要付费调用", desc: "InfoQ发布了一篇关于移动端AI成本与延迟预算的文章，探讨了哪些AI功能可以在本地运行，哪些需要付费调用。文章详细分析了移动端AI技术的应用场景和成本控制策略。", source: "InfoQ", url: "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "DeepSeek更新自研分布式文件系统3FS，首次公开系统论文", desc: "深度求索更新自研开源分布式文件系统3FS，日均服务超过100万亿Token，存储约1 EiB数据，缓存容量增大后，API至多2.7天，聊天至多7.7天，命中率95.0%至97.6%。新版vnext引入纠删码，节省硬盘开销，并新增专用推理缓存客户端。", source: "IT之家", url: "https://www.ithome.com/1/044/502.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Meta推出Muse Glimmer 1.5模型", desc: "Meta公司发布了开源多模态模型Muse Glimmer 1.5，该模型为30B参数的稠密AI模型，可在消费级显卡设备上运行。该模型沿用1.0版本的高效架构，原生支持图像和视频输入，可在本地离线使用。性能方面，智能体测评得分从1.0版的480升至1547，编码测评得分从4.4升至74.1。Muse Glimmer 1.5在17项测评中拿到15项最优。", source: "IT之家", url: "https://www.ithome.com/1/044/486.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "OpenAI携手Etched芯片提升AI解码速度", desc: "OpenAI与Etched芯片公司合作，优化DeepSeek-V3.1 AI模型，解码速度最高提升116%。Etched专注于AI推理芯片，2022年成立于加州圣何塞。研究显示，AI自动生成的Kimi-K3门控MLA内核与参考结果余弦相似度超过0.999，模型无需额外训练。此技术可显著提高大模型推理效率。", source: "IT之家", url: "https://www.ithome.com/1/044/481.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI推出ChatGPT实时视频聊天功能", desc: "OpenAI发布了ChatGPT的新功能，用户可通过手机摄像头展示周围环境，获取基于所见内容的答案。这一更新使得ChatGPT的功能更加丰富，用户可以更直观地与AI进行交互。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Anthropic推出Claude语音任务触发功能", desc: "Claude，一款智能语音助手，现已新增功能，用户可通过语音触发任务和撰写邮件。此外，Claude还支持实时翻译对话。这一更新使得用户在沟通和办公中更加便捷高效。", source: "The Verge", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Mistral发布两款AI模型挑战中国AI巨头", desc: "法国人工智能初创公司Mistral发布了两款小型、高效的开源模型，在性能和效率上与中国竞争对手相媲美，旨在引领人工智能前沿。这两款模型旨在挑战中国在该领域的领导地位。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "谷歌推出AI语音助手，支持多语言", desc: "Expedition 2026发布，为财务领导者带来AI试点及财务价值启示。InfoQ报道，该活动聚焦技术趋势，旨在推动财务领域的创新与发展。后续计划及影响尚待观察。", source: "InfoQ", url: "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "亚马逊推出AI医疗诊断系统，提高诊断准确率", desc: "数字权利组织EFF呼吁谷歌允许用户关闭搜索中的AI功能，并推出了一款移除AI生成摘要的免费浏览器扩展。该扩展适用于谷歌和Bing搜索引擎，旨在帮助用户避免AI生成的摘要内容。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软投资OpenAI，加速AI研发", desc: "Anthropic发布Claude AI，其已生成“数万”生物学潜在发现。公司邀请科学家测试其“猜想”，并提供高达1亿美元资助。内部科学家利用“数千”Claude代理分析公开基因组数据，提出新假设。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" }
+    ]
+  },
+  {
     date: "2026-12-18",
     weekday: "星期五",
     regioned: true,
