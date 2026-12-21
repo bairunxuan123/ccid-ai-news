@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-21",
+    weekday: "星期一",
+    regioned: true,
+    summary: "【国内】国内AI产业动态活跃，政策、技术、产业、投融资多方面均有突破。　【国外】今日AI产业动态丰富，涵盖政策发布、技术突破、产业动态和投融资等多个方面。",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI制药模型OC2.5昇腾版发布，国产芯片效率提升1.27倍", desc: "北京智源人工智能研究院发布新一代全原子生物分子生成模型OC2.5，同期众智FlagOS社区发布OC2.5昇腾适配代码及推理镜像，实现首日高性能训练与推理支持。OC2.5可生成多种三维构象，为药物设计提供关键环节支撑，在PoseBusters v2评测中，86.0%预测结果满足结构偏差小于2 Å和通过22项物理化学检查的要求。依托FlagOS，智源模型与系统团队优化计算负载，在昇腾910C上取得突破，结构求解精度性能双提升。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "DeepSeek包揽全球AI大模型周调用榜前三", desc: "DeepSeek发布新版本DeepSeek-V4.1-Flash-1214，上线首周周调用量达110万亿Token，占全球总盘子的三分之一以上。上周全球AI大模型总调用量308万亿Token，中国模型周调用量192.63万亿Token，环比增47.21%，居全球首位，是美国模型的7倍以上。", source: "IT之家", url: "https://www.ithome.com/1/045/217.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "全球首个物理AI实体数据商店在北京亦庄开业", desc: "恺望数据AI数据商店在北京亦庄正式启用，作为全球首个面向物理AI市场开放交易的实体数据商店，提供真实场景数据产品，实现数据采集、训练、模型迭代等全链路过程。恺望数据AI商店致力于让具身智能向千行百业学习，再让学有所成的机器“上岗”，实现数据需求的顶层设计。", source: "雷峰网", url: "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国银联启动智能体支付开放合作计划，APOP框架进入商业落地阶段", desc: "中国银联发布智能体支付开放合作计划，上线“智能体支付业务专区”，APOP框架进入商业落地阶段。该计划提供多种对接方案，支持即时支付、控件支付和跨境支付，并具备3DS、Passkey等国际标准安全认证能力。未来还将支持用户委托支付，适用于小额高频场景。", source: "IT之家", url: "https://www.ithome.com/1/045/177.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "中国汽研拟17.08亿元投建重庆大足智能网联汽车试验场二期项目", desc: "中国汽研发布，计划投资17.08亿元建设重庆大足智能网联汽车试验场二期项目，占地约3000亩，新增建筑面积40746.23平方米，试验道路面积769842.00平方米。项目包括智能网联测试区、汽车性能试验道路等，面向乘用车、商用车、特种车辆研发检测。建设期约8个月准备期，36个月正式建设期，项目建成将增强公司技术服务业务的综合竞争力。", source: "IT之家", url: "https://www.ithome.com/1/045/170.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI办公产品占比最高，火山引擎FORCE原动力大会聚焦AI办公趋势", desc: "火山引擎近日在FORCE原动力大会上推出AI办公产品，包括豆包工作、AI工作台等，占比最高。豆包工作向教师群体发放长达半年的免费额度，并与WorkBuddy教育公益版正面竞争。展台工作人员表示，国内办公产品差异不大，关键在于AI Agent对用户上下文的理解能力。", source: "钛媒体", url: "https://www.tmtpost.com/8247247.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "从Momenta、蔚来到具身智能，一条坚持十年的AI Infra之路", desc: "补天石白宇利在AI基础设施领域深耕十年，从2016年加入Momenta，参与自动驾驶数据采集链路建设，到2020年加入蔚来，担任人工智能平台负责人，白宇利带领团队建设新一代AI Infra，积累了大规模计算集群的管理与调度经验，支撑多代车型的研发与量产。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "北京市首个人工智能安全产业园在朝阳开园", desc: "北京市首个人工智能安全产业园——朝阳人工智能安全产业园于12月20日在电子城国际电子总部正式开园。该园区由中关村朝阳园管委会指导，定位为“人工智能安全产业创新策源地与特色集聚区”，360集团提供技术支持，电子城高科负责园区空间运营和企业服务。北京市政府及相关部门领导出席开园仪式，强调将“人工智能安全治理能力建设”列入全市“十五五”时期重大工程包，旨在提升安全技术策源能力，完善安全公共服务体系，培育安全产业生态。朝阳区正全力建设“科技百园”，期待与360集团和电子城高科共同推动人工智能高质量发展和高水平安全良性互动作出更大贡献。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "日本政府拟投入1.9万亿日元支持先进芯片和模型", desc: "日本政府计划在2027财年预算草案中为Rapidus和Noetra编列约1.9万亿日元支持预算。其中，Rapidus将获得约1.05万亿日元，包括3,525亿日元用于支持2nm工艺量产，1,500亿日元财政投融资和5,500亿日元临时融资担保。Noetra将获得8,577亿日元支持，用于采购NVIDIA AI GPU。这些举措旨在推动先进芯片和模型发展。", source: "IT之家", url: "https://www.ithome.com/1/045/190.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI解决数学千年难题，CEO出席G20领导人晚宴", desc: "OpenAI发布了一项数学领域的重大突破，声称解决了数学界一个长期未解的难题。该公司科学家Dan Roberts在社交媒体上表示，OpenAI对其在线数学结果库进行了“千年更新”，并声称找到了该问题的解决方案。这一成果如被验证，将补充OpenAI在人工智能领域的突破性成就，对数学界产生深远影响。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "三星计划投资20万亿韩元建设HBM4E产线", desc: "三星电子计划投入超过20万亿韩元（约合1,001.4亿元人民币），用于建设第七代高带宽内存（HBM4E）的生产线，预计明年上半年正式问世。月产能可达16万片晶圆，创同类投资之最。三星将依托第六代HBM产品技术优势，结合超大规模产能，在下一代人工智能内存市场中占据领先地位。在其平泽市工厂新建两条10纳米级第六代DRAM产线，合计月产能11万至12万片晶圆，并改造部分产线增加3万至4万片晶圆的月产能。", source: "IT之家", url: "https://www.ithome.com/1/045/196.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "FAA告密者称AI部署令空中交通管制员困惑和沮丧", desc: "美国联邦航空管理局（FAA）的一名空中交通管制员表示，该机构匆忙推出的AI工具SMART系统导致同事感到“困惑和沮丧”。该系统被迅速整合进空中交通管制流程，但似乎并未达到预期效果。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI为ChatGPT添加实时视频聊天功能", desc: "OpenAI发布了ChatGPT的新功能，用户可通过手机摄像头将周围景象展示给ChatGPT，获取基于所见内容的答案。这一更新意味着用户能够通过实时视频聊天与ChatGPT互动，获取更加直观和个性化的信息。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "三星Galaxy S25系列国行版推送One UI 9.0大版本更新", desc: "三星电子发布Galaxy S25系列国行版One UI 9.0大版本更新，升级至Android 17，新增盖乐世AI功能，包括专属直拍、对话模式、通话屏幕事件查看等。更新还优化了效率与多任务处理、隐私安全，如快速锁定手机、应用访问位置信息指示符、AI隐私提醒等。三星健康应用界面全新设计，支持记录心情、饮食等健康数据，并追踪心脏健康状况等。", source: "IT之家", url: "https://www.ithome.com/1/045/195.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI推出GPT-6.3 Astra，需求增长速度前所未见", desc: "OpenAI发布了GPT-6.3 Astra模型，需求增长速度前所未见，新增的TPM容量相当于去年7月整个ChatGPT平台所承载的总量。Tibo蒂博·索蒂奥否认了模型“降智”的质疑，表示模型推理能力在发布后不会改变。", source: "IT之家", url: "https://www.ithome.com/1/045/193.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "英伟达开源电脑操作智能体框架NOCA", desc: "英伟达发布了开源电脑操作智能体框架NOCA，以Apache License 2.0许可证分发，允许研究人员测试和比较五种管控机制，通过模型之外的程序限制智能体权限和操作。该框架旨在研究如何安全使用跨桌面应用、浏览器和终端操作计算机的AI智能体，包括权限分离、操作与观察结果绑定、核实执行结果、按调用逐项审批和基于证据判定任务完成等机制。该框架定位为实验性工具包，并非面向普通消费者的产品。", source: "IT之家", url: "https://www.ithome.com/1/045/055.htm" }
+    ]
+  },
+  {
     date: "2026-12-20",
     weekday: "星期日",
     regioned: true,
