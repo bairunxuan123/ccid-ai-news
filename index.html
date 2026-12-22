@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-22",
+    weekday: "星期二",
+    regioned: true,
+    summary: "【国内】今日AI产业动态丰富，涵盖政策发布、技术突破、产业动态和投融资等多个方面。　【国外】AI产业政策、技术突破、产业动态和投融资均有重大进展，涵盖芯片、模型、安全等多个领域。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一", desc: "百度发布AI产品榜（AICPB）2026年11月桌面榜，百度搭子月活达1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。腾讯WorkBuddy以1779.66万月活位列第一，百度搭子位列第二。百度搭子已覆盖70余个行业、7000余家企业，近期中标华润员工智能助手采购项目，并在招商局集团企业级智能体平台采购项目中位列第一中标候选人。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "GPT-6.3 Astra，快被网友玩成“物理外挂”了", desc: "OpenAI发布了GPT-6.3 Astra，该模型在网友的测试中展现出惊人的能力，包括识别演奏视频并生成吉他教学、重建被粉碎的文件、还原被马赛克的微信聊天记录等。这些测试案例让人不禁产生错觉，仿佛模型的能力已无限制。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token", desc: "浙江嵊泗县与阿里公益、千问办公联合发布“Token自由岛”计划，黄龙岛成为国内首个推出“Token Free”服务的海岛。游客可免费申领千问办公一年会员，创业者可申请专项AI权益支持，全年可免费申领约10亿千问办公Token。此举旨在吸引数字游民和旅居游客，提供免费AI服务，助力上岛旅居、办公和创业。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/DiWGzm1tAXgCHfFX.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "启境双智能旗舰驰骋漠河，零下40℃见真章", desc: "启境汽车推出冰雪狂欢季，在漠河零下40℃环境下，启境GT7、启境GX7双智能旗舰通过冰雪驾控挑战、长测等环节，检验操控、续航等性能。启境GT7完成68km/h冰面漂移挑战，启境GX7在冰雪试验场完成多项测试。以技术实力筑牢冬季出行底气，让每一程更安心、舒适、从容。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率", desc: "北京智源人工智能研究院发布新一代全原子生物分子生成模型OC2.5，众智FlagOS社区发布适配代码及推理镜像，实现Day-0国产算力支持，OC2.5可生成多种三维构象，为药物设计提供关键环节支撑，预测结果满足结构偏差小于2 Å和全部22项物理化学检查要求，昇腾910C上实现结构求解精度性能双提升。", source: "雷峰网", url: "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里巴巴与华为合作，共建AI计算中心", desc: "考拉悠然董事长申恒涛在GAIR 2026大会上发表演讲，指出世界模型是下一波AI浪潮的核心，强调模拟器作为核心枢纽的重要性。演讲中，申恒涛提到AI已从理解语言走向理解物理世界，世界模型是跨越数字世界与物理世界的基石。本届大会由高文院士、徐扬生院士任指导委员会主席，参会者包括10位中外院士、22位世界级Fellow、5位万亿级企业首席科学家，覆盖千万级线上观众。", source: "雷峰网", url: "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "腾讯云发布AI算力平台，支持千亿级模型训练", desc: "节点财经主办的2027节点增长大会于12月18日在北京·国家广告产业园成功举办，20余位嘉宾共同探讨AI如何重构增长。大会汇集了众多行业精英，共同为AI在增长领域的应用提供了丰富的见解。", source: "量子位", url: "https://www.qbitai.com/2026/12/518701.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "全球首个面向物理AI实体数据商店在北京亦庄开业", desc: "恺望数据在北京亦庄推出全球首个面向物理AI的实体数据商店，提供满足供需流通的数据产品，旨在解决物理AI落地中的数据短缺问题。该商店以场景应用为终极目标，连接数据采集、训练、模型迭代等全链路过程，为物理AI规模化落地提供高效的本体、模型、场景协同。恺望数据AI商店的推出，将有助于将人类经验转化为机器学习资源，推动物理AI向千行百业学习并“上岗”。", source: "雷峰网", url: "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI发布GPT-Ada模型", desc: "OpenAI发布了一款名为GPT-Ada的强大未发布AI模型，并正寻求合作伙伴对其进行测试。该模型具有显著的技术优势，OpenAI希望通过与合作伙伴的合作，进一步验证和优化GPT-Ada的性能。这一举措预计将推动AI技术的发展和应用，为行业带来新的可能性。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Anthropic发布新模型Claude Opus 5.6", desc: "Anthropic发布了新的Sonnet和Opus模型，两款模型均增强了3D技能。Pricing将保持不变。这些模型的关键技术规格和性能提升将进一步提升Anthropic在人工智能领域的竞争力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "欧洲央行：AI让网络攻击翻倍，建议民众在家备好应急现金", desc: "欧洲央行监管委员会成员安妮莉·图奥米宁表示，今年针对欧洲金融机构的网络攻击翻了一番，Anthropic 旗下 Claude Mythos 模型成为黑客“改变游戏规则”的工具。今年，各大银行向欧洲央行报告了90起网络安全事件，相比2025年增长2倍，下半年增幅尤其明显。民众应在家中储备少量应急现金，以备银行服务中断时仍能正常付款。", source: "IT之家", url: "https://www.ithome.com/1/045/679.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "FAA泄密者称AI推广令空中交通管制员困惑和沮丧", desc: "美国联邦航空管理局（FAA）的一名空中交通管制员表示，该机构匆忙推出的人工智能工具SMART系统导致同事感到“困惑和沮丧”。该系统被迅速整合，引发了空中交通管制员的不满。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI声称已解决另一个数学千禧年大奖难题", desc: "OpenAI发布了一项重大成果，宣称解决了数学界一个困扰数十年的难题。该公司科学家Dan Roberts在社交媒体上表示，已对在线数学成果库进行“千年更新”，声称找到了解决方案。这一成就将丰富AI在数学领域的突破，使数学家们面临新的挑战。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "英伟达黄仁勋致全员年终信：我们共同成就了一番非凡的事业", desc: "英伟达CEO黄仁勋向全体员工发出年终邮件，表达对自己过失的懊悔，承诺成为更好的领导者。信中强调英伟达在全球基础设施中的重要角色，强调最高标准要求自己和员工。黄仁勋提出建立新的董事会监督机制，配备新的领导班子以加强技术保护。邮件全文透露了黄仁勋对员工辛勤工作的肯定，以及对公司未来发展的信心。", source: "IT之家", url: "https://www.ithome.com/1/045/538.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Epic CEO斯威尼回应“双标”质疑：全力拥抱AI却禁止用《堡垒之夜》训练模型", desc: "Epic Games 首席执行官蒂姆·斯威尼回应了禁止使用《堡垒之夜》等游戏内容训练 AI 模型的争议。他表示，Epic 已全力拥抱 AI，但《堡垒之夜》涉及第三方 IP 和创作者内容，因此禁止使用其内容训练 AI 模型。此前，斯威尼曾否认公司内部讨论使用 AI 的说法，并强调将采用 AI 技术提高质量和加快进度。", source: "IT之家", url: "https://www.ithome.com/1/045/553.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源AI军团”遭遇监管逆风", desc: "英伟达黄仁勋一手扶植的“开源 AI 军团”遭遇监管逆风，英伟达在过去一年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量。英伟达投入数百亿美元收购和投资开放权重公司，推出自研的 Nemotron 模型，组建美欧初创企业联盟，还把先进芯片优先分配给能。随着旗手受挫，闭源厂商短期内面临的制衡可能减弱，但开发者需求、亚马逊等巨头入局和初创企业的跟进，仍为这场竞争留下了变数。", source: "IT之家", url: "https://www.ithome.com/1/045/529.htm" }
+    ]
+  },
+  {
     date: "2026-12-21",
     weekday: "星期一",
     regioned: true,
