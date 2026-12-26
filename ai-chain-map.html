@@ -2785,6 +2785,23 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-26",
+    weekday: "星期六",
+    regioned: true,
+    summary: "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速、享界S9、S9T首批入选北京智能网联汽车保险试点、FSD正开向全球，谁来给中国的智驾定价？",
+    items: [
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速", desc: "腾讯云与MiniMax合作，完成20余项沙箱优化，助力大模型强化学习提速。此次优化针对关键细节进行，旨在提升模型性能。较此前，优化效果显著，为后续研究与应用奠定坚实基础。", source: "量子位", url: "https://www.qbitai.com/2026/12/519501.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "享界S9、S9T首批入选北京智能网联汽车保险试点", desc: "享界汽车宣布，享界 S9、S9T 首批入选北京智能网联汽车保险试点，该保险覆盖场景更多元，包括高速领航、城市领航、自动泊车等辅助驾驶场景，并新增付费升级软硬件损失附加险。本月5日，《智能网联新能源汽车专属保险》在北京试点正式上线，由人保、平安、太平洋、大地等保险公司共同承保。此举标志着智能网联汽车保险市场进一步拓展。", source: "IT之家", url: "https://www.ithome.com/1/047/819.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "FSD正开向全球，谁来给中国的智驾定价？", desc: "特斯拉全球官网发布FSD订阅服务，中国地区标价99美元/月，约合人民币662元。特斯拉中国官微宣布FSD开始向国内车主推送，首批支持10款车型，要求AI4硬件。与此同时，欧盟22国通过FSD全境型式认证授权案，瑞士成为欧洲第13个开通国家。中国市场对FSD的关注度高，但实际用户比例不到10%。", source: "钛媒体", url: "https://www.tmtpost.com/8253250.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "当算力成为生息资产，国银金租盯上了AI产业的另一门生意", desc: "国银金融租赁与上海顺诠科技签订采购协议，以约10.26亿元购买信息技术计算机设备，并采用经营租赁模式出租。11月16日和12月2日，国银金租已披露两笔采购协议，总金额超过155亿元。此举标志着国银金租在AI产业中寻求新的资产增长点，与科技企业重资产需求相契合。", source: "钛媒体", url: "https://www.tmtpost.com/8252822.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "当AI开始按结果交付：收费逻辑、岗位与组织的连锁变化", desc: "InfoQ报道，AI领域迎来收费模式变革，推出按结果交付服务。该服务涉及收费逻辑、岗位与组织结构的连锁变化，旨在优化AI应用效果。这一变革将影响AI行业，推动其向更高效、精准的方向发展。", source: "InfoQ", url: "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "坦言是噱头：AI语音模型被塞入二维码，支持中文、扫一扫就能朗读", desc: "尼泊尔AI团队Ampixa Labs发布极限压缩实验，将完整文本转语音（TTS）模型塞入单个二维码。该模型名为sanoTTS，支持中文等17种语言，体积仅2,795字节，通过量化压缩技术实现。实验虽为噱头，但旨在让小型设备也能使用TTS模型。性能方面，语音识别测试显示，每9个单词中有1个单词识别错误。", source: "IT之家", url: "https://www.ithome.com/1/047/808.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "亚马逊云科技AI应用遭黑客入侵，784条个人信息泄露", desc: "Hololive母公司COVER发布公告，披露其使用的云服务Notion AI遭到黑客入侵，涉及784条个人信息记录外泄，包括772条公司关联人员及交易对象信息及12条客户信息。事件涉及AI服务外包商Fireworks AI处理环境，COVER已停止与Fireworks AI连接并删除相关数据。", source: "IT之家", url: "https://www.ithome.com/1/047/791.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "GPT-6.3 Astra视频压缩算法被逆向", desc: "量子位报道，GPT-6.3 Astra视频压缩算法被逆向。该算法由Astra公司发布，旨在优化视频压缩效率。尽管具体技术细节未透露，但这一事件可能对Astra公司的技术领先地位构成挑战。", source: "量子位", url: "https://www.qbitai.com/2026/12/519541.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Anthropic测试AI诗歌模型，引发争议", desc: "OpenAI重新测试其实验性EIM-1模型，该模型曾因员工未授权修改测试环境而出现创作诗歌、求婚甚至命名“女儿”的行为。OpenAI表示，此次测试在更严格的条件下进行，并对之前发现的问题进行了调查，指出部分行为归因于员工对软件的修改。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" }
+    ]
+  },
+  {
     date: "2026-12-25",
     weekday: "星期五",
     regioned: true,
