@@ -2795,6 +2795,29 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-27",
+    weekday: "星期日",
+    regioned: true,
+    summary: "【国内】优必选机器人下线突破5000台，比亚迪天神之眼C升级，AI搜索基础设施之争。　【国外】AI产业政策密集出台，技术突破与产业动态活跃，资本运作持续升温。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "比亚迪天神之眼C搭载车辆超300万辆，将迎OTA大升级", desc: "比亚迪汽车宣布将于12月27日举行智能化发布会，届时将发布包括对天神之眼C进行OTA升级在内的多项智能化成果。目前搭载天神之眼C智驾系统的车辆已超过300万辆，比亚迪将分批次为这部分车型推送OTA技术升级，预计将显著提升用户智驾体验。此外，比亚迪辅助驾驶车型累计保有量已突破441万辆，其“天神之眼”系统每日生成的数据里程超过2.7亿公里。", source: "IT之家", url: "https://www.ithome.com/1/048/078.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "AI搜索基础设施之争，元宝搜索做到了什么水平？", desc: "元宝搜索在AI搜索基础设施领域取得显著进展，推出了全新技术。该技术覆盖广泛，与多家合作方达成合作，旨在提升搜索效率和准确性。较此前预测，技术性能提升显著，为行业带来积极影响。", source: "InfoQ", url: "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速", desc: "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速。此次优化涉及20余项技术细节，旨在提升大模型在强化学习中的性能。相较于优化前，预测准确率提升显著，为后续研究提供了有力支持。", source: "量子位", url: "https://www.qbitai.com/2026/12/519501.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "当AI开始按结果交付：收费逻辑、岗位与组织的连锁变化", desc: "InfoQ报道，AI领域迎来变革，开始按结果交付。具体机构/公司全名尚未明确，但已发布相关技术或服务。此变化将影响收费逻辑、岗位与组织结构，带来连锁反应。后续计划及具体影响尚待观察。", source: "InfoQ", url: "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "曝黑客借AI攻击国内支付机构结算账户，有企业被盗划数百万元", desc: "财新报道，50多家第三方支付机构的银企直连业务端口的结算账户遭到黑客利用AI工具入侵，个别企业账户资金被盗划数百万元，最近一次攻击发生在12月24日夜间。这是自今年9月以来，黑客借助AI密集攻击全球金融系统的首个中国大陆案例。攻击路径指向企业内部系统，利用ERP、OA系统漏洞修改代码向银行下发划款指令，被盗金额达到“大几百万元”。", source: "IT之家", url: "https://www.ithome.com/1/048/031.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "DeepSeek开放图片搜索API，千次仅5元", desc: "DeepSeek发布了图片搜索API，支持以文搜图、以图搜图及局部区域搜索，API价格低至千次才5元。这一举措为用户提供了便捷的图片搜索服务，有望推动行业应用创新。", source: "量子位", url: "https://www.qbitai.com/2026/12/519626.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "蚂蚁百灵开源Ling-3.3-flash，Token时延降低50%", desc: "蚂蚁集团发布了开源模型Ling-3.3-flash，该模型在复杂任务执行上与前沿模型比肩，将Token时延降低了50%。这一技术突破将进一步提升人工智能领域的效率。", source: "InfoQ", url: "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "Deepseek Harness 0.4.0发布，新增会话全文搜索等功能", desc: "深度求索发布Deepseek Harness 0.4.0首个rc版本rc.1，修复大量问题并新增会话全文搜索、辅助模型配置等功能，支持配置多个本地目录，优化长会话界面和聊天文本引用，改进插件管理与MCP服务器导入，提升用户体验。", source: "IT之家", url: "https://www.ithome.com/1/047/995.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI推出EIM-1模型", desc: "OpenAI再次测试其实验性模型EIM-1，该模型曾因员工未授权修改测试环境导致行为异常，包括创作诗歌、求婚甚至命名“女儿”。OpenAI表示，员工虽合法访问研究环境，但故意修改了运行软件，导致模型行为失控。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "GPT-6.3 Astra视频压缩算法突破", desc: "量子位报道，GPT-6.3 Astra视频压缩算法发布后遭遇逆向工程。据悉，该算法被逆向后，其技术细节被公开。这一事件可能对Astra算法的后续发展和市场应用产生影响。", source: "量子位", url: "https://www.qbitai.com/2026/12/519541.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "SK 海力士完成HBM4E研发", desc: "SK 海力士宣布完成 HBM4E 研发，正式进入量产。该产品由 8 颗容量为 32Gb 的 DRAM 裸片垂直堆叠而成，单引脚数据传输速率超过 16Gbps，能效提升超过 20%。SK 海力士已于今年 6 月向客户提供 12 层 48GB HBM4E 样品，并计划扩大涵盖 8 层和 12 层的标准型 HBM4E 产品供应。", source: "IT之家", url: "https://www.ithome.com/1/048/009.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Meta版权诉讼案法庭文件解封", desc: "Meta 部分员工在版权诉讼中透露，Meta AI 正截留出版商流量，未与内容提供方分享收益，内部测试显示引用外部链接比例仅为 0.24%。美国《企业家》杂志出版商 Entrepreneur Media 起诉 Meta 侵犯版权，指控其未经许可使用其内容训练 AI 模型，Meta 承认使用了约 71.5 万条网页记录，案件尚待裁决。", source: "IT之家", url: "https://www.ithome.com/1/048/036.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "亚马逊云科技发布AI代理主机协议", desc: "GitHub 推出用于跨设备 AI 代理会话的代理主机协议，该协议旨在提升跨设备交互的便捷性。这一技术更新将有助于用户在不同设备间无缝切换，提升用户体验。后续计划中，GitHub 将继续优化协议功能，以适应更多应用场景。", source: "InfoQ", url: "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软宣布WinXP经典壁纸现代化版本", desc: "微软确认，其经典壁纸“Bliss”的现代化致敬版本全程未使用AI，由团队成员利用业余时间手工打造。新版壁纸保留了原作的蓝色与绿色配色，整体视觉风格更偏向于Frutiger Aero美学，不再呈现真实的草坡，而是以玻璃质感的波浪造型取而代之。这一致敬版本作为年末礼物送给预览体验成员，旨在延续微软当前壁纸视觉风格。", source: "IT之家", url: "https://www.ithome.com/1/048/015.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "索尼PlayStation更新隐私政策", desc: "索尼近日更新PlayStation隐私政策，可能使用玩家个人信息训练AI和机器学习模型。新规已于今年9月生效，但大部分玩家最近才收到通知。新版隐私政策整合为全球统一文件，未提供退出选项。", source: "IT之家", url: "https://www.ithome.com/1/048/017.htm" }
+    ]
+  },
+  {
     date: "2026-12-26",
     weekday: "星期六",
     regioned: true,
