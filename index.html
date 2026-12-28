@@ -2785,6 +2785,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-28",
+    weekday: "星期一",
+    regioned: true,
+    summary: "【国内】今日AI产业动态丰富，政策发布、技术突破、产业动态和投融资均有涉及。　【国外】马斯克宣布Grok 1.8T芯片设计能力领先，OpenAI发布8篇论文攻克难题，AI行业监管加强。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据", desc: "InfiX.ai创始人杨红霞与钛媒体集团联合创始人万宁进行深度探讨，从FP4低比特训练谈到模型飞轮与去中心化，指出AI产业下一阶段的核心命题：智能的生产成本大幅下降，智能的所有权是否将从少数科技巨头走向千行百业。OpenAI推出Voyager计划，与Anthropic推动前沿模型进入企业自有数据中心，但企业拥有自己的模型并非易事。一家全球性大银行实测发现，DeepSeek在模型路由器中表现突出。", source: "钛媒体", url: "https://www.tmtpost.com/8253975.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "朱江明：2027 年一定是零跑的智驾元年，争取全年实现 140 万辆销量目标", desc: "零跑汽车创始人朱江明发布长文宣布，零跑汽车已完成今年百万销量目标，连续第三年达成年度销量目标。今年在汽车大盘深度下行、新能源汽车销售负增长的背景下，零跑实现海外销量增长240%以上，国内销量增长46%。2027年，零跑计划实现140万辆的销量目标，并称其为智驾元年，大部分车型将搭载零跑世界模型智驾。同时，徐军出任首任轮值CEO，曹力负责国内营销。", source: "IT之家", url: "https://www.ithome.com/1/048/458.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案", desc: "360公司首次起底“打金”攻击，发布金融行业专项AI安全防护方案。该方案大幅压缩了企业发现攻击、判断影响和启动应急处置的时间窗口，提高了金融行业的网络安全防护能力。", source: "量子位", url: "https://www.qbitai.com/2026/12/519893.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "20%任务吃掉80%Token预算！大模型算账指南来了", desc: "腾讯云发布《企业级Token治理实践指南》，拆解AI消耗来源，探讨如何按任务算账，兼顾成本与业务效果。指南指出，Token用量暴涨不等于业务增长，20%的任务消耗了80%的Token预算。", source: "量子位", url: "https://www.qbitai.com/2026/12/519889.html" },
+      { region: "cn", cat: "capital", catLabel: "投融资", title: "卷完云端，大模型公司开始抢机器人了？", desc: "DeepSeek推出付费功能，计划明年2月前提交上市申请，并完成V4.1-Flash的联合训练迭代。近期，DeepSeek等大模型公司开始招聘具身智能相关岗位，标志着它们从云端转向现实世界，拓展机器人领域。", source: "钛媒体", url: "https://www.tmtpost.com/8254675.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "蚂蚁百灵开源Ling-3.3-flash，Token时延降低50%", desc: "蚂蚁集团发布了开源模型Ling-3.3-flash，该模型在复杂任务执行上与前沿模型比肩，实现了Token时延降低50%。这一开源举措将推动自然语言处理技术的发展。", source: "InfoQ", url: "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "小鹏汽车宣布明年进入新商业模式，芯片、自驾、机器人等将有合作案例", desc: "小鹏汽车官方宣布，旗下极睿智芯与斯年智驾、均胜电子旗下均联智行签署三方战略合作框架协议，将基于小鹏图灵AI芯片，联合开发高算力域控制器并推出L4级重载物理AI解决方案。小鹏集团董事长、CEO何小鹏表示，2027年开始，小鹏将进入2C硬件+2C软件+2B面向全球合作的新商业模式，芯片、自驾、Robotaxi等领域将陆续出现大量新合作案例。", source: "IT之家", url: "https://www.ithome.com/1/048/335.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "新版家用清洁机器人国家标准发布", desc: "市场监管总局批准发布新版《表面清洁器具第7部分：家用和类似用途干式清洁机器人性能测试方法》国家标准，该标准优化测试场景，新增清扫中大尺寸颗粒垃圾、机身移动能力、自主导航覆盖范围等测试内容，引导产品从基础清扫向精准清扫、全屋覆盖升级。同时，补齐能耗测试方法，统一能效评价规范，新增清洁机器人能耗测定方法，使不同产品的能耗水平测量具备统一比较的依据。此外，细化测试设备材料要求，提升测试一致性与可复现性。", source: "IT之家", url: "https://www.ithome.com/1/048/332.htm" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "美国众议院通过《2026年出口管制现代化法》", desc: "美国众议院以331-0票通过《2026年出口管制现代化法》，全面阻断对华先进芯片、算力服务、制造设备和维护，并强制其欧日盟友在150天内与美对齐对华封禁限制。该法案捆绑了四个法案：AI监管法案、芯片安全法案、多边对齐硬件技术管制法案（MATCH）和反模型蒸馏法案（BLADE），标志着21世纪20年代美国对中国的芯片铁幕落下，将给中国芯片产业和AI发展带来暂时但复杂的困难，给世界芯片和AI产业带来重大冲击。法案通过后，英伟达、超威、美光、英特尔等头部企业股票立刻大跌，英伟达股票下跌4.6%，超威下跌5.8%，美光下跌3.3%，英特尔下跌4.0%。", source: "钛媒体", url: "https://www.tmtpost.com/8254979.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI连发8篇论文，宣称完整证明BSD猜想", desc: "OpenAI在6天内连续发布8篇论文，成功完整证明BSD猜想，解题范围超越原版要求。这一突破性进展标志着又一千禧年难题被攻克。", source: "量子位", url: "https://www.qbitai.com/2026/12/519877.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌加强Gemini模型安全性，防止加密技术被削弱", desc: "Google表示将采取措施防止Gemini削弱密码学。该公司决定限制AI模型能力以保障安全，具体措施包括对Gemini进行技术限制，以防止其削弱密码学。这一决策体现了科技公司在安全与功能之间的权衡。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "亚马逊云科技推出Assurance服务，自动生成AI审计证据", desc: "亚马逊云科技推出 Assurance 服务，该服务可跨账户与 AI 智能体自动生成审计证据，旨在提升企业合规性。该服务基于先进的 AI 技术实现，可自动收集和分析数据，生成合规性报告，有效降低审计成本和时间。此举有助于企业提高审计效率，确保数据安全与合规。", source: "InfoQ", url: "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "马斯克称Grok 1.8T芯片设计能力已超越所有公开前沿模型", desc: "OpenAI发布了Grok 1.8T芯片设计，其能力已达到或超越所有公开前沿模型。该芯片在真实世界芯片设计方面表现优异，同时在编程与仿真领域同样强劲，如能快速完成约9000行C代码的《雷神之锤》引擎编写。此外，Grok 1.8T在Artificial Analysis智能指数上得分56.8，位列47款旗舰模型第6。", source: "IT之家", url: "https://www.ithome.com/1/048/463.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "AI芯片涨价引发盗窃潮，SK海力士合作商员工偷走1.7亿韩元存储卡", desc: "SK 海力士合作商员工因盗窃1.7亿韩元存储卡被判处有期徒刑1年6个月，目前上诉中。该案涉及员工将存储卡藏匿于线缆盒与劳保鞋中，多次躲过出入安检，累计盗走价值约1.7亿韩元。SK 海力士已引入人脸识别门禁以强化管控。", source: "IT之家", url: "https://www.ithome.com/1/048/457.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "谷歌70条AI使用技巧火了！有人靠一招年省2800元", desc: "谷歌发布了70条AI使用技巧，其中一招可年省2800元。这些技巧旨在帮助用户更高效地利用AI技术，提升工作效率。这一举措预计将对AI技术的普及和应用产生积极影响。", source: "量子位", url: "https://www.qbitai.com/2026/12/519825.html" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Cloudsmith发布面向智能体技能治理的AI技能注册表", desc: "Cloudsmith发布面向智能体技能治理的AI技能注册表，该注册表旨在提升智能体技能的管理效率。该产品具体细节尚未透露，但据InfoQ报道，其将有助于智能体技能的统一管理和优化。后续计划及影响尚不明确。", source: "InfoQ", url: "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article" }
+    ]
+  },
+  {
     date: "2026-12-27",
     weekday: "星期日",
     regioned: true,
