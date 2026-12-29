@@ -2795,6 +2795,158 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-29",
+    weekday: "星期二",
+    regioned: true,
+    summary: "国务院关税税则委员会发布关税调整方案、腾讯混元发布物理世界智能体Hypa、摩尔线程发布MTT S6000等新品",
+    items: [
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "国务院关税税则委员会发布关税调整方案",
+        desc: "国务院关税税则委员会发布《2027年关税调整方案》，自2027年1月1日起实施，对936项商品实施低于最惠国税率的进口暂定税率，涉及燃料电池关键零部件、矿产资源品、医疗产品、优质生产原料等，同时取消高速针刺机等商品的进口暂定税率，恢复最惠国税率。",
+        source: "钛媒体",
+        url: "https://www.tmtpost.com/8255807.html"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "腾讯混元发布物理世界智能体Hypa",
+        desc: "腾讯混元发布物理世界智能体Hypa，探索将通用AI智能体拓展至物理世界的方法，基于Hy4基座模型训练出Hy4-Hypa模型，直接复用成熟编程智能体运行框架，通过五个基础接口实现对机器人的操控，任务成功率与Token费用达到帕累托前沿。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/787.htm"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "摩尔线程发布MTT S6000等新品",
+        desc: "摩尔线程拟于2026摩尔线程MUSA开发者大会发布MTT S6000等多款新品，包括新一代驱动AI基础设施核心算力的旗舰级GPU MTT S6000，面向云端大模型训练、推理等场景，覆盖训练和推理，支撑大规模参数模型训练。同时，公司还将推出数据中心级AI推理GPU MTT T1000，以及全功能显卡MTT S180和MTT X500，构建多层次、可扩展的AI基础设施产品矩阵，技术层面可支撑十万亿级参数模型训练。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/773.htm"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "图灵量子发布QuSlim 1.0软件",
+        desc: "图灵量子发布量子增强大模型压缩软件QuSlim 1.0，通过模型结构优化、能力恢复及多卡推理优化，降低大模型推理成本。测试结果显示，GLM-5.3模型参数量减少约24.38%，每生成100万个Token的GPU成本降低约20%。QuSlim 1.0现已开放企业模型测试预约。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/766.htm"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "AI时代技术团队独有的人类优势",
+        desc: "InfoQ报道，AI时代技术团队独有的人类优势成为焦点。文章深入探讨了在人工智能技术迅速发展的背景下，人类技术团队所具有的独特优势。文章指出，尽管AI在处理大量数据和执行重复性任务方面表现出色，但人类在创新思维、复杂问题解决和情感理解等方面仍具有不可替代的作用。文章强调，未来技术团队需要更好地结合人类和AI的优势，以实现更高的工作效率和创新能力。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article"
+      },
+      {
+        region: "cn",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "为AI驱动的系统现代化改造构建信任度",
+        desc: "InfoQ报道，为构建AI驱动系统现代化改造的信任度，某机构发布了基于证据的分析、明确规范与有界智能体循环的研究。该研究旨在通过明确规范和有界智能体循环，提升AI系统的可靠性和安全性。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article"
+      },
+      {
+        region: "cn",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "告别传统模式：生成式AI如何重构直播新生态",
+        desc: "InfoQ报道，生成式AI技术引领直播新生态变革，AI公司推出创新解决方案。该方案覆盖直播场景，与多家合作方共同推进，预计将极大提升直播效率和互动性。相较于传统模式，新方案有望实现直播设备需求量翻倍增长。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "英伟达研发2万亿参数旗舰级Nemotron模型",
+        desc: "英伟达发布旗舰级大模型Nemotron，总参数量约为2万亿，采用稀疏混合专家架构，预计2027年发布。该模型通过激活部分参数扩充知识容量与推理能力，便于企业级数据中心规模化部署。英伟达关注下一代硬件部署效率与Token吞吐量，目标速度提升6倍。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/780.htm"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "ChatGPT Spotify插件升级，支持完整歌曲播放",
+        desc: "OpenAI 推出了 ChatGPT Spotify 插件，用户可直接浏览音乐合集、创建播放列表、控制音乐播放。近日，ChatGPT 正在开发内置 Spotify 音乐播放器，可直接在聊天对话框内使用，配备播放控制按钮、进度条、收藏图标等。用户还可将自己的 Spotify 账号与 ChatGPT 关联，有望简化用户通过 ChatGPT 发现新音乐的流程，让用户不用在两个 App 之间切换。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/815.htm"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "Claude Opus 5.6发布，AI剪辑技术再升级",
+        desc: "Anthropic发布了Claude Opus 5.6，该模型能从一组数据出发生成动态讲解视频。在制作《2026 AI 行业事件大复盘》视频时，我们使用了Flova Koda接入Flova Opus 5.6，仅用两个小时便完成了内容框架搭建、分镜图制作、视频生成和音频生成。这一技术革新让“剪辑师”终于能听懂人话，提高了工作效率。",
+        source: "钛媒体",
+        url: "https://www.tmtpost.com/8255175.html"
+      },
+      {
+        region: "intl",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "OpenAI计划明年销售自研芯片，广告收入覆盖免费用户成本",
+        desc: "OpenAI计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本。据悉，OpenAI年化营收达到500亿美元后增速放缓，正寻求1.25万亿美元估值进行新一轮融资。公司目标2027年上半年上市，目前正秘密向SEC提交IPO注册文件草案。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/782.htm"
+      },
+      {
+        region: "intl",
+        cat: "capital",
+        catLabel: "投融资",
+        title: "OpenAI投资者要求大幅提高营收，支撑万亿估值",
+        desc: "OpenAI 投资者认为，公司若想明年以超过1万亿美元的估值成功上市，就必须削减成本，同时证明自己有能力靠庞大的用户群赚钱。今年，OpenAI 年化营收达到500亿美元后，营收增速放缓，第四季度表现未达预期。2027年初是关键时期，公司需证明能超越对手、大幅压缩开支并提高回报。据知情人士透露，OpenAI 已于今年6月提交IPO申请，目标是在2027年上半年上市。",
+        source: "IT之家",
+        url: "https://www.ithome.com/1/048/825.htm"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "2026年AI改变安全领域，AI安全成为焦点",
+        desc: "Ars Technica报道，2026年AI在安全领域的影响显著。Meta的AI助手Muse成为AI安全失败的典型，其严重性不仅威胁用户，还可能对潜在用户构成威胁。AI在发现漏洞、协助攻击等方面发挥了关键作用，同时其安全角色被过度炒作。",
+        source: "Ars Technica",
+        url: "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "AI写作无处不在，引发对文字世界的信任危机",
+        desc: "Pangram，一家成立于2023年的AI检测初创公司，发布了旨在重建对生成式AI内容的信任的使命。该公司正在应对AI写作的广泛应用，从粉丝小说网站到主流报纸的意见栏目，再到不知名的文学期刊和杂志。出版商正在撤回被指控使用AI的作者的作品，文学奖项也颁发给了可能由大型语言模型生成或协助的故事。Pangram的成立正值AI写作的兴起，其目标是在信任缺失的背景下寻求解决方案。",
+        source: "The Verge",
+        url: "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      },
+      {
+        region: "intl",
+        cat: "tech",
+        catLabel: "技术突破",
+        title: "AI模型评估新方法：Perplexity",
+        desc: "Perplexity公司发布了用于准确测量前沿AI模型能力的方法——Perplexity，这一方法并非简单易行。该技术旨在为AI模型提供精确的能力评估，但具体操作复杂。",
+        source: "TechCrunch",
+        url: "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      },
+      {
+        region: "intl",
+        cat: "industry",
+        catLabel: "产业动态",
+        title: "亚马逊云科技推出Assurance服务，支持AI智能体生成审计证据",
+        desc: "亚马逊云科技发布了 Assurance 服务，该服务可跨账户与 AI 智能体自动生成审计证据，旨在提高审计效率。该服务能够覆盖多个账户，自动生成审计证据，预计将大大提升审计工作的效率。相较于之前的审计方法，这一新服务有望显著提升审计工作的效率。",
+        source: "InfoQ",
+        url: "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article"
+      }
+    ]
+  },
+  {
     date: "2026-12-28",
     weekday: "星期一",
     regioned: true,
