@@ -2795,6 +2795,29 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2026-12-30",
+    weekday: "星期三",
+    regioned: true,
+    summary: "【国内】今日国内AI产业政策密集发布，技术突破与产业动态并进，投融资活动活跃。　【国外】今日AI产业聚焦前沿技术突破、政策发布、产业动态及投融资活动。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "B站AI测评趋势：00后创作者占比超五成，生活兴趣测评更受青睐", desc: "B站「AI无限竞技场」于12月30日发布2026 AI测评趋势观察，同步升级模型测评榜单，其中00后创作者占比超五成，生活兴趣测评更受青睐。", source: "量子位", url: "https://www.qbitai.com/2026/12/520088.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一", desc: "阿里巴巴发布全新一代语音模型Qwen-Audio-4系列，该系列模型在语音合成领域登顶全球第一。12月30日，阿里展示了这一技术突破，标志着我国在语音合成领域的领先地位。", source: "量子位", url: "https://www.qbitai.com/2026/12/520085.html" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战", desc: "周鸿祎在InfoQ发表观点，指出未来网络攻击数量可能增加十倍以上，强调支付行业需从“人看告警”转向智能体自主作战，以应对日益严峻的安全挑战。", source: "InfoQ", url: "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "Kimi Flash发布，补齐小模型缺口", desc: "月之暗面发布K3.2 Flash模型，支持100万token上下文，原生支持图片和视频输入，国内API定价每百万token输入2元、输出8元，产品端覆盖全量用户。较此前K3模型API价格降低，与DeepSeek拉平，月之暗面补齐小模型缺口，头部厂商资源投向轻量模型，DeepSeek V4.1 Flash用量约是K3.1 Pro的17倍。", source: "极客公园", url: "http://www.geekpark.net/news/376140" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "阿里千问发布Qwen-Image-3.5模型，生图编辑一体化", desc: "阿里巴巴千问大模型官方微信公众发布新一代图像生成与编辑一体模型Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，生成图像更快，对指令理解更准确。此次升级带来四项能力，包括连续编辑上百轮仍能保留细节、一次最多输入10张参考图等。Qwen-Image-3.5在Arena最新榜单中斩获单图编辑榜单国产模型第一，全球第二。", source: "IT之家", url: "https://www.ithome.com/1/049/815.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "全球金融系统遭遇AI攻击潮：有企业被盗划数百万元，财务人员连夜拔网线", desc: "全球金融系统近期遭遇AI攻击潮，有企业被盗划数百万元，财务人员连夜拔网线。据InfoQ报道，此次攻击涉及多家金融机构，损失金额巨大，财务人员紧急采取措施以防止进一步损失。与此前相比，此次攻击规模和影响范围明显扩大。", source: "InfoQ", url: "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "全球首个原生全双工全模态智能体模型，面壁智能MiniCPM-o 5.5正式开源", desc: "面壁智能正式开源了全球首个原生全双工全模态智能体模型MiniCPM-o 5.5，该模型采用混合专家架构（MoE），总参数量为350亿，推理时激活约30亿参数。在实时交互评测中，MiniCPM-o 5.5取得了75.1分的高分，较此前模型有显著提升。", source: "IT之家", url: "https://www.ithome.com/1/049/823.htm" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重", desc: "Sand.ai公司发布了MAGI-2视频模型，并开源了全套代码和权重，标志着国产算力快速适配新技术的进展。该模型在性能上较之前版本有显著提升，具体技术规格和性能数据尚未公布。这一举措将推动视频模型领域的发展，为后续研究提供有力支持。", source: "量子位", url: "https://www.qbitai.com/2026/12/520025.html" },
+      { region: "intl", cat: "policy", catLabel: "政策发布", title: "韩国政府启动前沿AI开发计划，投入逾9万亿韩元", desc: "韩国政府携手民间力量投入逾9万亿韩元，启动自主前沿AI开发计划，挑战10万亿参数模型。计划旨在缩小与全球科技巨头的技术差距，主攻世界顶尖性能，现有自主基础模型项目将转型为提升产业及公共领域的落地应用效率。此举背后是对主要国家将最尖端AI视为战略资产、进而引发高昂使用费与访问受限等海外技术依赖风险的担忧。", source: "IT之家", url: "https://www.ithome.com/1/049/956.htm" },
+      { region: "intl", cat: "policy", catLabel: "政策发布", title: "欧盟AI超级工厂补贴计划，意大利放弃投标", desc: "意大利政府与企业财团放弃投标欧盟AI超级工厂补贴计划，该计划由欧盟委员会提供100亿欧元补贴，用于建设7座AI超级工厂数据中心。意大利曾计划竞争旗舰项目，需部署至少10万颗芯片，但担忧算力需求有限。同时，奥地利放弃投标，德国云服务商IONOS等联合体解体，德国电信计划与巴伐利亚州政府合作组建新竞标集团。", source: "IT之家", url: "https://www.ithome.com/1/049/913.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "美国AI数据中心与居民争水，微软赞助人工海狸水坝推进生态修复", desc: "微软近期资助了美国怀俄明州小蛇河流域生态修复工程，旨在改善当地河流水资源状况。该工程仿照海狸水坝建设数十座小型人工坝，每天可节省约200万升水，相当于6500户家庭日用水量。此举旨在抵消数据中心冷却芯片和服务器所消耗的部分水资源，并实现“水资源正效益”的目标。", source: "IT之家", url: "https://www.ithome.com/1/049/816.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "AI挑战数学大统一理论，1800万行代码证明朗兰兹纲领", desc: "匿名GitHub用户发布了约1800万行代码的数学研究成果，声称证明朗兰兹纲领的大部分内容，涵盖所有“常规线性群”的情形，较此前怀尔斯的证明范围大得多。这一成果被视为数学领域的宝贵工具，有望在“自守形式”领域解读许多数论对象。", source: "IT之家", url: "https://www.ithome.com/1/049/914.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Google遭攻击，Carbon等模型数据被盗", desc: "Google 遭遇网络攻击，Hydrogen 和 Carbon 两款顶级 AI 模型数据被盗，美国正调查此事。攻击者获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 模型的代码副本，暂无证据显示模型被篡改或存在内部人员涉案。Google 已报案并配合调查，同时向 SEC 提交监管文件，将事件定性为重大事件。近期 AI 工具驱动网络攻击数量大幅攀升，安全风险持续加剧。", source: "极客公园", url: "http://www.geekpark.net/news/376122" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI初代机器人负责人倒戈，大模型替人写代码", desc: "OpenAI初代机器人负责人宣布“倒戈”，认为端到端学习十年不如让大模型替人写代码。这一观点引发了业界关注，对人工智能领域的发展趋势产生了重要影响。", source: "量子位", url: "https://www.qbitai.com/2026/12/520043.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "微软CEO纳德拉谈AI：只有掌握自己命运的人，才会觉得自己身处黄金时代", desc: "微软CEO萨提亚·纳德拉在领英上发表长文，探讨AI的未来及其影响。他引用艾达·帕尔默的历史著作《发明文艺复兴：黄金时代的神话》，提出对AI浪潮的看法，强调科技行业领袖应关注如何改善人们的生活。纳德拉认为，技术进步未必能让所有人都过上好日子，并强调将控制权牢牢掌握在人类手中。", source: "IT之家", url: "https://www.ithome.com/1/049/814.htm" }
+    ]
+  },
+  {
     date: "2026-12-29",
     weekday: "星期二",
     regioned: true,
