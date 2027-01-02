@@ -2795,6 +2795,30 @@ function closeReport() { document.getElementById("reportOverlay").classList.remo
 // ===== 每日动态数据 =====
 var NEWS_DATA = [
   {
+    date: "2027-01-02",
+    weekday: "星期六",
+    regioned: true,
+    summary: "【国内】中国AI产业动态活跃，政策支持与技术创新并行，资本运作活跃。　【国外】欧盟修订版权法，OpenAI亏损135亿美元，马斯克AI机器人再突破。",
+    items: [
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "奇瑞QQ3新增420km智享版，搭载猎鹰500智驾系统", desc: "奇瑞汽车发布奇瑞 QQ3 420km 智享版，售价 89,900 元，搭载猎鹰 500 智驾系统，配备 11 个摄像头、12 个超声波雷达及 3 个毫米波雷达，续航里程达 420km。新车还升级了安全性与舒适性配置，包括侧气帘、方向盘加热、前排座椅加热通风等。较此前预测，新车发布影响显著。", source: "IT之家", url: "https://www.ithome.com/1/050/970.htm" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "AI模型企业商业化成功，中国模型全球市场存在感增强", desc: "霞光AI实验室发布《State of AI 2026》报告，指出2025年12月至2026年11月，中国模型在全球市场Token用量占比高达83%，其中八周内比例攀升至87%。然而，调用量与收入之间并非简单对应，中国模型在海外商业化路径丰富，如广告、短剧制作和企业智能体等。", source: "钛媒体", url: "https://www.tmtpost.com/8260429.html" },
+      { region: "cn", cat: "tech", catLabel: "技术突破", title: "AI系统测试：新场景下的同源技术", desc: "InfoQ报道，AI系统测试领域迎来新进展，同源技术公司发布了针对新场景的AI系统测试解决方案。该方案旨在提升AI系统在不同应用场景下的性能和可靠性。公司表示，这一创新将推动AI技术在更多领域的应用，为行业带来新的发展机遇。", source: "InfoQ", url: "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "黑客利用AI攻击，腾讯云专家谈AI时代攻防失衡", desc: "腾讯云专家在InfoQ上指出，黑客已利用AI技术进行攻击，而许多企业仍在使用20年前的代码。专家强调，AI时代攻防失衡，企业需加强安全防护。", source: "InfoQ", url: "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article" },
+      { region: "cn", cat: "industry", catLabel: "产业动态", title: "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗", desc: "量子位报道，马未都就AI短剧发表观点，指出中国人的审美从唐诗、宋词、元曲、明清小说到AI短剧，经历了由雅到俗的转变。这一观点引发了行业关注，对AI短剧的发展趋势产生了重要影响。", source: "量子位", url: "https://www.qbitai.com/2026/12/520392.html" },
+      { region: "intl", cat: "capital", catLabel: "投融资", title: "OpenAI亏损135亿美元，投资人讨论换CEO", desc: "OpenAI 正在冲刺 2027 年上半年 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆·奥尔特曼的可能性，联合创始人兼总裁格雷格·布罗克曼被视为最有可能的接班人。2026 年第三季度营收环比增长近 50%，达到 100 亿美元，剔除股权激励后的运营亏损从上一季度的 101 亿美元扩大至 109 亿美元，计入股权激励后，运营亏损约为 135 亿美元。", source: "IT之家", url: "https://www.ithome.com/1/050/961.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "马斯克AI机器人：球技达FIFA顶尖，工程师发言藏行业趋势", desc: "特斯拉发布了第三代人形机器人Optimus Gen 3的首支演示视频，展示了其足球赛和搬运沙发的技能。Optimus Gen 3相比前代大幅增加了躯干和手部的自由度，增强了自主能力。特斯拉AI负责人透露，正在开展多智能体策略训练，涵盖对抗性和协作性任务。这些进展预示着2027年人形机器人技术将朝着更敏捷、灵巧的方向发展。", source: "钛媒体", url: "https://www.tmtpost.com/8260200.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Anthropic试点年龄核验，Claude限制18岁以下使用", desc: "Anthropic 发布了 Claude 帮助中心的《Age assurance on Claude》文档，自 2027 年 1 月 1 日起，美国加利福尼亚州、科罗拉多州和纽约州的部分用户在注册新账号后、发出第一条消息前，可能需要先通过年龄核验，18 岁以上才能使用 Claude，此次新增的是注册环节的强制核验，且目前只覆盖网页端与桌面端新建的账号，核验有两个触发场景，一是注册时，二是系统监测到疑似未满 18 岁的使用行为，核验共三种方式，包括邮箱判断、自拍估龄和证件核验。", source: "IT之家", url: "https://www.ithome.com/1/050/973.htm" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "Exact发布AI原生语言与框架，构建原生跨平台应用", desc: "Exact公司发布了面向AI原生的语言与框架，用于构建原生跨平台应用。这一技术旨在提供高效、灵活的跨平台开发解决方案，以适应不断增长的跨平台应用需求。该框架的推出，有望进一步推动跨平台应用开发的标准化和效率提升。", source: "InfoQ", url: "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "微软高管谈AI转型：不喜欢新工作方式可另谋出路", desc: "微软推出了面向约6万名员工的自愿离职计划，计划于2026年12月31日结束。副董事长兼总裁布拉德·史密斯表示，不喜欢AI新工作方式的员工可以选择离职，同时承诺为优秀人才提供职业发展机会。史密斯强调，微软的岗位也在变化，公司希望员工了解公司的方向和立场，并给予员工自主权作出选择。", source: "IT之家", url: "https://www.ithome.com/1/050/989.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "AI录音设备Plaud数据泄露，部分用户转写摘要被访问", desc: "AI录音设备厂商Plaud确认数据泄露，部分用户转写与摘要被访问。近日，Plaud发现AWS云存储的“有限部分”存在疑似未授权活动，受影响人数尚未公布。公司已启动调查，切断访问，并聘请独立网络安全团队介入。目前未发现数据被滥用，Plaud设备本身安全，全球运营未中断。公司将向受影响用户提供90天免费会员等补偿措施。", source: "IT之家", url: "https://www.ithome.com/1/050/952.htm" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "谷歌Gemini AI代码泄露，FBI介入调查", desc: "Google发布了Gemini 4 Hydrogen和Carbon AI模型，但遭到黑客攻击，FBI正在调查。据称，Google正与FBI合作解决此事，但具体被盗代码内容尚未确认。此次事件引发了对Gemini模型权重被盗的担忧。", source: "The Verge", url: "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" },
+      { region: "intl", cat: "tech", catLabel: "技术突破", title: "OpenAI研究：或许真的存在多元宇宙", desc: "OpenAI在跨年夜发布了最新研究，表明多元宇宙或许真的存在，且符合爱因斯坦的广义相对论。该研究还指出，真空中单靠引力波就能形成暴露在外的奇点。2027年1月1日，OpenAI在GitHub上发布了4组数学研究，包括45篇编号论文和10篇配套论文，其中5篇研究纳维–斯托克斯方程。这一研究成果可能让霍金之前的赌约再输一次。", source: "钛媒体", url: "https://www.tmtpost.com/8260323.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌", desc: "xAI公司发布了Grok 5模型，该模型拥有1.8万亿参数的循环式架构、100万亿token训练量，使用22万张英伟达GPU，11天完成预训练。在第三方评测中，Grok 5在综合智能指数上获得60分，排名第三，仅落后于Claude Opus 5.6和GPT-6.3 Astra。与一年前的Grok 4.7相比，Grok 5在综合智能指数上提升了26分，显示出显著的进步。", source: "钛媒体", url: "https://www.tmtpost.com/8260199.html" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Claude Code创始人想用AI解决祖传代码维护难题，但现实给了一记重锤", desc: "Claude Code 创始人推出 AI 解决祖传代码维护难题，但现实给了一记重锤。该项目旨在通过 AI 技术提高代码维护效率，但实际效果与预期存在较大差距。点击查看原文>", source: "InfoQ", url: "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article" },
+      { region: "intl", cat: "industry", catLabel: "产业动态", title: "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续", desc: "Anthropic发布Amodei年终宣言，宣言内容被开发者视为“废话”。据悉，该宣言未提出具体解决方案，开发者面临的困境预计将继续存在。这一情况反映出行业内部对技术发展和应用前景的担忧。", source: "InfoQ", url: "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article" }
+    ]
+  },
+  {
     date: "2027-01-01",
     weekday: "星期五",
     regioned: true,
